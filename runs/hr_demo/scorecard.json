@@ -1,0 +1,63 @@
+[
+  {
+    "version": 0,
+    "accepted": true,
+    "passed": 24,
+    "total": 29,
+    "percent": 82.8,
+    "by_type": {
+      "answerable": "9/12",
+      "edge_ambiguous": "3/4",
+      "edge_multidoc": "3/4",
+      "out_of_scope": "9/9"
+    },
+    "failures_by_category": {
+      "retrieval_miss": 3,
+      "prompt_defect": 2
+    },
+    "judge_models": {
+      "qwen/qwen3.8-27b": 15
+    }
+  },
+  {
+    "version": 1,
+    "accepted": true,
+    "passed": 26,
+    "total": 29,
+    "percent": 89.7,
+    "by_type": {
+      "answerable": "11/12",
+      "edge_ambiguous": "3/4",
+      "edge_multidoc": "3/4",
+      "out_of_scope": "9/9"
+    },
+    "failures_by_category": {
+      "prompt_defect": 1,
+      "retrieval_miss": 2
+    },
+    "judge_models": {
+      "qwen/qwen3.8-27b": 17
+    }
+  },
+  {
+    "version": 2,
+    "accepted": false,
+    "passed": 25,
+    "total": 29,
+    "percent": 86.2,
+    "by_type": {
+      "answerable": "11/12",
+      "edge_ambiguous": "3/4",
+      "edge_multidoc": "2/4",
+      "out_of_scope": "9/9"
+    },
+    "failures_by_category": {
+      "prompt_defect": 2,
+      "retrieval_miss": 1,
+      "hallucination": 1
+    },
+    "judge_models": {
+      "qwen/qwen3.8-27b": 17
+    }
+  }
+]

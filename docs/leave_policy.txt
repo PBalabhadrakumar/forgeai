@@ -1,0 +1,62 @@
+MERIDIAN MARITIME LTD.
+SHORE STAFF HUMAN RESOURCES POLICY MANUAL
+DOCUMENT ID: MM-HR-POL-001
+TITLE: LEAVE & ATTENDANCE POLICY
+EFFECTIVE DATE: JANUARY 1, 2026
+APPLICABILITY: ALL PERMANENT AND FIXED-TERM SHORE PERSONNEL
+
+PURPOSE AND SCOPE
+This policy establishes uniform standards for working hours, attendance tracking, and paid and unpaid leave entitlements for all shore-based employees of Meridian Maritime Ltd. ("Meridian" or "the Company") across all regional port offices and corporate headquarters. Because maritime operations run continuously, shore personnel must coordinate absences carefully to maintain uninterrupted vessel support, chartering, and port agency coordination. This policy does not govern seagoing crew members, whose entitlements are regulated under separate Maritime Labour Convention (MLC) collective bargaining agreements.
+
+STANDARD WORKING HOURS AND ATTENDANCE
+2.1 Core Hours
+Standard shore office hours are Monday through Friday, 08:30 to 17:30, including a 60-minute unpaid lunch break (40.0 working hours per week). Core collaboration hours, during which all shore staff must be reachable unless on approved leave or authorized travel, are 10:00 to 15:30.
+
+2.2 Punctuality and Grace Period
+Employees are granted a 15-minute daily grace period for arrival (up to 08:45). Arrivals after 08:45 without prior supervisor notification are recorded as late arrivals. Accumulating four (4) unexcused late arrivals within any rolling 30-calendar-day period triggers a formal written warning under Document MM-HR-POL-002 (Code of Conduct & Grievance Procedure).
+
+2.3 Attendance Logging
+All non-managerial shore staff (Grades S1 through S4) must log daily arrival and departure times via the Meridian HRIS portal. Managerial staff (Grades S5 and above) are exempt from daily time-clock punches but must log all full-day and half-day absences in the HRIS portal at least 48 hours prior to commencement, except in emergencies.
+
+ANNUAL PAID LEAVE
+3.1 Entitlement and Accrual
+Full-time shore staff accrue annual paid leave at the rate of 2.0 days per completed calendar month of service, totaling 24 working days per calendar year. Employees with five (5) or more continuous years of shore service at Meridian accrue 2.25 days per month, totaling 27 working days per year. New hires joining after the 15th of a month do not accrue leave for that partial month.
+
+3.2 Request Lead Times and Approval
+Leave requests of 1 to 3 consecutive working days must be submitted in the HRIS portal at least 5 working days in advance. Leave requests of 4 or more consecutive working days must be submitted at least 15 working days in advance. Department Heads must approve or decline requests within 3 working days of submission.
+
+3.3 Carryover and Forfeiture
+Up to 8 unused annual leave days may be carried over into the next calendar year. Carried-over leave must be utilized on or before March 31 of the following year; any carried-over balance remaining unused after March 31 is automatically forfeited without cash payout, unless deferred due to documented operational blackout periods ordered by a Vice President.
+
+3.4 Interaction with Official Business Travel
+Annual leave is strictly suspended during periods of authorized business travel governed by Document MM-HR-POL-003 (Travel & Expense Reimbursement Policy). If an employee is recalled from approved annual leave to undertake emergency port attendance or vessel superintendency, the unused leave days are restored to the employee's balance, and the Company reimburses non-refundable personal travel cancellation fees up to USD 1,500 upon presentation of receipts. Employees wishing to combine personal annual leave with an official business trip ("bleisure" travel) may attach a maximum of 4 annual leave days immediately before or after the business segment, subject to written approval from both their Department Head and the Corporate Travel Desk at least 10 working days prior to departure.
+
+SICK LEAVE AND MEDICAL ABSENCES
+4.1 Paid Sick Leave Allocation
+Shore employees are entitled to 12 working days of paid sick leave per calendar year. Unused sick leave does not carry over to subsequent years and has no cash surrender value upon resignation or termination.
+
+4.2 Notification and Certification Rules
+Employees unable to work due to illness must notify their direct supervisor via phone or messaging at least 60 minutes before their scheduled start time (by 07:30 for standard shifts). Absences of 1 or 2 consecutive working days do not require a medical certificate, provided such uncertified absences do not exceed 4 total days in a calendar year. Any sick leave of 3 or more consecutive working days requires a signed certificate from a licensed medical practitioner submitted to HR within 48 hours of returning to work.
+
+4.3 Sick Leave During Annual Leave
+If an employee becomes hospitalized or incapacitated for 3 or more consecutive days while on scheduled annual leave, those days may be converted from annual leave to paid sick leave upon submission of an official hospital discharge summary or physician's certificate within 5 working days of return.
+
+SPECIAL AND STATUTORY LEAVES
+5.1 Bereavement Leave
+Employees receive up to 5 working days of paid bereavement leave upon the death of an immediate family member (spouse, domestic partner, child, parent, or sibling) and 2 working days for extended family members (grandparent, parent-in-law, or grandchild).
+
+5.2 Parental Leave
+Primary caregivers are entitled to 16 weeks of fully paid parental leave following the birth or legal adoption of a child, provided they have completed at least 12 months of continuous service. Secondary caregivers receive 4 weeks of fully paid parental leave within 6 months of the birth or placement date.
+
+5.3 Maritime Emergency Duty Leave
+When a Meridian-managed vessel experiences a major casualty, oil spill, or port state detention requiring round-the-clock shoreside incident command, designated Emergency Response Team (ERT) shore staff receive 1 compensatory day off ("comp day") for every 12 hours worked on weekends or public holidays. Comp days must be redeemed within 60 calendar days of accrual.
+
+UNAUTHORIZED ABSENCE AND EXCEPTIONS
+6.1 Job Abandonment
+An absence of 3 consecutive working days without notification to either the direct supervisor or Human Resources constitutes unauthorized absence and may be treated as voluntary job abandonment, triggering immediate disciplinary review under Document MM-HR-POL-002.
+
+6.2 Operational Blackout Exceptions
+During peak dry-docking windows, annual financial audit weeks, or major fleet transitions, Department Heads may designate up to 15 working days per calendar year as operational blackout periods during which routine annual leave is restricted. Exceptions during blackout periods require written sign-off from the Chief Operating Officer.
+
+6.3 Probationary Period Restrictions
+During the initial 90-calendar-day probationary period, new shore hires may not take more than 2 days of accrued annual leave, though statutory sick and bereavement leaves remain fully accessible.

@@ -1,0 +1,2 @@
+Generate a synthetic document set for testing an AI agent factory. Company: BrightPath University, a mid-size university. Topic: student support services. Three files, each with its exact file name as a heading: admissions_policy.txt, hostel_rules.txt, scholarship_guide.txt, 700-900 words each, with concrete numbers (deadlines, fees, percentages, eligibility cut-offs), section headings, and 2-3 facts that connect across files.
+Do NOT include anything about visa or immigration rules, placement or job offers, or medical insurance. Those topics must be missing on purpose.

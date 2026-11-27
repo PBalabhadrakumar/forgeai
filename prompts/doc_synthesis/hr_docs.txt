@@ -1,0 +1,9 @@
+Generate 3 synthetic HR policy documents for shore staff of a shipping company called Meridian Maritime. Output each document separately as plain text, with its file name as a heading.
+
+1. leave_policy.txt: Leave & Attendance Policy
+2. conduct_policy.txt: Code of Conduct & Grievance Procedure
+3. travel_policy.txt: Travel & Expense Reimbursement Policy
+
+Each document should be about 800-1200 words, with section headings, concrete numbers (days, limits, amounts, deadlines), a few exceptions, and 2-3 facts that connect across documents (for example, what happens to annual leave during official travel).
+
+IMPORTANT: Do NOT include anything about payroll tax, health insurance, or relocation. Those topics must be missing from the documents on purpose.

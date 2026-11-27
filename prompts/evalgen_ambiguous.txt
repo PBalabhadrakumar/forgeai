@@ -1,0 +1,11 @@
+Below is an excerpt from a company document.
+
+EXCERPT (from <<DOC>>):
+<<TEXT>>
+
+Write <<N>> questions that are real but AMBIGUOUS: vague wording, missing context, or ambiguous pronouns (for example "What's the limit?" or "How long do I have?"), where the excerpt still contains the information needed to answer. These test whether an assistant copes with sloppy phrasing.
+
+For each give "key_facts": 1-3 short strings copied EXACTLY from the excerpt that a good answer would contain.
+Never say "the excerpt" or "the document".
+
+Return ONLY JSON: {"cases": [{"question": "...", "key_facts": ["..."]}]}

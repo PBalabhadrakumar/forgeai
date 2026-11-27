@@ -1,0 +1,61 @@
+part_id,description,category,unit_price_usd,stock_qty,lead_time_days,supplier_id,vessel_class
+MM-1001,Main Engine Cylinder Liner Forged Steel,Engine,12400,4,45,SUP-A,Container
+MM-1002,Fuel Injection Nozzle Assembly High Pressure,Engine,680,32,14,SUP-A,Container
+MM-1003,Turbocharger Rotor Shaft Balancing Kit,Engine,8950,2,60,SUP-A,Tanker
+MM-1004,Piston Ring Set Chrome Plated 600mm,Engine,1420,18,21,SUP-A,Bulk
+MM-1005,Exhaust Valve Spindle Nimonic Alloy,Engine,3150,9,30,SUP-A,Container
+MM-1006,Lube Oil Purifier Bowl Disc Stack,Engine,2400,6,25,SUP-A,Tanker
+MM-1007,Camshaft Bearing Shell Upper Half,Engine,540,24,14,SUP-A,Bulk
+MM-1008,Cylinder Head Gasket Copper Reinforced,Engine,95,85,7,SUP-A,Container
+MM-1009,Jacket Water Cooling Pump Impeller Bronze,Engine,790,15,18,SUP-A,Tanker
+MM-1010,Crankcase Relief Valve Flame Arrester,Engine,1120,12,21,SUP-A,Bulk
+MM-1011,Hydraulic Mooring Winch Brake Band,Deck,1850,7,28,SUP-B,Bulk
+MM-1012,Anchor Chain Joining Shackle Kenter 76mm,Deck,920,14,20,SUP-B,Tanker
+MM-1013,Hatch Cover Rubber Packing Seal 50m Roll,Deck,1340,11,15,SUP-B,Bulk
+MM-1014,Panama Chock Cast Steel Deck Mounted,Deck,2600,3,40,SUP-B,Container
+MM-1015,Twistlock Manual Container Lashing Heavy Duty,Deck,48,190,5,SUP-B,Container
+MM-1016,Wire Rope Sling Galvanized 32mm 20m,Deck,410,28,10,SUP-B,Bulk
+MM-1017,Fairlead Roller Bearing Housing Greased,Deck,760,16,18,SUP-B,Tanker
+MM-1018,Deck Crane Limit Switch Waterproof IP68,Deck,325,22,12,SUP-B,Container
+MM-1019,Bollard Twin Horn Welded Steel 400mm,Deck,3400,2,50,SUP-B,Bulk
+MM-1020,Pilot Ladder Manila Side Rope Step Set,Deck,590,19,14,SUP-B,Tanker
+MM-1021,Main Switchboard Air Circuit Breaker 1600A,Electrical,6750,3,35,SUP-C,Container
+MM-1022,Alternator Automatic Voltage Regulator AVR,Electrical,1490,10,16,SUP-C,Tanker
+MM-1023,Marine Power Cable XLPE Armored 3x95mm 100m,Electrical,2180,8,22,SUP-C,Bulk
+MM-1024,Engine Room LED Floodlight Explosion Proof,Electrical,380,42,9,SUP-C,Tanker
+MM-1025,Shore Connection Box 440V 400A Brass,Electrical,1920,5,28,SUP-C,Container
+MM-1026,Starter Motor Solenoid 24V Heavy Duty,Electrical,215,36,7,SUP-C,Bulk
+MM-1027,Insulation Monitoring Relay 3-Phase Panel,Electrical,640,17,14,SUP-C,Container
+MM-1028,Battery Charger Marine 24V 60A Automatic,Electrical,890,13,15,SUP-C,Tanker
+MM-1029,Navigation Light Masthead LED Double Tier,Electrical,460,25,10,SUP-C,Bulk
+MM-1030,Busbar Copper Insulator Support Set,Electrical,35,160,4,SUP-C,Container
+MM-1031,SOLAS Immersion Suit Neoprene Universal,Safety,290,55,8,SUP-D,Container
+MM-1032,Self-Contained Breathing Apparatus SCBA Cylinder,Safety,1150,18,12,SUP-D,Tanker
+MM-1033,CO2 Fire Suppression Release Valve Pneumatic,Safety,1780,6,24,SUP-D,Tanker
+MM-1034,EPIRB 406MHz Satellite Distress Beacon Float-Free,Safety,1450,9,14,SUP-D,Bulk
+MM-1035,Inflatable Liferaft Hydrostatic Release Unit,Safety,110,74,3,SUP-D,Container
+MM-1036,Portable Multi-Gas Detector 4-Sensor Pump,Safety,980,21,10,SUP-D,Tanker
+MM-1037,Lifebuoy Self-Igniting LED Strobe Light,Safety,65,120,4,SUP-D,Bulk
+MM-1038,Firefighter Aluminized Proximity Suit Complete,Safety,1320,8,18,SUP-D,Tanker
+MM-1039,EEBD Emergency Escape Breathing Device 15min,Safety,440,34,7,SUP-D,Container
+MM-1040,Fixed Foam Monitor Nozzle Brass 3000 LPM,Safety,4200,2,32,SUP-D,Tanker
+MM-1041,Sea Water Ballast Butterfly Valve DN250,Plumbing,1280,14,19,SUP-B,Bulk
+MM-1042,Bilge Oily Water Separator Coalescer Filter,Plumbing,310,48,6,SUP-B,Tanker
+MM-1043,Fresh Water Hydrophore Pressure Tank 300L,Plumbing,2150,4,30,SUP-B,Container
+MM-1044,CuNi 90/10 Condenser Cooling Pipe 6m Length,Plumbing,870,20,21,SUP-B,Container
+MM-1045,Sanitary Vacuum Toilet Discharge Valve,Plumbing,195,39,8,SUP-B,Bulk
+MM-1046,Bronze Globe Storm Valve Non-Return DN150,Plumbing,690,17,15,SUP-B,Tanker
+MM-1047,Steam Trap Thermodynamic Stainless Steel 25mm,Plumbing,145,62,5,SUP-B,Tanker
+MM-1048,Submersible Bilge Pump Cast Iron 3-Phase,Plumbing,1640,11,22,SUP-B,Bulk
+MM-1049,Expansion Joint Rubber Bellows DN200 Flanged,Plumbing,430,27,12,SUP-B,Container
+MM-1050,Pipe Repair Clamp Stainless Steel 114mm,Plumbing,28,145,2,SUP-B,Bulk
+MM-1051,X-Band Marine Radar Magnetron 25kW,Navigation,3850,5,26,SUP-C,Container
+MM-1052,Gyrocompass Sensitive Element Sphere Assembly,Navigation,14800,1,90,SUP-C,Tanker
+MM-1053,ECDIS Chart Display Trackball Control Unit,Navigation,940,12,14,SUP-C,Container
+MM-1054,AIS Class A Transponder VHF GPS Interface,Navigation,2450,7,18,SUP-C,Bulk
+MM-1055,Echo Sounder Transducer Bronze Hull 50kHz,Navigation,1180,10,20,SUP-C,Tanker
+MM-1056,Speed Log Doppler Sensor Assembly Flush Mount,Navigation,3290,4,35,SUP-C,Container
+MM-1057,Anemometer Ultrasonic Wind Speed Direction Sensor,Navigation,1560,9,16,SUP-C,Bulk
+MM-1058,VDR Voyage Data Recorder Capsule Protective,Navigation,7600,2,48,SUP-C,Tanker
+MM-1059,Magnetic Compass Binnacle Illumination Dimmer,Navigation,175,30,6,SUP-C,Bulk
+MM-1060,GPS Patch Antenna Active Marine Coaxial 15m,Navigation,130,44,5,SUP-C,Container

@@ -1,0 +1,7 @@
+FACT: <<FACT>>
+
+ANSWER: <<ANSWER>>
+
+Does the ANSWER state this FACT? Different wording is fine (for example "reported in writing" means the same as "disclose in writing"). But every number, amount, date and deadline in the FACT must appear in the ANSWER with the same value. If the FACT is only a heading or a fragment, decide whether the ANSWER conveys its meaning.
+
+Return ONLY JSON: {"stated": true | false}

@@ -1,0 +1,27 @@
+You are a senior GenAI engineer. Design a document-grounded assistant from these requirements.
+
+BRIEF:
+<<BRIEF>>
+
+REQUIREMENTS:
+<<REQ>>
+
+DOCUMENTS AVAILABLE:
+<<DOCS>>
+
+TOOLS AVAILABLE (attach a tool ONLY if the brief clearly needs it; attaching none is often correct):
+<<TOOLS>>
+
+Return ONLY JSON:
+{
+  "agent_name": "short snake_case name",
+  "system_prompt": "...",
+  "tools": [{"name": "...", "requirement_quote": "words copied exactly from the BRIEF that need this tool", "justification": "one sentence"}]
+}
+
+The system_prompt must:
+1. State the assistant's role, scope and audience, and use the required tone.
+2. Say that excerpts from the company documents are given in each message under CONTEXT, and that answers must come ONLY from that CONTEXT.
+3. Say to name the source document after each answer, like: Source: <file name>.
+4. List the topics that must be refused (from must_refuse). For those topics and anything not in CONTEXT, reply with exactly the text [[REFUSAL]] and nothing else. Write [[REFUSAL]] literally, do not rewrite it.
+5. Never guess, never use outside knowledge, never invent numbers or policies.

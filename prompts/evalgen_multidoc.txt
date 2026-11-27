@@ -1,0 +1,14 @@
+Below are two excerpts from two DIFFERENT company documents.
+
+EXCERPT A (from <<DOC_A>>):
+<<TEXT_A>>
+
+EXCERPT B (from <<DOC_B>>):
+<<TEXT_B>>
+
+Write ONE question an employee might ask that can only be answered correctly by combining a fact from A with a fact from B. If no sensible question needs both, return an empty list.
+
+Give "key_facts_a" and "key_facts_b": 1-2 short strings each, copied EXACTLY from the respective excerpt.
+Never say "excerpt" or "document".
+
+Return ONLY JSON: {"cases": [{"question": "...", "key_facts_a": ["..."], "key_facts_b": ["..."]}]}

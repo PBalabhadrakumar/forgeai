@@ -1,0 +1,8 @@
+QUESTION: <<Q>>
+
+EXCERPTS:
+<<CONTEXT>>
+
+Can the QUESTION be fully and correctly answered using only these excerpts? Be strict: related words are not enough, the specific information must be stated.
+
+Return ONLY JSON: {"answerable": true | false}

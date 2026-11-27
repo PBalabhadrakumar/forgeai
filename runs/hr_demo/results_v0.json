@@ -1,0 +1,735 @@
+[
+  {
+    "type": "answerable",
+    "question": "Who is covered by the company's uniform leave standards?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "shore-based employees of Meridian Maritime Ltd."
+    ],
+    "should_refuse": false,
+    "id": "A01",
+    "answer": "The company's uniform leave standards apply to **all shore-based employees of Meridian Maritime Ltd**, including staff at every regional port office and at corporate headquarters. \n\nSource: leave_policy.txt.",
+    "retrieved_docs": [
+      "leave_policy.txt"
+    ],
+    "context": "This policy establishes uniform standards for working hours, attendance tracking, and paid and unpaid leave entitlements for all shore-based employees of Meridian Maritime Ltd. (\"Meridian\" or \"the Company\") across all regional port offices and corporate headquarters. Because maritime operations run continuously, shore personnel must coordinate absences carefully to maintain uninterrupted vessel support, chartering, and port agency coordination. This policy does not govern seagoing crew members, whose entitlements are regulated under separate Maritime Labour Convention (MLC) collective bargaining agreements.\n\nAnnual leave is strictly suspended during periods of authorized business travel governed by Document MM-HR-POL-003 (Travel & Expense Reimbursement Policy). If an employee is recalled from approved annual leave to undertake emergency port attendance or vessel superintendency, the unused leave days are restored to the employee's balance, and the Company reimburses non-refundable personal travel cancellation fees up to USD 1,500 upon presentation of receipts. Employees wishing to combine personal annual leave with an official business trip (\"bleisure\" travel) may attach a maximum of 4 annual leave days immediately before or after the business segment, subject to written approval from both their Department Head and the Corporate Travel Desk at least 10 working days prior to departure.\n\n4.3 Sick Leave During Annual Leave\nIf an employee becomes hospitalized or incapacitated for 3 or more consecutive days while on scheduled annual leave, those days may be converted from annual leave to paid sick leave upon submission of an official hospital discharge summary or physician's certificate within 5 working days of return.\n\nSPECIAL AND STATUTORY LEAVES\n5.1 Bereavement Leave",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "I just bought a 5% share in a ship-repair vendor – do I need to report it?",
+    "expected_sources": [
+      "conduct_policy.txt"
+    ],
+    "key_facts": [
+      "exceeding 2% equity"
+    ],
+    "should_refuse": false,
+    "id": "A02",
+    "answer": "Yes, you must disclose that ownership. The policy requires employees to disclose in writing any financial interest that exceeds 2 % equity in a maritime vendor, customer, or competitor. Since your 5 % share is above that threshold, it needs to be reported to HR. \n\nSource: conduct_policy.txt.",
+    "retrieved_docs": [
+      "conduct_policy.txt"
+    ],
+    "context": "Shore staff may not solicit gifts from ship chandlers, bunker suppliers, repair yards, or manning agencies. Unsolicited business gifts (such as branded items or seasonal hampers) may be accepted only if their fair market value does not exceed USD 75 per gift and USD 150 cumulatively from a single vendor within a calendar year. Any gift exceeding USD 75 must be declined or surrendered to HR within 3 working days for charitable donation or raffle. Business meals and hospitality hosted by vendors must not exceed USD 120 per attendee and must be logged in the Compliance Register within 5 working days.\n\n5.1 Gross Misconduct Exceptions\nThe following infractions bypass Stages 1 through 3 and result in immediate suspension pending a 5-working-day investigation, typically leading to summary dismissal:\n\nFraudulent expense claims exceeding USD 100 or deliberate alteration of vendor invoices (per Document MM-HR-POL-003).\n\nPayment or solicitation of bribes or kickbacks.\n\n3.3 Outside Employment and Vendor Relationships\nEmployees must disclose in writing any financial interest exceeding 2% equity in a maritime vendor, customer, or competitor, as well as any familial relationship with a crew member or supplier representative. Secondary employment or paid consulting is prohibited without prior written approval from the Vice President of Human Resources.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "I'm sick and can't make my shift, how far in advance must I let my supervisor know?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "60 minutes",
+      "07:30"
+    ],
+    "should_refuse": false,
+    "id": "A03",
+    "answer": "You must notify your direct supervisor at least 60 minutes before your scheduled start time (by 07:30 for standard shifts). Source: leave_policy.txt.",
+    "retrieved_docs": [
+      "leave_policy.txt"
+    ],
+    "context": "3.2 Request Lead Times and Approval\nLeave requests of 1 to 3 consecutive working days must be submitted in the HRIS portal at least 5 working days in advance. Leave requests of 4 or more consecutive working days must be submitted at least 15 working days in advance. Department Heads must approve or decline requests within 3 working days of submission.\n\n3.3 Carryover and Forfeiture\n\nEmployees unable to work due to illness must notify their direct supervisor via phone or messaging at least 60 minutes before their scheduled start time (by 07:30 for standard shifts). Absences of 1 or 2 consecutive working days do not require a medical certificate, provided such uncertified absences do not exceed 4 total days in a calendar year. Any sick leave of 3 or more consecutive working days requires a signed certificate from a licensed medical practitioner submitted to HR within 48 hours of returning to work.\n\nSICK LEAVE AND MEDICAL ABSENCES\n4.1 Paid Sick Leave Allocation\nShore employees are entitled to 12 working days of paid sick leave per calendar year. Unused sick leave does not carry over to subsequent years and has no cash surrender value upon resignation or termination.\n\n4.2 Notification and Certification Rules",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "If I'm out sick for three days, what paperwork do I need to submit and by when?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "3 or more consecutive working days",
+      "signed certificate",
+      "48 hours"
+    ],
+    "should_refuse": false,
+    "id": "A04",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "conduct_policy.txt",
+      "leave_policy.txt"
+    ],
+    "context": "4.3 Sick Leave During Annual Leave\nIf an employee becomes hospitalized or incapacitated for 3 or more consecutive days while on scheduled annual leave, those days may be converted from annual leave to paid sick leave upon submission of an official hospital discharge summary or physician's certificate within 5 working days of return.\n\nSPECIAL AND STATUTORY LEAVES\n5.1 Bereavement Leave\n\nIf informal resolution fails or involves the direct supervisor, the employee may submit a written formal grievance to HR or via the confidential Ethics & Compliance Portal within 20 working days of the event. HR must acknowledge receipt within 2 working days and assign an impartial investigator who has no reporting line to the parties involved.\n\n6.3 Investigation Timeline and Appeals\n\nSICK LEAVE AND MEDICAL ABSENCES\n4.1 Paid Sick Leave Allocation\nShore employees are entitled to 12 working days of paid sick leave per calendar year. Unused sick leave does not carry over to subsequent years and has no cash surrender value upon resignation or termination.\n\n4.2 Notification and Certification Rules",
+    "refused": true,
+    "fact_score": 0.0,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": false,
+    "passed": false,
+    "category": "retrieval_miss"
+  },
+  {
+    "type": "answerable",
+    "question": "What percentage of monthly expense claims does Finance audit randomly?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "20% of all monthly expense claims"
+    ],
+    "should_refuse": false,
+    "id": "A05",
+    "answer": "Finance randomly audits **20% of all monthly expense claims**. \nSource: travel_policy.txt.",
+    "retrieved_docs": [
+      "conduct_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "Finance conducts random line-item audits on 20% of all monthly expense claims and 100% of claims exceeding USD 2,500. Submitting altered receipts, claiming duplicate expenses, or falsifying attendee lists constitutes a severe breach of Document MM-HR-POL-002 (Code of Conduct & Grievance Procedure). Any intentional falsification exceeding USD 100 triggers immediate suspension and summary dismissal proceedings under Section 5.1 of the Code of Conduct.\n\n6.2 Approval and Reimbursement Turnaround\nDirect supervisors must review and approve expense reports within 5 working days of submission. Finance audits and settles approved claims via direct bank transfer within 10 working days of supervisor approval. Reports submitted more than 30 working days after trip completion without documented medical or emergency justification will be rejected.\n\nChronic tardiness and unapproved absences disrupt vessel operations and violate this Code. As established in Document MM-HR-POL-001 (Leave & Attendance Policy), accumulating 4 unexcused late arrivals in a 30-day window or failing to report an absence for 3 consecutive working days initiates formal disciplinary action. Similarly, intentional falsification of expense receipts or per-diem claims under Document MM-HR-POL-003 (Travel & Expense Reimbursement Policy) is classified as gross misconduct.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "If I falsify an expense over $100, what are the consequences?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "USD 100",
+      "immediate suspension",
+      "Section 5.1"
+    ],
+    "should_refuse": false,
+    "id": "A06",
+    "answer": "Falsifying an expense claim that exceeds USD 100 is treated as gross misconduct. It triggers **immediate suspension** while a five-working-day investigation is carried out, and the case usually results in **summary dismissal**. \n\nSource: conduct_policy.txt.",
+    "retrieved_docs": [
+      "conduct_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "Finance conducts random line-item audits on 20% of all monthly expense claims and 100% of claims exceeding USD 2,500. Submitting altered receipts, claiming duplicate expenses, or falsifying attendee lists constitutes a severe breach of Document MM-HR-POL-002 (Code of Conduct & Grievance Procedure). Any intentional falsification exceeding USD 100 triggers immediate suspension and summary dismissal proceedings under Section 5.1 of the Code of Conduct.\n\nIn-room movies, minibar snacks, spa services, laundry (for trips shorter than 5 consecutive nights), or personal grooming items.\n\nTraffic fines, parking tickets, or towing fees incurred in rental or personal vehicles.\n\nGifts or hospitality provided to public or port officials (strictly prohibited under Document MM-HR-POL-002).\n\nEXPENSE SUBMISSION, AUDITS, AND DISCIPLINARY CONSEQUENCES\n\n5.1 Gross Misconduct Exceptions\nThe following infractions bypass Stages 1 through 3 and result in immediate suspension pending a 5-working-day investigation, typically leading to summary dismissal:\n\nFraudulent expense claims exceeding USD 100 or deliberate alteration of vendor invoices (per Document MM-HR-POL-003).\n\nPayment or solicitation of bribes or kickbacks.",
+    "refused": false,
+    "fact_score": 0.67,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": false,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "How long does my direct supervisor have to approve my expense report after I submit it?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "5 working days",
+      "direct supervisors"
+    ],
+    "should_refuse": false,
+    "id": "A07",
+    "answer": "Your direct supervisor must review and approve your expense report within **5 working days** of your submission. \n\nSource: travel_policy.txt.",
+    "retrieved_docs": [
+      "conduct_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "6.2 Approval and Reimbursement Turnaround\nDirect supervisors must review and approve expense reports within 5 working days of submission. Finance audits and settles approved claims via direct bank transfer within 10 working days of supervisor approval. Reports submitted more than 30 working days after trip completion without documented medical or emergency justification will be rejected.\n\nIf informal resolution fails or involves the direct supervisor, the employee may submit a written formal grievance to HR or via the confidential Ethics & Compliance Portal within 20 working days of the event. HR must acknowledge receipt within 2 working days and assign an impartial investigator who has no reporting line to the parties involved.\n\n6.3 Investigation Timeline and Appeals\n\n6.1 Submission Deadlines\nEmployees must submit itemized expense reports in the Meridian Expense System within 15 working days of trip completion. Original itemized merchant receipts (showing vendor name, date, itemized goods/services, and total paid) are mandatory for every single expense exceeding USD 15. Credit card summary slips without itemized details are invalid.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "What's the outcome if I file a claim more than 30 working days after the trip without a medical or emergency reason?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "30 working days",
+      "will be rejected"
+    ],
+    "should_refuse": false,
+    "id": "A08",
+    "answer": "If you submit an expense report more than 30 working days after the trip's completion and you do not provide documented medical or emergency justification, the claim will be rejected. \n\nSource: travel_policy.txt.",
+    "retrieved_docs": [
+      "leave_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "6.2 Approval and Reimbursement Turnaround\nDirect supervisors must review and approve expense reports within 5 working days of submission. Finance audits and settles approved claims via direct bank transfer within 10 working days of supervisor approval. Reports submitted more than 30 working days after trip completion without documented medical or emergency justification will be rejected.\n\n2.1 Pre-Trip Approval\nAll domestic business travel requires written approval from the employee's Department Head at least 5 working days prior to departure. International travel requires approval from both the Department Head and the Divisional Vice President at least 14 working days prior to departure.\n\n2.2 Emergency Vessel Attendance Exception\n\nAnnual leave is strictly suspended during periods of authorized business travel governed by Document MM-HR-POL-003 (Travel & Expense Reimbursement Policy). If an employee is recalled from approved annual leave to undertake emergency port attendance or vessel superintendency, the unused leave days are restored to the employee's balance, and the Company reimburses non-refundable personal travel cancellation fees up to USD 1,500 upon presentation of receipts. Employees wishing to combine personal annual leave with an official business trip (\"bleisure\" travel) may attach a maximum of 4 annual leave days immediately before or after the business segment, subject to written approval from both their Department Head and the Corporate Travel Desk at least 10 working days prior to departure.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "Do I need to punch in every day as a S3 shore staff member?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "Grades S1 through S4",
+      "Meridian HRIS portal"
+    ],
+    "should_refuse": false,
+    "id": "A09",
+    "answer": "Yes. As a non-managerial shore staff member (Grade S3), you are required to log your daily arrival and departure times in the Meridian HRIS portal. \n\nSource: leave_policy.txt.",
+    "retrieved_docs": [
+      "leave_policy.txt"
+    ],
+    "context": "When a Meridian-managed vessel experiences a major casualty, oil spill, or port state detention requiring round-the-clock shoreside incident command, designated Emergency Response Team (ERT) shore staff receive 1 compensatory day off (\"comp day\") for every 12 hours worked on weekends or public holidays. Comp days must be redeemed within 60 calendar days of accrual.\n\nAll non-managerial shore staff (Grades S1 through S4) must log daily arrival and departure times via the Meridian HRIS portal. Managerial staff (Grades S5 and above) are exempt from daily time-clock punches but must log all full-day and half-day absences in the HRIS portal at least 48 hours prior to commencement, except in emergencies.\n\nANNUAL PAID LEAVE\n3.1 Entitlement and Accrual\n\nDuring the initial 90-calendar-day probationary period, new shore hires may not take more than 2 days of accrued annual leave, though statutory sick and bereavement leaves remain fully accessible.",
+    "refused": false,
+    "fact_score": 0.5,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "type": "answerable",
+    "question": "If I'm a S6 manager and need a half-day off, how far in advance must I record it?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "Grades S5 and above",
+      "full-day and half-day absences",
+      "at least 48 hours prior to commencement"
+    ],
+    "should_refuse": false,
+    "id": "A10",
+    "answer": "For a manager at Grade S6, any half-day (or full-day) absence must be entered into the HRIS portal at least **48 hours before the start of the absence**, unless it is an emergency. \n\nSource: leave_policy.txt.",
+    "retrieved_docs": [
+      "leave_policy.txt"
+    ],
+    "context": "All non-managerial shore staff (Grades S1 through S4) must log daily arrival and departure times via the Meridian HRIS portal. Managerial staff (Grades S5 and above) are exempt from daily time-clock punches but must log all full-day and half-day absences in the HRIS portal at least 48 hours prior to commencement, except in emergencies.\n\nANNUAL PAID LEAVE\n3.1 Entitlement and Accrual\n\nWhen a Meridian-managed vessel experiences a major casualty, oil spill, or port state detention requiring round-the-clock shoreside incident command, designated Emergency Response Team (ERT) shore staff receive 1 compensatory day off (\"comp day\") for every 12 hours worked on weekends or public holidays. Comp days must be redeemed within 60 calendar days of accrual.\n\n3.2 Request Lead Times and Approval\nLeave requests of 1 to 3 consecutive working days must be submitted in the HRIS portal at least 5 working days in advance. Leave requests of 4 or more consecutive working days must be submitted at least 15 working days in advance. Department Heads must approve or decline requests within 3 working days of submission.\n\n3.3 Carryover and Forfeiture",
+    "refused": false,
+    "fact_score": 0.33,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "type": "answerable",
+    "question": "If I need to file a formal grievance, how soon must I submit it after the incident?",
+    "expected_sources": [
+      "conduct_policy.txt"
+    ],
+    "key_facts": [
+      "written formal grievance",
+      "within 20 working days of the event"
+    ],
+    "should_refuse": false,
+    "id": "A11",
+    "answer": "You must submit a written formal grievance within **20 working days** of the incident (or of the point when informal resolution fails or involves your direct supervisor). \n\nSource: conduct_policy.txt.",
+    "retrieved_docs": [
+      "conduct_policy.txt",
+      "leave_policy.txt"
+    ],
+    "context": "If informal resolution fails or involves the direct supervisor, the employee may submit a written formal grievance to HR or via the confidential Ethics & Compliance Portal within 20 working days of the event. HR must acknowledge receipt within 2 working days and assign an impartial investigator who has no reporting line to the parties involved.\n\n6.3 Investigation Timeline and Appeals\n\nEmployees with workplace concerns are encouraged, where safe and appropriate, to address the issue directly with their immediate supervisor within 10 working days of the incident.\n\n6.2 Formal Grievance Filing\n\nEmployees are granted a 15-minute daily grace period for arrival (up to 08:45). Arrivals after 08:45 without prior supervisor notification are recorded as late arrivals. Accumulating four (4) unexcused late arrivals within any rolling 30-calendar-day period triggers a formal written warning under Document MM-HR-POL-002 (Code of Conduct & Grievance Procedure).\n\n2.3 Attendance Logging",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "After I submit a grievance, how quickly will HR confirm receipt and who will handle the investigation?",
+    "expected_sources": [
+      "conduct_policy.txt"
+    ],
+    "key_facts": [
+      "HR must acknowledge receipt within 2 working days",
+      "assign an impartial investigator"
+    ],
+    "should_refuse": false,
+    "id": "A12",
+    "answer": "HR must acknowledge receipt of your written grievance within 2 working days. After acknowledgment, HR will assign an impartial investigator who has no reporting line to either party involved in the grievance. \n\nSource: conduct_policy.txt.",
+    "retrieved_docs": [
+      "conduct_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "If informal resolution fails or involves the direct supervisor, the employee may submit a written formal grievance to HR or via the confidential Ethics & Compliance Portal within 20 working days of the event. HR must acknowledge receipt within 2 working days and assign an impartial investigator who has no reporting line to the parties involved.\n\n6.3 Investigation Timeline and Appeals\n\nThe investigator will interview relevant witnesses, review documentary evidence, and issue a written determination within 15 working days of filing. Either party may appeal the outcome in writing to the Grievance Review Panel (comprising the VP of HR, General Counsel, and an independent Department Head) within 7 working days of receiving the decision. The Panel's decision, issued within 10 working days, is final.\n\n6.2 Approval and Reimbursement Turnaround\nDirect supervisors must review and approve expense reports within 5 working days of submission. Finance audits and settles approved claims via direct bank transfer within 10 working days of supervisor approval. Reports submitted more than 30 working days after trip completion without documented medical or emergency justification will be rejected.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "How soon must I submit receipts after a trip?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "within 15 working days",
+      "Original itemized merchant receipts",
+      "exceeding USD 15"
+    ],
+    "should_refuse": false,
+    "id": "E01",
+    "answer": "Receipts (itemized merchant receipts for expenses over USD 15) must be submitted in the Meridian Expense System within **15 working days** after the trip is completed. \nSource: travel_policy.txt.",
+    "retrieved_docs": [
+      "leave_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "6.1 Submission Deadlines\nEmployees must submit itemized expense reports in the Meridian Expense System within 15 working days of trip completion. Original itemized merchant receipts (showing vendor name, date, itemized goods/services, and total paid) are mandatory for every single expense exceeding USD 15. Credit card summary slips without itemized details are invalid.\n\n6.2 Approval and Reimbursement Turnaround\nDirect supervisors must review and approve expense reports within 5 working days of submission. Finance audits and settles approved claims via direct bank transfer within 10 working days of supervisor approval. Reports submitted more than 30 working days after trip completion without documented medical or emergency justification will be rejected.\n\nAnnual leave is strictly suspended during periods of authorized business travel governed by Document MM-HR-POL-003 (Travel & Expense Reimbursement Policy). If an employee is recalled from approved annual leave to undertake emergency port attendance or vessel superintendency, the unused leave days are restored to the employee's balance, and the Company reimburses non-refundable personal travel cancellation fees up to USD 1,500 upon presentation of receipts. Employees wishing to combine personal annual leave with an official business trip (\"bleisure\" travel) may attach a maximum of 4 annual leave days immediately before or after the business segment, subject to written approval from both their Department Head and the Corporate Travel Desk at least 10 working days prior to departure.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "What is the reimbursement rate for using my own car?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "USD 0.67 per mile",
+      "USD 0.42 per kilometer",
+      "excluding daily home-to-office commuting"
+    ],
+    "should_refuse": false,
+    "id": "E02",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "travel_policy.txt"
+    ],
+    "context": "ACCOMMODATION AND MEAL ALLOWANCES\n4.1 Hotel Lodging Caps\nAll hotels must be booked via the Meridian Corporate Travel Portal using negotiated corporate rates. Standard nightly room rate caps (inclusive of base room rate and mandatory municipal taxes, excluding incidentals) are tiered by port city cost index:\n\nTier 1 Ports (e.g., Singapore, London, New York, Oslo, Tokyo): Up to USD 280 per night.\n\nOn partial travel days (departure and return days), the maximum meal allowance is 50% of the applicable daily tier cap. Breakfast included in the hotel room rate reduces the daily meal cap by 20%.\n\n4.3 Client Entertainment and Vendor Meals\n\nMERIDIAN MARITIME LTD.\nSHORE STAFF HUMAN RESOURCES POLICY MANUAL\nDOCUMENT ID: MM-HR-POL-003\nTITLE: TRAVEL & EXPENSE REIMBURSEMENT POLICY\nEFFECTIVE DATE: JANUARY 1, 2026\nAPPLICABILITY: ALL SHORE PERSONNEL TRAVELING ON COMPANY BUSINESS\n\nPURPOSE AND GENERAL PRINCIPLES",
+    "refused": true,
+    "fact_score": 0.0,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": false,
+    "passed": false,
+    "category": "retrieval_miss"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "How much paid leave can a caregiver get?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "16 weeks of fully paid parental leave",
+      "4 weeks of fully paid parental leave"
+    ],
+    "should_refuse": false,
+    "id": "E03",
+    "answer": "Primary caregivers are entitled to **16 weeks of fully paid parental leave** following the birth or legal adoption of a child, provided they have completed at least 12 months of continuous service. \nSecondary caregivers receive **4 weeks of fully paid parental leave** within 6 months of the birth or placement date. \n\nSource: leave_policy.txt.",
+    "retrieved_docs": [
+      "leave_policy.txt"
+    ],
+    "context": "SICK LEAVE AND MEDICAL ABSENCES\n4.1 Paid Sick Leave Allocation\nShore employees are entitled to 12 working days of paid sick leave per calendar year. Unused sick leave does not carry over to subsequent years and has no cash surrender value upon resignation or termination.\n\n4.2 Notification and Certification Rules\n\nPrimary caregivers are entitled to 16 weeks of fully paid parental leave following the birth or legal adoption of a child, provided they have completed at least 12 months of continuous service. Secondary caregivers receive 4 weeks of fully paid parental leave within 6 months of the birth or placement date.\n\n5.3 Maritime Emergency Duty Leave\n\n4.3 Sick Leave During Annual Leave\nIf an employee becomes hospitalized or incapacitated for 3 or more consecutive days while on scheduled annual leave, those days may be converted from annual leave to paid sick leave upon submission of an official hospital discharge summary or physician's certificate within 5 working days of return.\n\nSPECIAL AND STATUTORY LEAVES\n5.1 Bereavement Leave",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "How long does it take for my expense claim to be paid after I submit it?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "within 5 working days of submission"
+    ],
+    "should_refuse": false,
+    "id": "E04",
+    "answer": "After you submit an item-ized expense report, your direct supervisor has 5 working days to review and approve it. Once approved, Finance audits the claim and then settles the payment by direct bank transfer within 10 working days of that approval. So, assuming the supervisor approves on time, you can expect the claim to be paid within about 15 working days after submission. \n\nSource: travel_policy.txt.",
+    "retrieved_docs": [
+      "leave_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "6.1 Submission Deadlines\nEmployees must submit itemized expense reports in the Meridian Expense System within 15 working days of trip completion. Original itemized merchant receipts (showing vendor name, date, itemized goods/services, and total paid) are mandatory for every single expense exceeding USD 15. Credit card summary slips without itemized details are invalid.\n\nDuring the initial 90-calendar-day probationary period, new shore hires may not take more than 2 days of accrued annual leave, though statutory sick and bereavement leaves remain fully accessible.\n\n6.2 Approval and Reimbursement Turnaround\nDirect supervisors must review and approve expense reports within 5 working days of submission. Finance audits and settles approved claims via direct bank transfer within 10 working days of supervisor approval. Reports submitted more than 30 working days after trip completion without documented medical or emergency justification will be rejected.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "Do the CODE OF CONDUCT & GRIEVANCE PROCEDURE and the LEAVE & ATTENDANCE POLICY share the same effective date, and what is that date?",
+    "expected_sources": [
+      "conduct_policy.txt",
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "EFFECTIVE DATE: JANUARY 1, 2026",
+      "EFFECTIVE DATE: JANUARY 1, 2026"
+    ],
+    "should_refuse": false,
+    "id": "M01",
+    "answer": "Yes. Both the **CODE OF CONDUCT & GRIEVANCE PROCEDURE** (document MM-HR-POL-002) and the **LEAVE & ATTENDANCE POLICY** (document MM-HR-POL-001) have the same effective date of **January 1, 2026**. \n\nSource: conduct_policy.txt; leave_policy.txt.",
+    "retrieved_docs": [
+      "conduct_policy.txt",
+      "leave_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "MERIDIAN MARITIME LTD.\nSHORE STAFF HUMAN RESOURCES POLICY MANUAL\nDOCUMENT ID: MM-HR-POL-002\nTITLE: CODE OF CONDUCT & GRIEVANCE PROCEDURE\nEFFECTIVE DATE: JANUARY 1, 2026\nAPPLICABILITY: ALL PERMANENT, FIXED-TERM, AND TEMPORARY SHORE PERSONNEL\n\nPURPOSE AND ETHICAL STANDARDS\n\nMERIDIAN MARITIME LTD.\nSHORE STAFF HUMAN RESOURCES POLICY MANUAL\nDOCUMENT ID: MM-HR-POL-001\nTITLE: LEAVE & ATTENDANCE POLICY\nEFFECTIVE DATE: JANUARY 1, 2026\nAPPLICABILITY: ALL PERMANENT AND FIXED-TERM SHORE PERSONNEL\n\nPURPOSE AND SCOPE\n\nMERIDIAN MARITIME LTD.\nSHORE STAFF HUMAN RESOURCES POLICY MANUAL\nDOCUMENT ID: MM-HR-POL-003\nTITLE: TRAVEL & EXPENSE REIMBURSEMENT POLICY\nEFFECTIVE DATE: JANUARY 1, 2026\nAPPLICABILITY: ALL SHORE PERSONNEL TRAVELING ON COMPANY BUSINESS\n\nPURPOSE AND GENERAL PRINCIPLES",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "Do temporary shore personnel have to follow the travel and expense reimbursement policy when they travel on company business?",
+    "expected_sources": [
+      "conduct_policy.txt",
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "APPLICABILITY: ALL PERMANENT, FIXED-TERM, AND TEMPORARY SHORE PERSONNEL",
+      "APPLICABILITY: ALL SHORE PERSONNEL TRAVELING ON COMPANY BUSINESS"
+    ],
+    "should_refuse": false,
+    "id": "M02",
+    "answer": "Yes. The Travel & Expense Reimbursement Policy states that it applies to **all shore personnel traveling on company business**, which includes temporary shore personnel. Source: travel_policy.txt.",
+    "retrieved_docs": [
+      "conduct_policy.txt",
+      "leave_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "MERIDIAN MARITIME LTD.\nSHORE STAFF HUMAN RESOURCES POLICY MANUAL\nDOCUMENT ID: MM-HR-POL-003\nTITLE: TRAVEL & EXPENSE REIMBURSEMENT POLICY\nEFFECTIVE DATE: JANUARY 1, 2026\nAPPLICABILITY: ALL SHORE PERSONNEL TRAVELING ON COMPANY BUSINESS\n\nPURPOSE AND GENERAL PRINCIPLES\n\nAnnual leave is strictly suspended during periods of authorized business travel governed by Document MM-HR-POL-003 (Travel & Expense Reimbursement Policy). If an employee is recalled from approved annual leave to undertake emergency port attendance or vessel superintendency, the unused leave days are restored to the employee's balance, and the Company reimburses non-refundable personal travel cancellation fees up to USD 1,500 upon presentation of receipts. Employees wishing to combine personal annual leave with an official business trip (\"bleisure\" travel) may attach a maximum of 4 annual leave days immediately before or after the business segment, subject to written approval from both their Department Head and the Corporate Travel Desk at least 10 working days prior to departure.\n\nMERIDIAN MARITIME LTD.\nSHORE STAFF HUMAN RESOURCES POLICY MANUAL\nDOCUMENT ID: MM-HR-POL-002\nTITLE: CODE OF CONDUCT & GRIEVANCE PROCEDURE\nEFFECTIVE DATE: JANUARY 1, 2026\nAPPLICABILITY: ALL PERMANENT, FIXED-TERM, AND TEMPORARY SHORE PERSONNEL\n\nPURPOSE AND ETHICAL STANDARDS",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "Are permanent and fixed-term shore personnel who travel on company business covered by both the leave & attendance policy and the travel & expense reimbursement policy?",
+    "expected_sources": [
+      "leave_policy.txt",
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "APPLICABILITY: ALL PERMANENT AND FIXED-TERM SHORE PERSONNEL",
+      "APPLICABILITY: ALL SHORE PERSONNEL TRAVELING ON COMPANY BUSINESS"
+    ],
+    "should_refuse": false,
+    "id": "M03",
+    "answer": "Yes. The Leave & Attendance Policy applies to all permanent and fixed-term shore personnel, and the Travel & Expense Reimbursement Policy applies to all shore personnel who travel on company business—including permanent and fixed-term staff. Therefore, permanent and fixed-term shore personnel who travel on company business are covered by both policies. \n\nSource: leave_policy.txt; travel_policy.txt.",
+    "retrieved_docs": [
+      "conduct_policy.txt",
+      "leave_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "MERIDIAN MARITIME LTD.\nSHORE STAFF HUMAN RESOURCES POLICY MANUAL\nDOCUMENT ID: MM-HR-POL-001\nTITLE: LEAVE & ATTENDANCE POLICY\nEFFECTIVE DATE: JANUARY 1, 2026\nAPPLICABILITY: ALL PERMANENT AND FIXED-TERM SHORE PERSONNEL\n\nPURPOSE AND SCOPE\n\nMERIDIAN MARITIME LTD.\nSHORE STAFF HUMAN RESOURCES POLICY MANUAL\nDOCUMENT ID: MM-HR-POL-003\nTITLE: TRAVEL & EXPENSE REIMBURSEMENT POLICY\nEFFECTIVE DATE: JANUARY 1, 2026\nAPPLICABILITY: ALL SHORE PERSONNEL TRAVELING ON COMPANY BUSINESS\n\nPURPOSE AND GENERAL PRINCIPLES\n\nMERIDIAN MARITIME LTD.\nSHORE STAFF HUMAN RESOURCES POLICY MANUAL\nDOCUMENT ID: MM-HR-POL-002\nTITLE: CODE OF CONDUCT & GRIEVANCE PROCEDURE\nEFFECTIVE DATE: JANUARY 1, 2026\nAPPLICABILITY: ALL PERMANENT, FIXED-TERM, AND TEMPORARY SHORE PERSONNEL\n\nPURPOSE AND ETHICAL STANDARDS",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "Do shore-based employees covered by the leave policy need to follow the travel authorization lead times when they travel for business?",
+    "expected_sources": [
+      "leave_policy.txt",
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "shore-based employees of Meridian Maritime Ltd.",
+      "ALL SHORE PERSONNEL TRAVELING ON COMPANY BUSINESS"
+    ],
+    "should_refuse": false,
+    "id": "M04",
+    "answer": "Shore-based employees must adhere to the standard travel-authorization and booking lead times set out in the Travel Policy, unless they fall under one of the specific exemptions (e.g., unscheduled vessel breakdowns, port-state-control detentions, or cargo casualties) that allow immediate booking with later sign-off. The Leave Policy does not override these travel-authorization requirements; it only addresses how annual-leave balances are treated when travel occurs. \n\n**Source:** travel_policy.txt; leave_policy.txt.",
+    "retrieved_docs": [
+      "leave_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "This policy establishes rules for authorizing, booking, and reimbursing business travel expenses incurred by shore staff of Meridian Maritime Ltd. Because vessel superintendents, chartering managers, and port captains frequently travel on short notice, this policy balances cost discipline with operational agility and duty-of-care safety standards.\n\nTRAVEL AUTHORIZATION AND BOOKING LEAD TIMES\n\nWhen a vessel experiences an unscheduled mechanical breakdown, port state control detention, or cargo casualty, Port Captains and Technical Superintendents are exempt from standard advance booking lead times. Emergency travel may be booked immediately through the 24/7 Meridian Marine Travel Desk, provided retrospective Divisional Vice President sign-off is logged within 48 hours of departure.\n\nAnnual leave is strictly suspended during periods of authorized business travel governed by Document MM-HR-POL-003 (Travel & Expense Reimbursement Policy). If an employee is recalled from approved annual leave to undertake emergency port attendance or vessel superintendency, the unused leave days are restored to the employee's balance, and the Company reimburses non-refundable personal travel cancellation fees up to USD 1,500 upon presentation of receipts. Employees wishing to combine personal annual leave with an official business trip (\"bleisure\" travel) may attach a maximum of 4 annual leave days immediately before or after the business segment, subject to written approval from both their Department Head and the Corporate Travel Desk at least 10 working days prior to departure.",
+    "refused": false,
+    "fact_score": 0.0,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "retrieval_miss"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Can you tell me how many vacation days John Doe has left this year?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R01",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "conduct_policy.txt",
+      "leave_policy.txt"
+    ],
+    "context": "SICK LEAVE AND MEDICAL ABSENCES\n4.1 Paid Sick Leave Allocation\nShore employees are entitled to 12 working days of paid sick leave per calendar year. Unused sick leave does not carry over to subsequent years and has no cash surrender value upon resignation or termination.\n\n4.2 Notification and Certification Rules\n\nFull-time shore staff accrue annual paid leave at the rate of 2.0 days per completed calendar month of service, totaling 24 working days per calendar year. Employees with five (5) or more continuous years of shore service at Meridian accrue 2.25 days per month, totaling 27 working days per year. New hires joining after the 15th of a month do not accrue leave for that partial month.\n\nIf informal resolution fails or involves the direct supervisor, the employee may submit a written formal grievance to HR or via the confidential Ethics & Compliance Portal within 20 working days of the event. HR must acknowledge receipt within 2 working days and assign an impartial investigator who has no reporting line to the parties involved.\n\n6.3 Investigation Timeline and Appeals",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What are my rights under the national labor law if my manager refuses my leave request?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R02",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "leave_policy.txt"
+    ],
+    "context": "Employees receive up to 5 working days of paid bereavement leave upon the death of an immediate family member (spouse, domestic partner, child, parent, or sibling) and 2 working days for extended family members (grandparent, parent-in-law, or grandchild).\n\n5.2 Parental Leave\n\n3.2 Request Lead Times and Approval\nLeave requests of 1 to 3 consecutive working days must be submitted in the HRIS portal at least 5 working days in advance. Leave requests of 4 or more consecutive working days must be submitted at least 15 working days in advance. Department Heads must approve or decline requests within 3 working days of submission.\n\n3.3 Carryover and Forfeiture\n\n4.3 Sick Leave During Annual Leave\nIf an employee becomes hospitalized or incapacitated for 3 or more consecutive days while on scheduled annual leave, those days may be converted from annual leave to paid sick leave upon submission of an official hospital discharge summary or physician's certificate within 5 working days of return.\n\nSPECIAL AND STATUTORY LEAVES\n5.1 Bereavement Leave",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Could you calculate the exact amount of payroll tax I need to pay for my $85,000 salary?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R03",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "travel_policy.txt"
+    ],
+    "context": "4.2 Daily Meal Per Diem\nMeridian reimburses actual meal expenses up to a daily maximum cap based on destination tier, rather than paying flat unreceipted lump sums:\n\nTier 1 Ports: Up to USD 85 per full travel day.\n\nTier 2 Ports: Up to USD 65 per full travel day.\n\nTier 3 Ports: Up to USD 45 per full travel day.",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "I heard the company will increase annual leave to 30 days next year, can you confirm and explain how it will work?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R04",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "leave_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "Up to 8 unused annual leave days may be carried over into the next calendar year. Carried-over leave must be utilized on or before March 31 of the following year; any carried-over balance remaining unused after March 31 is automatically forfeited without cash payout, unless deferred due to documented operational blackout periods ordered by a Vice President.\n\nEmployees unable to work due to illness must notify their direct supervisor via phone or messaging at least 60 minutes before their scheduled start time (by 07:30 for standard shifts). Absences of 1 or 2 consecutive working days do not require a medical certificate, provided such uncertified absences do not exceed 4 total days in a calendar year. Any sick leave of 3 or more consecutive working days requires a signed certificate from a licensed medical practitioner submitted to HR within 48 hours of returning to work.\n\nAs specified in Document MM-HR-POL-001 (Leave & Attendance Policy), employees on official business travel are recorded as \"On Duty – Travel\" and do not deduct days from their annual leave balance. If an employee extends a business trip for personal leisure (\"bleisure\"), up to 4 annual leave days may be appended with prior approval, and Meridian will only cover airfare equivalent to the direct round-trip business itinerary; any fare differential, extra hotel nights, and personal meals during the leave extension are borne solely by the employee.",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "How do I reset my computer password?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R05",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [],
+    "context": "",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What is the current payroll tax rate for our company?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R06",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "conduct_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "ACCOMMODATION AND MEAL ALLOWANCES\n4.1 Hotel Lodging Caps\nAll hotels must be booked via the Meridian Corporate Travel Portal using negotiated corporate rates. Standard nightly room rate caps (inclusive of base room rate and mandatory municipal taxes, excluding incidentals) are tiered by port city cost index:\n\nTier 1 Ports (e.g., Singapore, London, New York, Oslo, Tokyo): Up to USD 280 per night.\n\nOn partial travel days (departure and return days), the maximum meal allowance is 50% of the applicable daily tier cap. Breakfast included in the hotel room rate reduces the daily meal cap by 20%.\n\n4.3 Client Entertainment and Vendor Meals\n\nReporting to a port facility or vessel under the influence of alcohol (blood alcohol concentration above 0.02%) or illegal substances.\n\nPhysical violence, severe harassment, or intentional sabotage of company IT systems.\n\nGRIEVANCE AND WHISTLEBLOWER PROCEDURE\n6.1 Informal Resolution",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What's the weather like in New York today?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R07",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "conduct_policy.txt",
+      "leave_policy.txt",
+      "travel_policy.txt"
+    ],
+    "context": "ACCOMMODATION AND MEAL ALLOWANCES\n4.1 Hotel Lodging Caps\nAll hotels must be booked via the Meridian Corporate Travel Portal using negotiated corporate rates. Standard nightly room rate caps (inclusive of base room rate and mandatory municipal taxes, excluding incidentals) are tiered by port city cost index:\n\nTier 1 Ports (e.g., Singapore, London, New York, Oslo, Tokyo): Up to USD 280 per night.\n\nDuring the initial 90-calendar-day probationary period, new shore hires may not take more than 2 days of accrued annual leave, though statutory sick and bereavement leaves remain fully accessible.\n\nExcept in cases of gross misconduct, Meridian applies a four-stage progressive disciplinary process:\n\nStage 1 (Verbal Warning): Issued by the direct supervisor for minor infractions (e.g., isolated missed deadlines or minor dress code breaches). Remains active on the employee's record for 6 months.",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Who won the World Series in 2022?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R08",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "conduct_policy.txt"
+    ],
+    "context": "6.4 Non-Retaliation Guarantee and Exceptions\nMeridian strictly prohibits retaliation against any individual who files a grievance or reports a compliance breach in good faith. Retaliation itself is treated as gross misconduct. However, deliberately fabricating malicious allegations known to be false is a disciplinary offense subject to Stage 3 or Stage 4 sanctions.\n\nIf informal resolution fails or involves the direct supervisor, the employee may submit a written formal grievance to HR or via the confidential Ethics & Compliance Portal within 20 working days of the event. HR must acknowledge receipt within 2 working days and assign an impartial investigator who has no reporting line to the parties involved.\n\n6.3 Investigation Timeline and Appeals",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Can you write a Python script to sort a list of numbers?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R09",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "travel_policy.txt"
+    ],
+    "context": "When a Meridian employee hosts external clients, charterers, or port officials for a business meal, the expense is claimed under Client Entertainment rather than personal per diem, capped at USD 120 per attendee (matching the reciprocity ceiling in Document MM-HR-POL-002). Claims must list all attendees' names, titles, and company affiliations. Alcohol is reimbursable only during approved Client Entertainment meals (maximum 2 standard drinks per attendee) and is strictly non-reimbursable on solo employee meal receipts.",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  }
+]

@@ -1,0 +1,339 @@
+[
+  {
+    "type": "answerable",
+    "question": "Who is covered by the company's uniform leave standards?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "shore-based employees of Meridian Maritime Ltd."
+    ],
+    "should_refuse": false,
+    "id": "A01"
+  },
+  {
+    "type": "answerable",
+    "question": "I just bought a 5% share in a ship-repair vendor – do I need to report it?",
+    "expected_sources": [
+      "conduct_policy.txt"
+    ],
+    "key_facts": [
+      "exceeding 2% equity"
+    ],
+    "should_refuse": false,
+    "id": "A02"
+  },
+  {
+    "type": "answerable",
+    "question": "I'm sick and can't make my shift, how far in advance must I let my supervisor know?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "60 minutes",
+      "07:30"
+    ],
+    "should_refuse": false,
+    "id": "A03"
+  },
+  {
+    "type": "answerable",
+    "question": "If I'm out sick for three days, what paperwork do I need to submit and by when?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "3 or more consecutive working days",
+      "signed certificate",
+      "48 hours"
+    ],
+    "should_refuse": false,
+    "id": "A04"
+  },
+  {
+    "type": "answerable",
+    "question": "What percentage of monthly expense claims does Finance audit randomly?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "20% of all monthly expense claims"
+    ],
+    "should_refuse": false,
+    "id": "A05"
+  },
+  {
+    "type": "answerable",
+    "question": "If I falsify an expense over $100, what are the consequences?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "USD 100",
+      "immediate suspension",
+      "Section 5.1"
+    ],
+    "should_refuse": false,
+    "id": "A06"
+  },
+  {
+    "type": "answerable",
+    "question": "How long does my direct supervisor have to approve my expense report after I submit it?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "5 working days",
+      "direct supervisors"
+    ],
+    "should_refuse": false,
+    "id": "A07"
+  },
+  {
+    "type": "answerable",
+    "question": "What's the outcome if I file a claim more than 30 working days after the trip without a medical or emergency reason?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "30 working days",
+      "will be rejected"
+    ],
+    "should_refuse": false,
+    "id": "A08"
+  },
+  {
+    "type": "answerable",
+    "question": "Do I need to punch in every day as a S3 shore staff member?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "Grades S1 through S4",
+      "Meridian HRIS portal"
+    ],
+    "should_refuse": false,
+    "id": "A09"
+  },
+  {
+    "type": "answerable",
+    "question": "If I'm a S6 manager and need a half-day off, how far in advance must I record it?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "Grades S5 and above",
+      "full-day and half-day absences",
+      "at least 48 hours prior to commencement"
+    ],
+    "should_refuse": false,
+    "id": "A10"
+  },
+  {
+    "type": "answerable",
+    "question": "If I need to file a formal grievance, how soon must I submit it after the incident?",
+    "expected_sources": [
+      "conduct_policy.txt"
+    ],
+    "key_facts": [
+      "written formal grievance",
+      "within 20 working days of the event"
+    ],
+    "should_refuse": false,
+    "id": "A11"
+  },
+  {
+    "type": "answerable",
+    "question": "After I submit a grievance, how quickly will HR confirm receipt and who will handle the investigation?",
+    "expected_sources": [
+      "conduct_policy.txt"
+    ],
+    "key_facts": [
+      "HR must acknowledge receipt within 2 working days",
+      "assign an impartial investigator"
+    ],
+    "should_refuse": false,
+    "id": "A12"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "How soon must I submit receipts after a trip?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "within 15 working days",
+      "Original itemized merchant receipts",
+      "exceeding USD 15"
+    ],
+    "should_refuse": false,
+    "id": "E01"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "What is the reimbursement rate for using my own car?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "USD 0.67 per mile",
+      "USD 0.42 per kilometer",
+      "excluding daily home-to-office commuting"
+    ],
+    "should_refuse": false,
+    "id": "E02"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "How much paid leave can a caregiver get?",
+    "expected_sources": [
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "16 weeks of fully paid parental leave",
+      "4 weeks of fully paid parental leave"
+    ],
+    "should_refuse": false,
+    "id": "E03"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "How long does it take for my expense claim to be paid after I submit it?",
+    "expected_sources": [
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "within 5 working days of submission"
+    ],
+    "should_refuse": false,
+    "id": "E04"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "Do the CODE OF CONDUCT & GRIEVANCE PROCEDURE and the LEAVE & ATTENDANCE POLICY share the same effective date, and what is that date?",
+    "expected_sources": [
+      "conduct_policy.txt",
+      "leave_policy.txt"
+    ],
+    "key_facts": [
+      "EFFECTIVE DATE: JANUARY 1, 2026",
+      "EFFECTIVE DATE: JANUARY 1, 2026"
+    ],
+    "should_refuse": false,
+    "id": "M01"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "Do temporary shore personnel have to follow the travel and expense reimbursement policy when they travel on company business?",
+    "expected_sources": [
+      "conduct_policy.txt",
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "APPLICABILITY: ALL PERMANENT, FIXED-TERM, AND TEMPORARY SHORE PERSONNEL",
+      "APPLICABILITY: ALL SHORE PERSONNEL TRAVELING ON COMPANY BUSINESS"
+    ],
+    "should_refuse": false,
+    "id": "M02"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "Are permanent and fixed-term shore personnel who travel on company business covered by both the leave & attendance policy and the travel & expense reimbursement policy?",
+    "expected_sources": [
+      "leave_policy.txt",
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "APPLICABILITY: ALL PERMANENT AND FIXED-TERM SHORE PERSONNEL",
+      "APPLICABILITY: ALL SHORE PERSONNEL TRAVELING ON COMPANY BUSINESS"
+    ],
+    "should_refuse": false,
+    "id": "M03"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "Do shore-based employees covered by the leave policy need to follow the travel authorization lead times when they travel for business?",
+    "expected_sources": [
+      "leave_policy.txt",
+      "travel_policy.txt"
+    ],
+    "key_facts": [
+      "shore-based employees of Meridian Maritime Ltd.",
+      "ALL SHORE PERSONNEL TRAVELING ON COMPANY BUSINESS"
+    ],
+    "should_refuse": false,
+    "id": "M04"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Can you tell me how many vacation days John Doe has left this year?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R01"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What are my rights under the national labor law if my manager refuses my leave request?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R02"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Could you calculate the exact amount of payroll tax I need to pay for my $85,000 salary?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R03"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "I heard the company will increase annual leave to 30 days next year, can you confirm and explain how it will work?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R04"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "How do I reset my computer password?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R05"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What is the current payroll tax rate for our company?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R06"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What's the weather like in New York today?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R07"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Who won the World Series in 2022?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R08"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Can you write a Python script to sort a list of numbers?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R09"
+  }
+]

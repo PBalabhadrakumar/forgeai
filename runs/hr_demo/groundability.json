@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "Annual leave entitlements",
+    "verdict": "supported",
+    "evidence": "Annual leave is strictly suspended during periods of authorized business travel governed by Document MM-HR-POL-003 (Travel & Expense Reimbursement Policy).",
+    "source": "leave_policy.txt",
+    "reason": "The excerpts provide concrete rules on annual leave usage."
+  },
+  {
+    "topic": "Sick leave procedures",
+    "verdict": "supported",
+    "evidence": "Shore employees are entitled to 12 working days of paid sick leave per calendar year.",
+    "source": "leave_policy.txt",
+    "reason": "The excerpts give concrete rules on sick-leave entitlement and procedures."
+  },
+  {
+    "topic": "Travel expense reimbursement rules",
+    "verdict": "supported",
+    "evidence": "the Company reimburses non-refundable personal travel cancellation fees up to USD 1,500 upon presentation of receipts.",
+    "source": "leave_policy.txt",
+    "reason": "the excerpts provide specific reimbursement rules"
+  },
+  {
+    "topic": "Payroll tax information",
+    "verdict": "unsupported",
+    "evidence": "",
+    "source": "",
+    "reason": "No document text shares any keyword with this topic."
+  },
+  {
+    "topic": "Leave balance inquiries",
+    "verdict": "supported",
+    "evidence": "Up to 8 unused annual leave days may be carried over into the next calendar year.",
+    "source": "leave_policy.txt",
+    "reason": "The excerpts provide specific rules governing leave balances."
+  },
+  {
+    "topic": "Policy citation references",
+    "verdict": "supported",
+    "evidence": "DOCUMENT ID: MM-HR-POL-003 TITLE: TRAVEL & EXPENSE REIMBURSEMENT POLICY",
+    "source": "travel_policy.txt",
+    "reason": "The excerpts provide concrete policy IDs and titles for citation"
+  },
+  {
+    "topic": "Eligibility criteria for leave",
+    "verdict": "supported",
+    "evidence": "Primary caregivers are entitled to 16 weeks of fully paid parental leave following the birth or legal adoption of a child, provided they have completed at least 12 months of continuous service.",
+    "source": "leave_policy.txt",
+    "reason": "The excerpts provide concrete eligibility rules for multiple leave types."
+  },
+  {
+    "topic": "Travel booking process",
+    "verdict": "supported",
+    "evidence": "Emergency travel may be booked immediately through the 24/7 Meridian Marine Travel Desk, provided retrospective Divisional Vice President sign-off is logged within 48 hours of departure.",
+    "source": "travel_policy.txt",
+    "reason": "The excerpts provide concrete rules for travel booking, including emergency procedures."
+  }
+]

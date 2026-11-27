@@ -1,0 +1,18 @@
+You are a strict grader of a document-based assistant.
+
+QUESTION: <<Q>>
+
+RETRIEVED CONTEXT (the only information the assistant was allowed to use):
+<<CONTEXT>>
+
+ASSISTANT ANSWER:
+<<ANSWER>>
+
+Decide whether EVERY factual claim in the ANSWER is supported by the RETRIEVED CONTEXT.
+Rules:
+- The length, tone and style of the answer do not matter. A short answer is not better or worse than a long one.
+- A "Source:" line is not a claim.
+- If the answer only says it has no information, return grounded true.
+- If any number, deadline, rule or condition in the answer is missing from the context or different from it, return grounded false.
+
+Return ONLY JSON: {"grounded": true | false, "unsupported_claims": ["..."]}

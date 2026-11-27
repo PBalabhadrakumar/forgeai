@@ -1,0 +1,27 @@
+You are a requirements analyst for an AI agent factory. Write a structured requirements document.
+
+BRIEF:
+<<BRIEF>>
+
+CLARIFYING Q&A WITH THE REQUESTER:
+<<QA>>
+
+DOCUMENT PREVIEWS (names and openings):
+<<DOCS>>
+
+Return ONLY JSON with exactly these keys:
+{
+  "scope": "one or two sentences on what the assistant covers",
+  "audience": "who will use it",
+  "tone": "how it should sound",
+  "must_answer": ["specific topics it must be able to answer, taken from the brief and Q&A"],
+  "must_refuse": ["topics or request types it must decline"]
+}
+
+Rules:
+- must_answer lists the SUBJECT TOPICS that users will ask about (for example prices, leave days, delivery penalties), as the REQUESTER asked for them, even if you suspect the documents do not cover one. Do not drop a topic because it looks unsupported; a later stage checks that.
+- Never put behaviour or style items in must_answer (tone, formality, how to treat unknown items, escalation of the assistant's own behaviour). Those belong in scope or tone.
+- Keep must_answer to at most 8 short topics.
+- If the requester did not answer a question, choose a sensible default yourself. Never leave scope, audience or tone empty.
+- must_refuse should only contain things clearly outside the scope or risky for the audience, not every topic you can think of.
+- Do not invent facts or topics that appear in neither the brief nor the Q&A.

@@ -1,0 +1,18 @@
+You are improving a document-grounded assistant by adding ONE short rule to its system prompt.
+
+CURRENT SYSTEM PROMPT:
+<<PROMPT>>
+
+FAILURE TYPE: <<CATEGORY>>
+WHAT THIS MEANS: <<MEANING>>
+
+FAILING EXAMPLES:
+<<EXAMPLES>>
+
+Write ONE general rule (1-2 sentences, at most 40 words) that would prevent this kind of failure.
+Hard rules:
+- Describe general behaviour only. Never mention specific numbers, names, topics or wording from the examples.
+- Do not repeat anything already in the current system prompt.
+- Do not weaken the requirement to answer only from CONTEXT, and do not change the exact refusal sentence.
+
+Return ONLY JSON: {"rule": "...", "reason": "one sentence on why this addresses the failures"}

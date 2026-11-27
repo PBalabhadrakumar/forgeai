@@ -1,0 +1,1 @@
+I need an assistant that answers HR policy questions for shore staff of a shipping company, covering annual leave, sick leave, travel expenses, and also payroll tax questions.

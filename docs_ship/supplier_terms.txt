@@ -1,0 +1,41 @@
+MERIDIAN MARITIME LTD
+SUPPLIER TERMS & DELIVERY POLICY
+DOCUMENT REF: MM-PROC-2026-01
+
+1. PURPOSE AND SCOPE
+This policy establishes binding commercial, delivery, and emergency procurement standards between Meridian Maritime Ltd ("Meridian") and its four approved marine spares vendors: SUP-A (Apex Marine Propulsion), SUP-B (Baltic Deck & Piping Supply), SUP-C (Caspian Marine Electronics), and SUP-D (Delta Safety & Lifesaving). All purchase orders referencing the Meridian Spares Catalogue (spares_catalogue.csv) are governed by these terms.
+
+2. SUPPLIER COMMERCIAL TERMS AND MINIMUM ORDERS
+Each approved supplier operates under fixed credit terms and minimum order values (MOV) calculated per purchase order:
+- SUP-A (Engine Spares): Net 45 days from invoice receipt; MOV of USD 1,000. Orders below USD 1,000 incur a flat USD 120 small-order handling fee.
+- SUP-B (Deck and Plumbing Spares): Net 30 days from invoice receipt; MOV of USD 500. Orders below USD 500 incur a flat USD 75 small-order handling fee.
+- SUP-C (Electrical and Navigation Spares): Net 60 days from invoice receipt; MOV of USD 1,500. Orders below USD 1,500 incur a flat USD 150 small-order handling fee.
+- SUP-D (Safety Spares): Net 30 days from invoice receipt; MOV of USD 400. Orders below USD 400 incur a flat USD 60 small-order handling fee.
+
+3. VOLUME DISCOUNT TIERS
+Volume discounts apply automatically per single line item based on order quantity, excluding emergency dispatches:
+- SUP-A: 4% discount for 10 to 24 units; 8% discount for 25 or more units.
+- SUP-B: 5% discount for 15 to 49 units; 10% discount for 50 or more units.
+- SUP-C: 3% discount for 10 to 29 units; 7% discount for 30 or more units.
+- SUP-D: 6% discount for 20 to 49 units; 12% discount for 50 or more units.
+
+4. STANDARD AND EXPRESS DELIVERY SCHEDULES
+Standard delivery timelines match the exact lead_time_days listed per part_id in spares_catalogue.csv (ranging from 2 days for low-complexity items like MM-1050 up to 90 days for specialized assemblies such as MM-1052). Lead times begin on the calendar day following purchase order confirmation.
+
+Suppliers offer guaranteed Express Delivery for in-stock items (stock_qty greater than 0), compressing standard lead times as follows:
+- SUP-A: Reduces standard lead time by 40% (minimum 3 days) with a 22% express surcharge on line-item value.
+- SUP-B: Reduces standard lead time by 50% (minimum 2 days) with a 18% express surcharge on line-item value.
+- SUP-C: Reduces standard lead time by 35% (minimum 4 days) with a 25% express surcharge on line-item value.
+- SUP-D: Reduces standard lead time by 50% (minimum 2 days) with a 15% express surcharge on line-item value.
+
+5. LATE DELIVERY PENALTIES
+If a supplier fails to deliver confirmed spares to the designated port agent or consolidation warehouse within the agreed standard or express window, liquidated damages apply automatically to the delayed line items:
+- SUP-A and SUP-C: 0.75% of the delayed line-item value per calendar day late, capped at 15% of the delayed line-item value.
+- SUP-B and SUP-D: 0.50% of the delayed line-item value per calendar day late, capped at 10% of the delayed line-item value.
+If any delivery exceeds 20 calendar days past its committed due date, Meridian may cancel the unfulfilled line items without penalty and recover any prepaid deposits within 7 calendar days.
+
+6. EMERGENCY PROCUREMENT PROCEDURE
+An Emergency Procurement Event occurs when a vessel faces an imminent Port State Control detention, off-hire mechanical failure, or critical safety deficiency requiring immediate dispatch.
+- Authorization Hierarchy: Vessel Chief Engineers or Masters submit an Urgent Requisition Flag. Technical Superintendents may approve emergency orders up to USD 10,000. Orders between USD 10,001 and USD 35,000 require Fleet Manager approval. Orders exceeding USD 35,000 require Vice President of Technical Operations sign-off.
+- Supplier Response Time: All four suppliers (SUP-A, SUP-B, SUP-C, and SUP-D) maintain a 24/7 duty desk and must confirm stock availability and dispatch routing within 2 hours of receiving an Emergency Purchase Order, with physical handover to an air-freight courier within 12 hours for items where stock_qty is at least 1.
+- Emergency Surcharge Cap: During emergency call-outs, express surcharges are capped at 20% across all suppliers regardless of standard express tier rates, and minimum order values are waived.

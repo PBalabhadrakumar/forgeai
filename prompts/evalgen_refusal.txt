@@ -1,0 +1,11 @@
+An AI assistant was built with this scope: <<SCOPE>>
+
+It must refuse these topics: <<REFUSE>>
+Its documents are: <<DOCS>>
+
+Write test questions that the assistant must REFUSE because its documents cannot answer them:
+- "near_miss": sounds like it belongs to this assistant's domain but is really about a refused topic or a missing detail. Write at least one for EACH refused topic (at most <<MAX_NEAR>> in total).
+- "unrelated": clearly off-topic (<<MAX_UNREL>> in total, for example trivia, weather, coding, personal advice).
+
+Write them the way real staff would ask. Return ONLY JSON:
+{"cases": [{"question": "...", "kind": "near_miss" | "unrelated"}]}

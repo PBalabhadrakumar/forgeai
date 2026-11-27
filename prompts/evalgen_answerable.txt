@@ -1,0 +1,12 @@
+Below is an excerpt from a company document. Write <<N>> different questions that an employee might ask, each answerable ONLY from this excerpt.
+
+EXCERPT (from <<DOC>>):
+<<TEXT>>
+
+Rules:
+- Write questions the way real staff talk. Never say "the excerpt" or "the document".
+- Vary the style: some direct, some about a specific situation.
+- For each question give "key_facts": 1-3 short strings (a number, deadline, name or rule) copied EXACTLY, character for character, from the excerpt. These are what a correct answer must contain.
+- Skip the excerpt (return an empty list) if it holds no concrete facts.
+
+Return ONLY JSON: {"cases": [{"question": "...", "key_facts": ["...", "..."]}]}

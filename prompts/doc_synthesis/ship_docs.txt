@@ -1,0 +1,8 @@
+Generate a synthetic document set for testing an AI agent factory. Company: Meridian Maritime Ltd, a shipping company. Topic: ship spares procurement. Output each file separately, with the exact file name as a heading.
+
+FILE 1: spares_catalogue.csv. A CSV with a header row and exactly 60 data rows. Columns: part_id, description, category, unit_price_usd, stock_qty, lead_time_days, supplier_id, vessel_class. Four suppliers SUP-A to SUP-D, realistic values, no commas inside fields.
+FILE 2: supplier_terms.txt. Supplier Terms & Delivery Policy, 700-900 words: payment terms, volume discounts, delivery times, express surcharge, minimum orders, late delivery penalties, emergency procurement.
+FILE 3: warranty_returns.txt. Warranty & Returns Policy, 700-900 words: warranty periods, claim deadlines, return window, restocking fees, who pays shipping, refund/replacement timing.
+
+Use concrete numbers everywhere, keep the files consistent, and include 2-3 facts that connect across files.
+Do NOT include anything about customs duties, import taxes, fuel procurement or insurance. Those topics must be missing on purpose.

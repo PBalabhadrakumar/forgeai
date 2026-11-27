@@ -1,0 +1,37 @@
+MERIDIAN MARITIME LTD
+WARRANTY & RETURNS POLICY
+DOCUMENT REF: MM-PROC-2026-02
+
+1. GENERAL COVERAGE
+This policy governs post-delivery warranty claims, defective unit replacements, and non-defective stock returns for all ship spares procured from SUP-A, SUP-B, SUP-C, and SUP-D under the Meridian Spares Catalogue (spares_catalogue.csv). Warranty periods commence on the date of confirmed onboard installation or 60 calendar days after delivery to Meridian's shore warehouse, whichever occurs first.
+
+2. WARRANTY DURATION BY SPARES CATEGORY
+All approved suppliers honor fixed minimum warranty periods stratified by technical category:
+- Engine (SUP-A): 18 months or 4,000 running hours, whichever comes first.
+- Navigation (SUP-C): 24 months from installation.
+- Electrical (SUP-C): 18 months from installation.
+- Safety (SUP-D): 24 months from installation (excluding single-use hydrostatic release units such as MM-1035, which carry a 12-month shelf-life defect warranty).
+- Deck (SUP-B): 12 months from installation.
+- Plumbing (SUP-B): 12 months from installation.
+
+3. FILING A WARRANTY CLAIM AND DEADLINES
+When a spare part fails prematurely or arrives damaged, the vessel Chief Engineer or Technical Superintendent must submit a Non-Conformance Report (NCR) via the Meridian Procurement Portal.
+- Transit Damage or Dead-on-Arrival (DOA): Must be filed within 7 calendar days of vessel delivery receipt.
+- In-Service Operational Failure: Must be filed within 14 calendar days of discovering the defect while within the active warranty window.
+Each NCR must include the original purchase order number, part_id, serial or batch number, high-resolution photographs, and operating log extracts (mandatory for Engine and Navigation parts). Claims submitted after the 7-day DOA or 14-day operational failure deadlines are automatically rejected.
+
+4. RETURN WINDOW AND RESTOCKING FEES
+Unused, unopened spares ordered in error by Meridian (for example, incorrect vessel_class specification) may be returned within 30 calendar days of initial warehouse receipt, subject to the following restocking fees:
+- Standard Catalogue Stock Items: 15% restocking fee deducted from the original purchase price.
+- Long-Lead Custom or Made-to-Order Spares (items with a catalogue lead_time_days of 45 days or longer, such as MM-1001, MM-1019, MM-1052, and MM-1058): 30% restocking fee.
+Items returned after 30 calendar days, or items with broken anti-tamper seals, missing certification tags, or corrosion from improper onboard storage, are ineligible for return.
+
+5. RETURN SHIPPING LIABILITY
+Responsibility for return freight and port handling charges depends strictly on the reason for return:
+- Defective, Damaged, or Wrong Item Shipped by Supplier: The responsible supplier (SUP-A, SUP-B, SUP-C, or SUP-D) bears 100% of return shipping costs from the nearest major hub port and must issue a prepaid return airway bill within 3 business days of NCR validation.
+- Meridian Ordering Error or Surplus Return: Meridian bears 100% of return freight costs to the supplier's designated shore facility, in addition to the applicable 15% or 30% restocking fee.
+
+6. REPLACEMENT AND REFUND PROCESSING TIMELINES
+Once an NCR or return authorization is approved, suppliers must execute remedies within strict service-level timelines:
+- Warranty Replacement Dispatch: For parts currently in stock (stock_qty greater than 0), the supplier must dispatch a replacement unit within 5 calendar days of NCR approval at zero cost to Meridian. For out-of-stock parts, replacement lead time may not exceed 50% of the part's standard lead_time_days listed in spares_catalogue.csv.
+- Credit Notes and Cash Refunds: Approved monetary refunds for returned surplus stock or unreplaceable defective parts must be issued as a credit note within 10 calendar days of physical inspection at the supplier's warehouse, or settled via direct bank transfer within 15 calendar days upon Meridian's written request.
