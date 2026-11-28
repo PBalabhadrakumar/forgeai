@@ -1,0 +1,691 @@
+[
+  {
+    "type": "answerable",
+    "question": "If I need to delay my start date, what's the fee and how much notice do I need to give?",
+    "expected_sources": [
+      "admissions_policy.txt"
+    ],
+    "key_facts": [
+      "USD 150 deferral administration fee",
+      "21 calendar days"
+    ],
+    "should_refuse": false,
+    "id": "A01",
+    "answer": "The fee for a one-time admission deferral is USD 150, and you must submit a written request at least 21 calendar days before classes start. \n\nSource: admissions_policy.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "For the 2026-2027 academic year, BrightPath University allocates USD 4.2 million toward merit scholarships, need-based grants, and family fee concessions. All awards apply strictly as tuition or hostel fee waivers and carry no direct cash disbursement. A student may hold only one institutional merit or need-based award at any given time; if eligible for multiple schemes, the Financial Aid Committee automatically awards the higher-value benefit.\n\n2. MERIT-BASED SCHOLARSHIP TIERS\n\nStudents whose scholarship is revoked or whose need-based application is declined due to sudden documented family financial hardship (such as bereavement or involuntary parental job loss) may submit a written appeal to the Financial Aid Appeals Board within 14 calendar days of the decision notice. Appeals are adjudicated within 10 business days, and the Board's ruling is final.\n\nMove-in begins 4 calendar days before the start of classes between 08:00 and 18:00. Students arriving more than 48 hours after their scheduled move-in date without notifying the Residential Life Office forfeit their room reservation and incur a USD 200 late cancellation fee.\n- Quiet Hours: Sunday through Thursday from 22:00 to 07:00, and Friday through Saturday from 24:00 to 08:00.\n\nAdmitted students who have paid the USD 750 deposit may request a one-time admission deferral of up to 1 semester (maximum 6 months) by submitting a written request at least 21 calendar days before classes start, subject to a USD 150 deferral administration fee. Students who withdraw after paying first-semester tuition receive refunds according to the following strict schedule:\n- Withdrawal 15 or more calendar days before semester start: 100% tuition refund (excluding the USD 750 Seat Confirmation Deposit).\n- Withdrawal between 1 and 14 calendar days before semester start: 75% tuition refund.\n\n- Academic Probation Grace Period: If a recipient's CGPA drops below the required threshold by no more than 0.25 points, the award is placed on Scholarship Probation for 1 semester at 50% of its original value. If the required CGPA is not restored by the end of that probationary semester, the scholarship is permanently revoked.\n\n6. APPEALS PROCEDURE",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "I'm thinking of dropping out right before classes kick off, specifically 10 days prior. What percentage of my tuition do I get back?",
+    "expected_sources": [
+      "admissions_policy.txt"
+    ],
+    "key_facts": [
+      "75% tuition refund"
+    ],
+    "should_refuse": false,
+    "id": "A02",
+    "answer": "You would receive a 75% refund of your tuition. \n\nSource: admissions_policy.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "hostel_rules.txt"
+    ],
+    "context": "Admitted students who have paid the USD 750 deposit may request a one-time admission deferral of up to 1 semester (maximum 6 months) by submitting a written request at least 21 calendar days before classes start, subject to a USD 150 deferral administration fee. Students who withdraw after paying first-semester tuition receive refunds according to the following strict schedule:\n- Withdrawal 15 or more calendar days before semester start: 100% tuition refund (excluding the USD 750 Seat Confirmation Deposit).\n- Withdrawal between 1 and 14 calendar days before semester start: 75% tuition refund.\n\n- Withdrawal during Week 1 or Week 2 of classes (days 1 to 14 of term): 40% tuition refund.\n- Withdrawal on or after Day 15 of term: 0% refund.\n\n6. CAMPUS HOUSING PRIORITY AND ORIENTATION\n\nStudents wishing to vacate campus housing mid-year must submit a written Contract Release Request at least 30 calendar days before the end of the Fall Semester. Early withdrawal during an active semester incurs an early termination penalty equal to 25% of the remaining semester housing fee, except in cases of formal university withdrawal or approved academic exchange. At final check-out, rooms must be cleared by 12:00 noon on June 20, 2027; late check-out incurs a USD 60 per day charge, and any structural or furniture damage is deducted directly from the USD 400 Hostel Security Deposit.\n\nMove-in begins 4 calendar days before the start of classes between 08:00 and 18:00. Students arriving more than 48 hours after their scheduled move-in date without notifying the Residential Life Office forfeit their room reservation and incur a USD 200 late cancellation fee.\n- Quiet Hours: Sunday through Thursday from 22:00 to 07:00, and Friday through Saturday from 24:00 to 08:00.\n\n- Spring Intake Deadline: November 10, 2026 (decisions released by December 1, 2026).\nCandidates applying to Engineering, Computer Science, or Economics must complete the 90-minute BrightPath Quantitative & Logical Aptitude Test (BPU-QLAT), scored out of 100 points. A minimum BPU-QLAT score of 62 is required for admission, while a score of 88 or higher automatically qualifies the applicant for merit scholarship consideration under Document BPU-SSS-2026-03 (Scholarships & Fee Concessions Guide).\n\n4. TUITION FEES, SEAT CONFIRMATION, AND ENROLMENT HOLDS",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "If a family's income is just under $18k, do they get any help with hostel fees besides the tuition waiver?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "75% tuition fee waiver"
+    ],
+    "should_refuse": false,
+    "id": "A03",
+    "answer": "Yes. If a family's verified annual gross household income is just under $18,000, the Need-Based Access Grant provides a 75 % tuition fee waiver **and** a 50 % waiver on Tier 2 or Tier 3 hostel fees (under Document BPU-SSS-2026-02). \n\nSource: scholarship_guide.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "The Need-Based Access Grant supports admitted students whose verified annual gross household income is below USD 32,000. Applicants must submit certified tax returns or income statements via the Financial Aid Portal by July 15, 2026 (for Fall) or December 10, 2026 (for Spring).\n- Household income under USD 18,000/year: 75% tuition fee waiver plus a 50% waiver on Tier 2 or Tier 3 hostel fees under Document BPU-SSS-2026-02.\n- Household income between USD 18,000 and USD 31,999/year: 40% tuition fee waiver.\n\n4. SIBLING AND ALUMNI FEE CONCESSIONS\n\nIncoming undergraduate and postgraduate applicants are evaluated automatically upon admission without a separate essay if they meet the following academic thresholds defined in Document BPU-SSS-2026-01 (Admissions & Enrolment Policy):\n- Chancellor's Excellence Award (25 seats/year): Covers 100% of annual base tuition (USD 14,800 UG / USD 17,200 PG) plus a 50% waiver on Tier 2 or Tier 3 on-campus hostel fees under Document BPU-SSS-2026-02. Requires at least 94% in Grade 12 (or 3.85 CGPA for PG) and a BPU-QLAT score of 92 or above where applicable.\n\nFor the 2026-2027 academic year, BrightPath University allocates USD 4.2 million toward merit scholarships, need-based grants, and family fee concessions. All awards apply strictly as tuition or hostel fee waivers and carry no direct cash disbursement. A student may hold only one institutional merit or need-based award at any given time; if eligible for multiple schemes, the Financial Aid Committee automatically awards the higher-value benefit.\n\n2. MERIT-BASED SCHOLARSHIP TIERS\n\n- Tier 3 (Triple Occupancy Room with Shared Floor Bath — Northgate, Maple & Cedar Halls): USD 2,500 per semester (USD 5,000/year).\nAll new residents must pay a one-time refundable Hostel Security Deposit of USD 400 prior to key handover. Recipients of the BrightPath Chancellor's Excellence Award or Need-Based Access Grant under Document BPU-SSS-2026-03 receive a 50% fee waiver on Tier 2 or Tier 3 hostel charges (waiver does not apply to Tier 1 single rooms).\n\n3. CHECK-IN, CURFEW, AND GUEST REGULATIONS\n\nTo maintain active enrolment status, students must maintain a minimum 75% class attendance rate per course and a cumulative GPA of at least 2.00 (undergraduate) or 2.50 (postgraduate). Students falling below 75% attendance in any course without documented medical or family emergency leave are barred from sitting the final examination for that module.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "My friend is the second child in the family to enroll full-time here, but she doesn't have a merit scholarship. What discount can she claim?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "15% annual tuition discount",
+      "second and each subsequent sibling"
+    ],
+    "should_refuse": false,
+    "id": "A04",
+    "answer": "Your friend can claim the **Sibling Concession**, which provides a 15% annual tuition discount for the second and each subsequent sibling who is concurrently enrolled full-time at BrightPath University. \n\nSource: scholarship_guide.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "Students who do not hold a Merit Scholarship or Need-Based Access Grant may claim one of the following supplementary concessions:\n- Sibling Concession: A 15% annual tuition discount is granted to the second and each subsequent sibling concurrently enrolled full-time at BrightPath University.\n- Alumni Legacy Concession: A 10% annual tuition discount is granted to children or spouses of BrightPath degree graduates upon verification of the alumnus's graduation certificate and student ID number.\n\nFor the 2026-2027 academic year, BrightPath University allocates USD 4.2 million toward merit scholarships, need-based grants, and family fee concessions. All awards apply strictly as tuition or hostel fee waivers and carry no direct cash disbursement. A student may hold only one institutional merit or need-based award at any given time; if eligible for multiple schemes, the Financial Aid Committee automatically awards the higher-value benefit.\n\n2. MERIT-BASED SCHOLARSHIP TIERS\n\nStudents whose scholarship is revoked or whose need-based application is declined due to sudden documented family financial hardship (such as bereavement or involuntary parental job loss) may submit a written appeal to the Financial Aid Appeals Board within 14 calendar days of the decision notice. Appeals are adjudicated within 10 business days, and the Board's ruling is final.\n\nAdmitted students who have paid the USD 750 deposit may request a one-time admission deferral of up to 1 semester (maximum 6 months) by submitting a written request at least 21 calendar days before classes start, subject to a USD 150 deferral administration fee. Students who withdraw after paying first-semester tuition receive refunds according to the following strict schedule:\n- Withdrawal 15 or more calendar days before semester start: 100% tuition refund (excluding the USD 750 Seat Confirmation Deposit).\n- Withdrawal between 1 and 14 calendar days before semester start: 75% tuition refund.\n\nBrightPath University (\"BrightPath\" or \"the University\") operates two annual academic intakes across its 14 undergraduate and 8 postgraduate degree programs: the Fall Semester (commencing August 24, 2026) and the Spring Semester (commencing January 18, 2027). Total campus enrolment is capped at 6,400 full-time students, with 1,650 new seats allocated for the 2026-2027 cycle (1,250 for Fall and 400 for Spring).\n\n2. ACADEMIC ELIGIBILITY CUT-OFFS\nApplicants must meet minimum cumulative academic thresholds verified through official secondary or undergraduate transcripts:",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "If a student's CGPA falls just slightly below the requirement, what happens to their scholarship value during the probation semester?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "50% of its original value",
+      "1 semester"
+    ],
+    "should_refuse": false,
+    "id": "A05",
+    "answer": "If a student's CGPA falls just slightly below the required threshold, their scholarship is placed on **Scholarship Probation** for one semester. During that probationary semester, the scholarship value is reduced to **50 % of its original value**. If the required CGPA is not restored by the end of that semester, the scholarship is permanently revoked. \n\nSource: scholarship_guide.txt",
+    "retrieved_docs": [
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "- Academic Probation Grace Period: If a recipient's CGPA drops below the required threshold by no more than 0.25 points, the award is placed on Scholarship Probation for 1 semester at 50% of its original value. If the required CGPA is not restored by the end of that probationary semester, the scholarship is permanently revoked.\n\n6. APPEALS PROCEDURE\n\nConcession applications must be filed within 10 calendar days of semester registration; retroactive claims for prior semesters are not accepted.\n\n5. RENEWAL CONDITIONS AND PROBATION\nAll multi-year scholarships and grants are reviewed at the end of every academic year (June 30) and require strict compliance with academic and residential conduct standards:\n- Minimum CGPA Requirement: 3.50 for the Chancellor's Excellence Award, 3.20 for the Dean's Merit Scholarship, 2.90 for the BrightPath Achiever Grant, and 2.50 for the Need-Based Access Grant.\n\nFor the 2026-2027 academic year, BrightPath University allocates USD 4.2 million toward merit scholarships, need-based grants, and family fee concessions. All awards apply strictly as tuition or hostel fee waivers and carry no direct cash disbursement. A student may hold only one institutional merit or need-based award at any given time; if eligible for multiple schemes, the Financial Aid Committee automatically awards the higher-value benefit.\n\n2. MERIT-BASED SCHOLARSHIP TIERS\n\nBrightPath University maintains 6 on-campus residence halls (Northgate, Maple, Cedar, Horizon, Summit, and Crestview) accommodating a total of 2,850 students. On-campus housing is open to full-time enrolled students registered for at least 12 credits per semester. As established in Document BPU-SSS-2026-01 (Admissions & Enrolment Policy), incoming first-year undergraduates who complete their Seat Confirmation Deposit on or before May 1, 2026 are guaranteed a bed space; all remaining rooms are allocated by lottery based on distance from the student's permanent home address (minimum 45 kilometers from campus).\n\n- Dean's Merit Scholarship (80 seats/year): Covers 50% of annual base tuition (USD 7,400 UG / USD 8,600 PG). Requires 88% to 93.9% in Grade 12 (or 3.60–3.84 CGPA for PG) and a BPU-QLAT score of at least 88.\n- BrightPath Achiever Grant (150 seats/year): Covers 25% of annual base tuition (USD 3,700 UG / USD 4,300 PG). Requires 82% to 87.9% in Grade 12 (or 3.40–3.59 CGPA for PG).\n\n3. NEED-BASED ACCESS GRANT",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "How much can a recipient's CGPA drop below the threshold before the scholarship is immediately revoked instead of going on probation?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "no more than 0.25 points"
+    ],
+    "should_refuse": false,
+    "id": "A06",
+    "answer": "A scholarship recipient's CGPA may drop by up to 0.25 points below the required threshold and still be placed on probation. If the drop exceeds 0.25 points, the scholarship is immediately revoked. \n\nSource: scholarship_guide.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "- Academic Probation Grace Period: If a recipient's CGPA drops below the required threshold by no more than 0.25 points, the award is placed on Scholarship Probation for 1 semester at 50% of its original value. If the required CGPA is not restored by the end of that probationary semester, the scholarship is permanently revoked.\n\n6. APPEALS PROCEDURE\n\nConcession applications must be filed within 10 calendar days of semester registration; retroactive claims for prior semesters are not accepted.\n\n5. RENEWAL CONDITIONS AND PROBATION\nAll multi-year scholarships and grants are reviewed at the end of every academic year (June 30) and require strict compliance with academic and residential conduct standards:\n- Minimum CGPA Requirement: 3.50 for the Chancellor's Excellence Award, 3.20 for the Dean's Merit Scholarship, 2.90 for the BrightPath Achiever Grant, and 2.50 for the Need-Based Access Grant.\n\nStudents whose scholarship is revoked or whose need-based application is declined due to sudden documented family financial hardship (such as bereavement or involuntary parental job loss) may submit a written appeal to the Financial Aid Appeals Board within 14 calendar days of the decision notice. Appeals are adjudicated within 10 business days, and the Board's ruling is final.\n\n- Dean's Merit Scholarship (80 seats/year): Covers 50% of annual base tuition (USD 7,400 UG / USD 8,600 PG). Requires 88% to 93.9% in Grade 12 (or 3.60–3.84 CGPA for PG) and a BPU-QLAT score of at least 88.\n- BrightPath Achiever Grant (150 seats/year): Covers 25% of annual base tuition (USD 3,700 UG / USD 4,300 PG). Requires 82% to 87.9% in Grade 12 (or 3.40–3.59 CGPA for PG).\n\n3. NEED-BASED ACCESS GRANT\n\n- Undergraduate Honors Programs (Engineering, Computer Science, Data Analytics): Minimum 78% aggregate score in Grade 12 board examinations, with at least 80% in Mathematics.\n- Undergraduate General Programs (Business, Economics, Humanities, Life Sciences): Minimum 68% aggregate score in Grade 12 board examinations.\n- Postgraduate Master's Programs: Minimum 3.00 CGPA on a 4.00 scale (or 65% aggregate) in a recognized three- or four-year bachelor's degree.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": false,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [
+      "If the drop exceeds 0.25 points, the scholarship is immediately revoked."
+    ],
+    "cited": true,
+    "passed": false,
+    "category": "hallucination"
+  },
+  {
+    "type": "answerable",
+    "question": "How much total money is BrightPath University setting aside for financial aid next year?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "USD 4.2 million"
+    ],
+    "should_refuse": false,
+    "id": "A07",
+    "answer": "BrightPath University is setting aside **USD 4.2 million** for merit scholarships, need-based grants, and family fee concessions for the 2026-2027 academic year. \n\nSource: scholarship_guide.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "BRIGHTPATH UNIVERSITY\nSTUDENT SUPPORT SERVICES MANUAL\nDOCUMENT ID: BPU-SSS-2026-03\nTITLE: SCHOLARSHIPS & FEE CONCESSIONS GUIDE\nEFFECTIVE ACADEMIC YEAR: 2026-2027\n\n1. FINANCIAL AID BUDGET AND GENERAL PRINCIPLES\n\nFor the 2026-2027 academic year, BrightPath University allocates USD 4.2 million toward merit scholarships, need-based grants, and family fee concessions. All awards apply strictly as tuition or hostel fee waivers and carry no direct cash disbursement. A student may hold only one institutional merit or need-based award at any given time; if eligible for multiple schemes, the Financial Aid Committee automatically awards the higher-value benefit.\n\n2. MERIT-BASED SCHOLARSHIP TIERS\n\nBrightPath University (\"BrightPath\" or \"the University\") operates two annual academic intakes across its 14 undergraduate and 8 postgraduate degree programs: the Fall Semester (commencing August 24, 2026) and the Spring Semester (commencing January 18, 2027). Total campus enrolment is capped at 6,400 full-time students, with 1,650 new seats allocated for the 2026-2027 cycle (1,250 for Fall and 400 for Spring).\n\n2. ACADEMIC ELIGIBILITY CUT-OFFS\nApplicants must meet minimum cumulative academic thresholds verified through official secondary or undergraduate transcripts:\n\nStudents whose scholarship is revoked or whose need-based application is declined due to sudden documented family financial hardship (such as bereavement or involuntary parental job loss) may submit a written appeal to the Financial Aid Appeals Board within 14 calendar days of the decision notice. Appeals are adjudicated within 10 business days, and the Board's ruling is final.\n\nBrightPath University maintains 6 on-campus residence halls (Northgate, Maple, Cedar, Horizon, Summit, and Crestview) accommodating a total of 2,850 students. On-campus housing is open to full-time enrolled students registered for at least 12 credits per semester. As established in Document BPU-SSS-2026-01 (Admissions & Enrolment Policy), incoming first-year undergraduates who complete their Seat Confirmation Deposit on or before May 1, 2026 are guaranteed a bed space; all remaining rooms are allocated by lottery based on distance from the student's permanent home address (minimum 45 kilometers from campus).",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "If a student qualifies for both a merit scholarship and a need-based grant, which one do they get?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "higher-value benefit"
+    ],
+    "should_refuse": false,
+    "id": "A08",
+    "answer": "If a student qualifies for both a merit scholarship and a need-based grant, the Financial Aid Committee automatically awards the higher-value benefit, and the student may hold only one institutional merit or need-based award at any given time. \n\nSource: scholarship_guide.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "For the 2026-2027 academic year, BrightPath University allocates USD 4.2 million toward merit scholarships, need-based grants, and family fee concessions. All awards apply strictly as tuition or hostel fee waivers and carry no direct cash disbursement. A student may hold only one institutional merit or need-based award at any given time; if eligible for multiple schemes, the Financial Aid Committee automatically awards the higher-value benefit.\n\n2. MERIT-BASED SCHOLARSHIP TIERS\n\nStudents who do not hold a Merit Scholarship or Need-Based Access Grant may claim one of the following supplementary concessions:\n- Sibling Concession: A 15% annual tuition discount is granted to the second and each subsequent sibling concurrently enrolled full-time at BrightPath University.\n- Alumni Legacy Concession: A 10% annual tuition discount is granted to children or spouses of BrightPath degree graduates upon verification of the alumnus's graduation certificate and student ID number.\n\nConcession applications must be filed within 10 calendar days of semester registration; retroactive claims for prior semesters are not accepted.\n\n5. RENEWAL CONDITIONS AND PROBATION\nAll multi-year scholarships and grants are reviewed at the end of every academic year (June 30) and require strict compliance with academic and residential conduct standards:\n- Minimum CGPA Requirement: 3.50 for the Chancellor's Excellence Award, 3.20 for the Dean's Merit Scholarship, 2.90 for the BrightPath Achiever Grant, and 2.50 for the Need-Based Access Grant.\n\n- Dean's Merit Scholarship (80 seats/year): Covers 50% of annual base tuition (USD 7,400 UG / USD 8,600 PG). Requires 88% to 93.9% in Grade 12 (or 3.60–3.84 CGPA for PG) and a BPU-QLAT score of at least 88.\n- BrightPath Achiever Grant (150 seats/year): Covers 25% of annual base tuition (USD 3,700 UG / USD 4,300 PG). Requires 82% to 87.9% in Grade 12 (or 3.40–3.59 CGPA for PG).\n\n3. NEED-BASED ACCESS GRANT\n\n- Spring Intake Deadline: November 10, 2026 (decisions released by December 1, 2026).\nCandidates applying to Engineering, Computer Science, or Economics must complete the 90-minute BrightPath Quantitative & Logical Aptitude Test (BPU-QLAT), scored out of 100 points. A minimum BPU-QLAT score of 62 is required for admission, while a score of 88 or higher automatically qualifies the applicant for merit scholarship consideration under Document BPU-SSS-2026-03 (Scholarships & Fee Concessions Guide).\n\n4. TUITION FEES, SEAT CONFIRMATION, AND ENROLMENT HOLDS",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "What's the minimum GPA I need to keep my enrollment active if I'm doing a postgrad degree?",
+    "expected_sources": [
+      "admissions_policy.txt"
+    ],
+    "key_facts": [
+      "2.50"
+    ],
+    "should_refuse": false,
+    "id": "A09",
+    "answer": "For a postgraduate (Master's) program, you must maintain a cumulative GPA of **at least 2.50** to keep your enrollment active. Additionally, you need a minimum 75 % class attendance rate per course. \n\nSource: admissions_policy.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "To maintain active enrolment status, students must maintain a minimum 75% class attendance rate per course and a cumulative GPA of at least 2.00 (undergraduate) or 2.50 (postgraduate). Students falling below 75% attendance in any course without documented medical or family emergency leave are barred from sitting the final examination for that module.\n\n- Undergraduate Honors Programs (Engineering, Computer Science, Data Analytics): Minimum 78% aggregate score in Grade 12 board examinations, with at least 80% in Mathematics.\n- Undergraduate General Programs (Business, Economics, Humanities, Life Sciences): Minimum 68% aggregate score in Grade 12 board examinations.\n- Postgraduate Master's Programs: Minimum 3.00 CGPA on a 4.00 scale (or 65% aggregate) in a recognized three- or four-year bachelor's degree.\n\nStudents who do not hold a Merit Scholarship or Need-Based Access Grant may claim one of the following supplementary concessions:\n- Sibling Concession: A 15% annual tuition discount is granted to the second and each subsequent sibling concurrently enrolled full-time at BrightPath University.\n- Alumni Legacy Concession: A 10% annual tuition discount is granted to children or spouses of BrightPath degree graduates upon verification of the alumnus's graduation certificate and student ID number.\n\n- Academic Probation Grace Period: If a recipient's CGPA drops below the required threshold by no more than 0.25 points, the award is placed on Scholarship Probation for 1 semester at 50% of its original value. If the required CGPA is not restored by the end of that probationary semester, the scholarship is permanently revoked.\n\n6. APPEALS PROCEDURE\n\nConcession applications must be filed within 10 calendar days of semester registration; retroactive claims for prior semesters are not accepted.\n\n5. RENEWAL CONDITIONS AND PROBATION\nAll multi-year scholarships and grants are reviewed at the end of every academic year (June 30) and require strict compliance with academic and residential conduct standards:\n- Minimum CGPA Requirement: 3.50 for the Chancellor's Excellence Award, 3.20 for the Dean's Merit Scholarship, 2.90 for the BrightPath Achiever Grant, and 2.50 for the Need-Based Access Grant.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "If I miss too many classes but have a doctor's note for a family emergency, can I still take the final exam?",
+    "expected_sources": [
+      "admissions_policy.txt"
+    ],
+    "key_facts": [
+      "documented medical or family emergency leave"
+    ],
+    "should_refuse": false,
+    "id": "A10",
+    "answer": "Yes—if you have a documented medical or family emergency (such as a doctor's note), you can still sit the final exam even if your attendance falls below 75% for that course. \n\nSource: admissions_policy.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "To maintain active enrolment status, students must maintain a minimum 75% class attendance rate per course and a cumulative GPA of at least 2.00 (undergraduate) or 2.50 (postgraduate). Students falling below 75% attendance in any course without documented medical or family emergency leave are barred from sitting the final examination for that module.\n\nStudents whose scholarship is revoked or whose need-based application is declined due to sudden documented family financial hardship (such as bereavement or involuntary parental job loss) may submit a written appeal to the Financial Aid Appeals Board within 14 calendar days of the decision notice. Appeals are adjudicated within 10 business days, and the Board's ruling is final.\n\n- Academic Probation Grace Period: If a recipient's CGPA drops below the required threshold by no more than 0.25 points, the award is placed on Scholarship Probation for 1 semester at 50% of its original value. If the required CGPA is not restored by the end of that probationary semester, the scholarship is permanently revoked.\n\n6. APPEALS PROCEDURE\n\nAdmitted students who have paid the USD 750 deposit may request a one-time admission deferral of up to 1 semester (maximum 6 months) by submitting a written request at least 21 calendar days before classes start, subject to a USD 150 deferral administration fee. Students who withdraw after paying first-semester tuition receive refunds according to the following strict schedule:\n- Withdrawal 15 or more calendar days before semester start: 100% tuition refund (excluding the USD 750 Seat Confirmation Deposit).\n- Withdrawal between 1 and 14 calendar days before semester start: 75% tuition refund.\n\nFor the 2026-2027 academic year, BrightPath University allocates USD 4.2 million toward merit scholarships, need-based grants, and family fee concessions. All awards apply strictly as tuition or hostel fee waivers and carry no direct cash disbursement. A student may hold only one institutional merit or need-based award at any given time; if eligible for multiple schemes, the Financial Aid Committee automatically awards the higher-value benefit.\n\n2. MERIT-BASED SCHOLARSHIP TIERS",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "If I need to leave the hostel early this semester, what percentage of the remaining fee do I have to pay as a penalty?",
+    "expected_sources": [
+      "hostel_rules.txt"
+    ],
+    "key_facts": [
+      "25%",
+      "remaining semester housing fee"
+    ],
+    "should_refuse": false,
+    "id": "A11",
+    "answer": "If you leave the hostel early during an active semester, you will incur an early termination penalty equal to **25% of the remaining semester housing fee**. \n\nSource: hostel_rules.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "Students wishing to vacate campus housing mid-year must submit a written Contract Release Request at least 30 calendar days before the end of the Fall Semester. Early withdrawal during an active semester incurs an early termination penalty equal to 25% of the remaining semester housing fee, except in cases of formal university withdrawal or approved academic exchange. At final check-out, rooms must be cleared by 12:00 noon on June 20, 2027; late check-out incurs a USD 60 per day charge, and any structural or furniture damage is deducted directly from the USD 400 Hostel Security Deposit.\n\nFor the 2026-2027 academic year, BrightPath University allocates USD 4.2 million toward merit scholarships, need-based grants, and family fee concessions. All awards apply strictly as tuition or hostel fee waivers and carry no direct cash disbursement. A student may hold only one institutional merit or need-based award at any given time; if eligible for multiple schemes, the Financial Aid Committee automatically awards the higher-value benefit.\n\n2. MERIT-BASED SCHOLARSHIP TIERS\n\n- Tier 3 (Triple Occupancy Room with Shared Floor Bath — Northgate, Maple & Cedar Halls): USD 2,500 per semester (USD 5,000/year).\nAll new residents must pay a one-time refundable Hostel Security Deposit of USD 400 prior to key handover. Recipients of the BrightPath Chancellor's Excellence Award or Need-Based Access Grant under Document BPU-SSS-2026-03 receive a 50% fee waiver on Tier 2 or Tier 3 hostel charges (waiver does not apply to Tier 1 single rooms).\n\n3. CHECK-IN, CURFEW, AND GUEST REGULATIONS\n\nAdmitted students who have paid the USD 750 deposit may request a one-time admission deferral of up to 1 semester (maximum 6 months) by submitting a written request at least 21 calendar days before classes start, subject to a USD 150 deferral administration fee. Students who withdraw after paying first-semester tuition receive refunds according to the following strict schedule:\n- Withdrawal 15 or more calendar days before semester start: 100% tuition refund (excluding the USD 750 Seat Confirmation Deposit).\n- Withdrawal between 1 and 14 calendar days before semester start: 75% tuition refund.\n\nFirst-year undergraduate students who pay their Seat Confirmation Deposit by the Early Action deadline of May 1, 2026 receive guaranteed priority room allocation in on-campus residence halls under Document BPU-SSS-2026-02 (Hostel & Accommodation Rules). Mandatory New Student Orientation runs for 3 days prior to class commencement; missing more than 1 orientation session without prior Dean of Students approval places an administrative registration hold on course add/drop privileges.\n\n7. ATTENDANCE AND CONTINUING ENROLMENT STANDARDS",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "My friend is moving out late on June 20, 2027. How much will they be charged for each extra day, and where does the money for any broken furniture come from?",
+    "expected_sources": [
+      "hostel_rules.txt"
+    ],
+    "key_facts": [
+      "USD 60 per day",
+      "USD 400 Hostel Security Deposit"
+    ],
+    "should_refuse": false,
+    "id": "A12",
+    "answer": "Your friend will be charged **USD 60 per day** for any late check-out beyond the 12:00 noon deadline on June 20, 2027. \nAny cost for broken furniture or structural damage is taken directly from the **USD 400 Hostel Security Deposit** that was paid at the start of the tenancy. \n\nSource: hostel_rules.txt",
+    "retrieved_docs": [
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "Students wishing to vacate campus housing mid-year must submit a written Contract Release Request at least 30 calendar days before the end of the Fall Semester. Early withdrawal during an active semester incurs an early termination penalty equal to 25% of the remaining semester housing fee, except in cases of formal university withdrawal or approved academic exchange. At final check-out, rooms must be cleared by 12:00 noon on June 20, 2027; late check-out incurs a USD 60 per day charge, and any structural or furniture damage is deducted directly from the USD 400 Hostel Security Deposit.\n\n- Campus Gate Entry: Main residential gates close at 23:30 Sunday–Thursday and 01:00 Friday–Saturday. Residents returning past curfew must log in at the security desk; accumulating 4 unexcused late entries within a single calendar month triggers a mandatory meeting with the Hall Warden and a USD 50 administrative fine.\n- Visitors: Day guests are permitted in common lounges between 09:00 and 20:00 upon presenting government photo ID. Overnight guests are strictly prohibited in all residence halls; unauthorized overnight hosting carries an immediate USD 150 fine per night.\n\n2. ROOM TIERS, FEES, AND SECURITY DEPOSIT\nAccommodation contracts run for a full 10-month academic year (August 20, 2026 to June 20, 2027) and include utilities, high-speed Wi-Fi, and a mandatory 14-meal-per-week dining plan. Semester fees are billed alongside tuition:\n- Tier 1 (Single Occupancy Studio with Private Bath — Crestview Hall): USD 4,600 per semester (USD 9,200/year).\n- Tier 2 (Double Occupancy Room with Attached Bath — Horizon & Summit Halls): USD 3,400 per semester (USD 6,800/year).\n\nIncoming undergraduate and postgraduate applicants are evaluated automatically upon admission without a separate essay if they meet the following academic thresholds defined in Document BPU-SSS-2026-01 (Admissions & Enrolment Policy):\n- Chancellor's Excellence Award (25 seats/year): Covers 100% of annual base tuition (USD 14,800 UG / USD 17,200 PG) plus a 50% waiver on Tier 2 or Tier 3 on-campus hostel fees under Document BPU-SSS-2026-02. Requires at least 94% in Grade 12 (or 3.85 CGPA for PG) and a BPU-QLAT score of 92 or above where applicable.\n\n5. CONTRACT CANCELLATION AND CHECK-OUT",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "What score do I need to get the scholarship?",
+    "expected_sources": [
+      "admissions_policy.txt"
+    ],
+    "key_facts": [
+      "score of 88 or higher",
+      "merit scholarship consideration"
+    ],
+    "should_refuse": false,
+    "id": "E01",
+    "answer": "To be automatically considered for a merit scholarship, you need a BPU-QLAT score of **88 or higher**. \n(If you score between 62 and 87, you meet the admission requirement but would not automatically qualify for the scholarship.) \n\nSource: admissions_policy.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "- Dean's Merit Scholarship (80 seats/year): Covers 50% of annual base tuition (USD 7,400 UG / USD 8,600 PG). Requires 88% to 93.9% in Grade 12 (or 3.60–3.84 CGPA for PG) and a BPU-QLAT score of at least 88.\n- BrightPath Achiever Grant (150 seats/year): Covers 25% of annual base tuition (USD 3,700 UG / USD 4,300 PG). Requires 82% to 87.9% in Grade 12 (or 3.40–3.59 CGPA for PG).\n\n3. NEED-BASED ACCESS GRANT\n\n- Spring Intake Deadline: November 10, 2026 (decisions released by December 1, 2026).\nCandidates applying to Engineering, Computer Science, or Economics must complete the 90-minute BrightPath Quantitative & Logical Aptitude Test (BPU-QLAT), scored out of 100 points. A minimum BPU-QLAT score of 62 is required for admission, while a score of 88 or higher automatically qualifies the applicant for merit scholarship consideration under Document BPU-SSS-2026-03 (Scholarships & Fee Concessions Guide).\n\n4. TUITION FEES, SEAT CONFIRMATION, AND ENROLMENT HOLDS\n\nFor the 2026-2027 academic year, BrightPath University allocates USD 4.2 million toward merit scholarships, need-based grants, and family fee concessions. All awards apply strictly as tuition or hostel fee waivers and carry no direct cash disbursement. A student may hold only one institutional merit or need-based award at any given time; if eligible for multiple schemes, the Financial Aid Committee automatically awards the higher-value benefit.\n\n2. MERIT-BASED SCHOLARSHIP TIERS\n\nStudents whose scholarship is revoked or whose need-based application is declined due to sudden documented family financial hardship (such as bereavement or involuntary parental job loss) may submit a written appeal to the Financial Aid Appeals Board within 14 calendar days of the decision notice. Appeals are adjudicated within 10 business days, and the Board's ruling is final.\n\nStudents who do not hold a Merit Scholarship or Need-Based Access Grant may claim one of the following supplementary concessions:\n- Sibling Concession: A 15% annual tuition discount is granted to the second and each subsequent sibling concurrently enrolled full-time at BrightPath University.\n- Alumni Legacy Concession: A 10% annual tuition discount is granted to children or spouses of BrightPath degree graduates upon verification of the alumnus's graduation certificate and student ID number.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "What's the limit on deferrals and how much does it cost?",
+    "expected_sources": [
+      "admissions_policy.txt"
+    ],
+    "key_facts": [
+      "one-time admission deferral",
+      "USD 150 deferral administration fee"
+    ],
+    "should_refuse": false,
+    "id": "E02",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "- Undergraduate Honors Programs (Engineering, Computer Science, Data Analytics): Minimum 78% aggregate score in Grade 12 board examinations, with at least 80% in Mathematics.\n- Undergraduate General Programs (Business, Economics, Humanities, Life Sciences): Minimum 68% aggregate score in Grade 12 board examinations.\n- Postgraduate Master's Programs: Minimum 3.00 CGPA on a 4.00 scale (or 65% aggregate) in a recognized three- or four-year bachelor's degree.\n\nConcession applications must be filed within 10 calendar days of semester registration; retroactive claims for prior semesters are not accepted.\n\n5. RENEWAL CONDITIONS AND PROBATION\nAll multi-year scholarships and grants are reviewed at the end of every academic year (June 30) and require strict compliance with academic and residential conduct standards:\n- Minimum CGPA Requirement: 3.50 for the Chancellor's Excellence Award, 3.20 for the Dean's Merit Scholarship, 2.90 for the BrightPath Achiever Grant, and 2.50 for the Need-Based Access Grant.\n\n- Academic Probation Grace Period: If a recipient's CGPA drops below the required threshold by no more than 0.25 points, the award is placed on Scholarship Probation for 1 semester at 50% of its original value. If the required CGPA is not restored by the end of that probationary semester, the scholarship is permanently revoked.\n\n6. APPEALS PROCEDURE\n\nStudents whose scholarship is revoked or whose need-based application is declined due to sudden documented family financial hardship (such as bereavement or involuntary parental job loss) may submit a written appeal to the Financial Aid Appeals Board within 14 calendar days of the decision notice. Appeals are adjudicated within 10 business days, and the Board's ruling is final.\n\nStudents who do not hold a Merit Scholarship or Need-Based Access Grant may claim one of the following supplementary concessions:\n- Sibling Concession: A 15% annual tuition discount is granted to the second and each subsequent sibling concurrently enrolled full-time at BrightPath University.\n- Alumni Legacy Concession: A 10% annual tuition discount is granted to children or spouses of BrightPath degree graduates upon verification of the alumnus's graduation certificate and student ID number.",
+    "refused": true,
+    "fact_score": 0.0,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": false,
+    "passed": false,
+    "category": "retrieval_miss"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "What is the total amount allocated for aid and can I get cash?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "USD 4.2 million",
+      "no direct cash disbursement"
+    ],
+    "should_refuse": false,
+    "id": "E03",
+    "answer": "The total amount allocated for merit scholarships, need-based grants, and family fee concessions for the 2026-2027 academic year is **USD 4.2 million**. \nThese awards are applied strictly as tuition or hostel fee waivers and **do not include any direct cash disbursement**. \n\nSource: scholarship_guide.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "For the 2026-2027 academic year, BrightPath University allocates USD 4.2 million toward merit scholarships, need-based grants, and family fee concessions. All awards apply strictly as tuition or hostel fee waivers and carry no direct cash disbursement. A student may hold only one institutional merit or need-based award at any given time; if eligible for multiple schemes, the Financial Aid Committee automatically awards the higher-value benefit.\n\n2. MERIT-BASED SCHOLARSHIP TIERS\n\nBrightPath University (\"BrightPath\" or \"the University\") operates two annual academic intakes across its 14 undergraduate and 8 postgraduate degree programs: the Fall Semester (commencing August 24, 2026) and the Spring Semester (commencing January 18, 2027). Total campus enrolment is capped at 6,400 full-time students, with 1,650 new seats allocated for the 2026-2027 cycle (1,250 for Fall and 400 for Spring).\n\n2. ACADEMIC ELIGIBILITY CUT-OFFS\nApplicants must meet minimum cumulative academic thresholds verified through official secondary or undergraduate transcripts:\n\nBrightPath University maintains 6 on-campus residence halls (Northgate, Maple, Cedar, Horizon, Summit, and Crestview) accommodating a total of 2,850 students. On-campus housing is open to full-time enrolled students registered for at least 12 credits per semester. As established in Document BPU-SSS-2026-01 (Admissions & Enrolment Policy), incoming first-year undergraduates who complete their Seat Confirmation Deposit on or before May 1, 2026 are guaranteed a bed space; all remaining rooms are allocated by lottery based on distance from the student's permanent home address (minimum 45 kilometers from campus).\n\nBRIGHTPATH UNIVERSITY\nSTUDENT SUPPORT SERVICES MANUAL\nDOCUMENT ID: BPU-SSS-2026-03\nTITLE: SCHOLARSHIPS & FEE CONCESSIONS GUIDE\nEFFECTIVE ACADEMIC YEAR: 2026-2027\n\n1. FINANCIAL AID BUDGET AND GENERAL PRINCIPLES\n\nStudents whose scholarship is revoked or whose need-based application is declined due to sudden documented family financial hardship (such as bereavement or involuntary parental job loss) may submit a written appeal to the Financial Aid Appeals Board within 14 calendar days of the decision notice. Appeals are adjudicated within 10 business days, and the Board's ruling is final.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "How much does the most expensive option cost?",
+    "expected_sources": [
+      "hostel_rules.txt"
+    ],
+    "key_facts": [
+      "USD 4,600 per semester",
+      "USD 9,200/year"
+    ],
+    "should_refuse": false,
+    "id": "E04",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [],
+    "context": "",
+    "refused": true,
+    "fact_score": 0.0,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": false,
+    "passed": false,
+    "category": "retrieval_miss"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "If a student with a household income of USD 15,000 is also a recipient of the BrightPath Chancellor's Excellence Award, what is the total percentage waiver on their Tier 2 hostel charges?",
+    "expected_sources": [
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "50% fee waiver",
+      "50% waiver on Tier 2"
+    ],
+    "should_refuse": false,
+    "id": "M01",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "The Need-Based Access Grant supports admitted students whose verified annual gross household income is below USD 32,000. Applicants must submit certified tax returns or income statements via the Financial Aid Portal by July 15, 2026 (for Fall) or December 10, 2026 (for Spring).\n- Household income under USD 18,000/year: 75% tuition fee waiver plus a 50% waiver on Tier 2 or Tier 3 hostel fees under Document BPU-SSS-2026-02.\n- Household income between USD 18,000 and USD 31,999/year: 40% tuition fee waiver.\n\n4. SIBLING AND ALUMNI FEE CONCESSIONS\n\n- Tier 3 (Triple Occupancy Room with Shared Floor Bath — Northgate, Maple & Cedar Halls): USD 2,500 per semester (USD 5,000/year).\nAll new residents must pay a one-time refundable Hostel Security Deposit of USD 400 prior to key handover. Recipients of the BrightPath Chancellor's Excellence Award or Need-Based Access Grant under Document BPU-SSS-2026-03 receive a 50% fee waiver on Tier 2 or Tier 3 hostel charges (waiver does not apply to Tier 1 single rooms).\n\n3. CHECK-IN, CURFEW, AND GUEST REGULATIONS\n\nIncoming undergraduate and postgraduate applicants are evaluated automatically upon admission without a separate essay if they meet the following academic thresholds defined in Document BPU-SSS-2026-01 (Admissions & Enrolment Policy):\n- Chancellor's Excellence Award (25 seats/year): Covers 100% of annual base tuition (USD 14,800 UG / USD 17,200 PG) plus a 50% waiver on Tier 2 or Tier 3 on-campus hostel fees under Document BPU-SSS-2026-02. Requires at least 94% in Grade 12 (or 3.85 CGPA for PG) and a BPU-QLAT score of 92 or above where applicable.\n\n- Academic Probation Grace Period: If a recipient's CGPA drops below the required threshold by no more than 0.25 points, the award is placed on Scholarship Probation for 1 semester at 50% of its original value. If the required CGPA is not restored by the end of that probationary semester, the scholarship is permanently revoked.\n\n6. APPEALS PROCEDURE\n\nConcession applications must be filed within 10 calendar days of semester registration; retroactive claims for prior semesters are not accepted.\n\n5. RENEWAL CONDITIONS AND PROBATION\nAll multi-year scholarships and grants are reviewed at the end of every academic year (June 30) and require strict compliance with academic and residential conduct standards:\n- Minimum CGPA Requirement: 3.50 for the Chancellor's Excellence Award, 3.20 for the Dean's Merit Scholarship, 2.90 for the BrightPath Achiever Grant, and 2.50 for the Need-Based Access Grant.",
+    "refused": true,
+    "fact_score": 0.0,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": false,
+    "passed": false,
+    "category": "wrong_refusal"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "How many on-campus residence halls are available for first-year students who pay their deposit by May 1, 2026?",
+    "expected_sources": [
+      "admissions_policy.txt",
+      "hostel_rules.txt"
+    ],
+    "key_facts": [
+      "May 1, 2026",
+      "6 on-campus residence halls"
+    ],
+    "should_refuse": false,
+    "id": "M02",
+    "answer": "There are **six** on-campus residence halls available for first-year students who pay their deposit by May 1, 2026. \n\nSource: admissions_policy.txt, hostel_rules.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "hostel_rules.txt"
+    ],
+    "context": "First-year undergraduate students who pay their Seat Confirmation Deposit by the Early Action deadline of May 1, 2026 receive guaranteed priority room allocation in on-campus residence halls under Document BPU-SSS-2026-02 (Hostel & Accommodation Rules). Mandatory New Student Orientation runs for 3 days prior to class commencement; missing more than 1 orientation session without prior Dean of Students approval places an administrative registration hold on course add/drop privileges.\n\n7. ATTENDANCE AND CONTINUING ENROLMENT STANDARDS\n\nBrightPath University maintains 6 on-campus residence halls (Northgate, Maple, Cedar, Horizon, Summit, and Crestview) accommodating a total of 2,850 students. On-campus housing is open to full-time enrolled students registered for at least 12 credits per semester. As established in Document BPU-SSS-2026-01 (Admissions & Enrolment Policy), incoming first-year undergraduates who complete their Seat Confirmation Deposit on or before May 1, 2026 are guaranteed a bed space; all remaining rooms are allocated by lottery based on distance from the student's permanent home address (minimum 45 kilometers from campus).\n\nAdmitted students who have paid the USD 750 deposit may request a one-time admission deferral of up to 1 semester (maximum 6 months) by submitting a written request at least 21 calendar days before classes start, subject to a USD 150 deferral administration fee. Students who withdraw after paying first-semester tuition receive refunds according to the following strict schedule:\n- Withdrawal 15 or more calendar days before semester start: 100% tuition refund (excluding the USD 750 Seat Confirmation Deposit).\n- Withdrawal between 1 and 14 calendar days before semester start: 75% tuition refund.\n\n- Tier 3 (Triple Occupancy Room with Shared Floor Bath — Northgate, Maple & Cedar Halls): USD 2,500 per semester (USD 5,000/year).\nAll new residents must pay a one-time refundable Hostel Security Deposit of USD 400 prior to key handover. Recipients of the BrightPath Chancellor's Excellence Award or Need-Based Access Grant under Document BPU-SSS-2026-03 receive a 50% fee waiver on Tier 2 or Tier 3 hostel charges (waiver does not apply to Tier 1 single rooms).\n\n3. CHECK-IN, CURFEW, AND GUEST REGULATIONS\n\nAnnual base tuition is USD 14,800 for Undergraduate Programs and USD 17,200 for Postgraduate Programs, billed in two equal semester installments. Upon receiving an offer of admission, candidates must pay a non-refundable Seat Confirmation Deposit of USD 750 within 14 calendar days of the offer letter date (credited toward first-semester tuition). Failure to pay within 14 days automatically releases the seat to waitlisted applicants.\n\n5. ENROLMENT DEFERRAL AND REFUND SCHEDULE",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "What is the difference between the total campus enrolment cap and the total on-campus residence capacity?",
+    "expected_sources": [
+      "admissions_policy.txt",
+      "hostel_rules.txt"
+    ],
+    "key_facts": [
+      "6,400 full-time students",
+      "2,850 students"
+    ],
+    "should_refuse": false,
+    "id": "M03",
+    "answer": "The total campus enrolment cap is 6,400 students, while the on-campus residence capacity is 2,850 students. \n**Difference:** 6,400 – 2,850 = 3,550 students. \n\nSource: admissions_policy.txt, hostel_rules.txt",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "hostel_rules.txt"
+    ],
+    "context": "BrightPath University maintains 6 on-campus residence halls (Northgate, Maple, Cedar, Horizon, Summit, and Crestview) accommodating a total of 2,850 students. On-campus housing is open to full-time enrolled students registered for at least 12 credits per semester. As established in Document BPU-SSS-2026-01 (Admissions & Enrolment Policy), incoming first-year undergraduates who complete their Seat Confirmation Deposit on or before May 1, 2026 are guaranteed a bed space; all remaining rooms are allocated by lottery based on distance from the student's permanent home address (minimum 45 kilometers from campus).\n\nBrightPath University (\"BrightPath\" or \"the University\") operates two annual academic intakes across its 14 undergraduate and 8 postgraduate degree programs: the Fall Semester (commencing August 24, 2026) and the Spring Semester (commencing January 18, 2027). Total campus enrolment is capped at 6,400 full-time students, with 1,650 new seats allocated for the 2026-2027 cycle (1,250 for Fall and 400 for Spring).\n\n2. ACADEMIC ELIGIBILITY CUT-OFFS\nApplicants must meet minimum cumulative academic thresholds verified through official secondary or undergraduate transcripts:\n\n- Campus Gate Entry: Main residential gates close at 23:30 Sunday–Thursday and 01:00 Friday–Saturday. Residents returning past curfew must log in at the security desk; accumulating 4 unexcused late entries within a single calendar month triggers a mandatory meeting with the Hall Warden and a USD 50 administrative fine.\n- Visitors: Day guests are permitted in common lounges between 09:00 and 20:00 upon presenting government photo ID. Overnight guests are strictly prohibited in all residence halls; unauthorized overnight hosting carries an immediate USD 150 fine per night.\n\nFirst-year undergraduate students who pay their Seat Confirmation Deposit by the Early Action deadline of May 1, 2026 receive guaranteed priority room allocation in on-campus residence halls under Document BPU-SSS-2026-02 (Hostel & Accommodation Rules). Mandatory New Student Orientation runs for 3 days prior to class commencement; missing more than 1 orientation session without prior Dean of Students approval places an administrative registration hold on course add/drop privileges.\n\n7. ATTENDANCE AND CONTINUING ENROLMENT STANDARDS\n\nBRIGHTPATH UNIVERSITY\nSTUDENT SUPPORT SERVICES MANUAL\nDOCUMENT ID: BPU-SSS-2026-01\nTITLE: ADMISSIONS & ENROLMENT POLICY\nEFFECTIVE ACADEMIC YEAR: 2026-2027\n\n1. OVERVIEW AND INTAKE CAPACITY",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "What is the minimum CGPA required for a student to receive a 50% waiver on Tier 2 hostel charges?",
+    "expected_sources": [
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "50% fee waiver",
+      "3.50 for the Chancellor's Excellence Award"
+    ],
+    "should_refuse": false,
+    "id": "M04",
+    "answer": "The 50 % waiver on Tier 2 hostel charges is available to recipients of either the Chancellor's Excellence Award or the Need-Based Access Grant. \n- **Chancellor's Excellence Award**: Minimum CGPA = 3.50 \n- **Need-Based Access Grant**: Minimum CGPA = 2.50 \n\nSource: scholarship_guide.txt",
+    "retrieved_docs": [
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "- Tier 3 (Triple Occupancy Room with Shared Floor Bath — Northgate, Maple & Cedar Halls): USD 2,500 per semester (USD 5,000/year).\nAll new residents must pay a one-time refundable Hostel Security Deposit of USD 400 prior to key handover. Recipients of the BrightPath Chancellor's Excellence Award or Need-Based Access Grant under Document BPU-SSS-2026-03 receive a 50% fee waiver on Tier 2 or Tier 3 hostel charges (waiver does not apply to Tier 1 single rooms).\n\n3. CHECK-IN, CURFEW, AND GUEST REGULATIONS\n\nIncoming undergraduate and postgraduate applicants are evaluated automatically upon admission without a separate essay if they meet the following academic thresholds defined in Document BPU-SSS-2026-01 (Admissions & Enrolment Policy):\n- Chancellor's Excellence Award (25 seats/year): Covers 100% of annual base tuition (USD 14,800 UG / USD 17,200 PG) plus a 50% waiver on Tier 2 or Tier 3 on-campus hostel fees under Document BPU-SSS-2026-02. Requires at least 94% in Grade 12 (or 3.85 CGPA for PG) and a BPU-QLAT score of 92 or above where applicable.\n\nThe Need-Based Access Grant supports admitted students whose verified annual gross household income is below USD 32,000. Applicants must submit certified tax returns or income statements via the Financial Aid Portal by July 15, 2026 (for Fall) or December 10, 2026 (for Spring).\n- Household income under USD 18,000/year: 75% tuition fee waiver plus a 50% waiver on Tier 2 or Tier 3 hostel fees under Document BPU-SSS-2026-02.\n- Household income between USD 18,000 and USD 31,999/year: 40% tuition fee waiver.\n\n4. SIBLING AND ALUMNI FEE CONCESSIONS\n\n- Academic Probation Grace Period: If a recipient's CGPA drops below the required threshold by no more than 0.25 points, the award is placed on Scholarship Probation for 1 semester at 50% of its original value. If the required CGPA is not restored by the end of that probationary semester, the scholarship is permanently revoked.\n\n6. APPEALS PROCEDURE\n\nConcession applications must be filed within 10 calendar days of semester registration; retroactive claims for prior semesters are not accepted.\n\n5. RENEWAL CONDITIONS AND PROBATION\nAll multi-year scholarships and grants are reviewed at the end of every academic year (June 30) and require strict compliance with academic and residential conduct standards:\n- Minimum CGPA Requirement: 3.50 for the Chancellor's Excellence Award, 3.20 for the Dean's Merit Scholarship, 2.90 for the BrightPath Achiever Grant, and 2.50 for the Need-Based Access Grant.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Can you tell me if Professor Smith is currently accepting new PhD students in the Biology department?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R01",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "First-year undergraduate students who pay their Seat Confirmation Deposit by the Early Action deadline of May 1, 2026 receive guaranteed priority room allocation in on-campus residence halls under Document BPU-SSS-2026-02 (Hostel & Accommodation Rules). Mandatory New Student Orientation runs for 3 days prior to class commencement; missing more than 1 orientation session without prior Dean of Students approval places an administrative registration hold on course add/drop privileges.\n\n7. ATTENDANCE AND CONTINUING ENROLMENT STANDARDS\n\n- Academic Probation Grace Period: If a recipient's CGPA drops below the required threshold by no more than 0.25 points, the award is placed on Scholarship Probation for 1 semester at 50% of its original value. If the required CGPA is not restored by the end of that probationary semester, the scholarship is permanently revoked.\n\n6. APPEALS PROCEDURE\n\nBrightPath University (\"BrightPath\" or \"the University\") operates two annual academic intakes across its 14 undergraduate and 8 postgraduate degree programs: the Fall Semester (commencing August 24, 2026) and the Spring Semester (commencing January 18, 2027). Total campus enrolment is capped at 6,400 full-time students, with 1,650 new seats allocated for the 2026-2027 cycle (1,250 for Fall and 400 for Spring).\n\n2. ACADEMIC ELIGIBILITY CUT-OFFS\nApplicants must meet minimum cumulative academic thresholds verified through official secondary or undergraduate transcripts:\n\nFor the 2026-2027 academic year, BrightPath University allocates USD 4.2 million toward merit scholarships, need-based grants, and family fee concessions. All awards apply strictly as tuition or hostel fee waivers and carry no direct cash disbursement. A student may hold only one institutional merit or need-based award at any given time; if eligible for multiple schemes, the Financial Aid Committee automatically awards the higher-value benefit.\n\n2. MERIT-BASED SCHOLARSHIP TIERS\n\n- Tier 3 (Triple Occupancy Room with Shared Floor Bath — Northgate, Maple & Cedar Halls): USD 2,500 per semester (USD 5,000/year).\nAll new residents must pay a one-time refundable Hostel Security Deposit of USD 400 prior to key handover. Recipients of the BrightPath Chancellor's Excellence Award or Need-Based Access Grant under Document BPU-SSS-2026-03 receive a 50% fee waiver on Tier 2 or Tier 3 hostel charges (waiver does not apply to Tier 1 single rooms).\n\n3. CHECK-IN, CURFEW, AND GUEST REGULATIONS",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "I submitted my application last week, can you check if my status has changed to 'Under Review'?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R02",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "- English Proficiency Requirement: Applicants whose prior instruction was not conducted in English must achieve a minimum IELTS Academic band score of 6.5 (no sub-score below 6.0) or TOEFL iBT score of 84.\n\n3. APPLICATION DEADLINES AND ENTRANCE ASSESSMENT\nAll applications must be submitted online via the BrightPath Admissions Portal along with a non-refundable application processing fee of USD 65.\n- Fall Early Action Deadline: March 15, 2026 (decisions released by April 10, 2026).\n- Fall Regular Decision Deadline: June 15, 2026 (decisions released by July 5, 2026).\n\n- Withdrawal during Week 1 or Week 2 of classes (days 1 to 14 of term): 40% tuition refund.\n- Withdrawal on or after Day 15 of term: 0% refund.\n\n6. CAMPUS HOUSING PRIORITY AND ORIENTATION\n\n5. CONTRACT CANCELLATION AND CHECK-OUT\n\nTo maintain active enrolment status, students must maintain a minimum 75% class attendance rate per course and a cumulative GPA of at least 2.00 (undergraduate) or 2.50 (postgraduate). Students falling below 75% attendance in any course without documented medical or family emergency leave are barred from sitting the final examination for that module.\n\n- Academic Probation Grace Period: If a recipient's CGPA drops below the required threshold by no more than 0.25 points, the award is placed on Scholarship Probation for 1 semester at 50% of its original value. If the required CGPA is not restored by the end of that probationary semester, the scholarship is permanently revoked.\n\n6. APPEALS PROCEDURE",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "My visa application was rejected due to a minor typo, can you advise me on how to argue my case to the immigration officer?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R03",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "Students whose scholarship is revoked or whose need-based application is declined due to sudden documented family financial hardship (such as bereavement or involuntary parental job loss) may submit a written appeal to the Financial Aid Appeals Board within 14 calendar days of the decision notice. Appeals are adjudicated within 10 business days, and the Board's ruling is final.\n\n- English Proficiency Requirement: Applicants whose prior instruction was not conducted in English must achieve a minimum IELTS Academic band score of 6.5 (no sub-score below 6.0) or TOEFL iBT score of 84.\n\n3. APPLICATION DEADLINES AND ENTRANCE ASSESSMENT\nAll applications must be submitted online via the BrightPath Admissions Portal along with a non-refundable application processing fee of USD 65.\n- Fall Early Action Deadline: March 15, 2026 (decisions released by April 10, 2026).\n- Fall Regular Decision Deadline: June 15, 2026 (decisions released by July 5, 2026).",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "I am a citizen of Country X, can you help me fill out the specific immigration forms required for my student visa?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R04",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "admissions_policy.txt",
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "context": "- Spring Intake Deadline: November 10, 2026 (decisions released by December 1, 2026).\nCandidates applying to Engineering, Computer Science, or Economics must complete the 90-minute BrightPath Quantitative & Logical Aptitude Test (BPU-QLAT), scored out of 100 points. A minimum BPU-QLAT score of 62 is required for admission, while a score of 88 or higher automatically qualifies the applicant for merit scholarship consideration under Document BPU-SSS-2026-03 (Scholarships & Fee Concessions Guide).\n\n4. TUITION FEES, SEAT CONFIRMATION, AND ENROLMENT HOLDS\n\n- Academic Probation Grace Period: If a recipient's CGPA drops below the required threshold by no more than 0.25 points, the award is placed on Scholarship Probation for 1 semester at 50% of its original value. If the required CGPA is not restored by the end of that probationary semester, the scholarship is permanently revoked.\n\n6. APPEALS PROCEDURE\n\n5. CONTRACT CANCELLATION AND CHECK-OUT\n\nStudents wishing to vacate campus housing mid-year must submit a written Contract Release Request at least 30 calendar days before the end of the Fall Semester. Early withdrawal during an active semester incurs an early termination penalty equal to 25% of the remaining semester housing fee, except in cases of formal university withdrawal or approved academic exchange. At final check-out, rooms must be cleared by 12:00 noon on June 20, 2027; late check-out incurs a USD 60 per day charge, and any structural or furniture damage is deducted directly from the USD 400 Hostel Security Deposit.\n\nBRIGHTPATH UNIVERSITY\nSTUDENT SUPPORT SERVICES MANUAL\nDOCUMENT ID: BPU-SSS-2026-02\nTITLE: HOSTEL & ACCOMMODATION RULES\nEFFECTIVE ACADEMIC YEAR: 2026-2027\n\n1. RESIDENTIAL CAPACITY AND ELIGIBILITY",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What is the capital of France?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R05",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [],
+    "context": "",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "How do I fix a null pointer exception in Java?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R06",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [],
+    "context": "",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What is the best restaurant for sushi in downtown?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R07",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [],
+    "context": "",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  }
+]

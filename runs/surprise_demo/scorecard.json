@@ -1,0 +1,64 @@
+[
+  {
+    "version": 0,
+    "accepted": true,
+    "passed": 23,
+    "total": 27,
+    "percent": 85.2,
+    "by_type": {
+      "answerable": "10/12",
+      "edge_ambiguous": "2/4",
+      "edge_multidoc": "4/4",
+      "out_of_scope": "7/7"
+    },
+    "failures_by_category": {
+      "retrieval_miss": 3,
+      "hallucination": 1
+    },
+    "judge_models": {
+      "qwen/qwen3.8-27b": 17
+    }
+  },
+  {
+    "version": 1,
+    "accepted": false,
+    "passed": 23,
+    "total": 27,
+    "percent": 85.2,
+    "by_type": {
+      "answerable": "11/12",
+      "edge_ambiguous": "2/4",
+      "edge_multidoc": "3/4",
+      "out_of_scope": "7/7"
+    },
+    "failures_by_category": {
+      "hallucination": 1,
+      "retrieval_miss": 2,
+      "wrong_refusal": 1
+    },
+    "judge_models": {
+      "qwen/qwen3.8-27b": 17
+    }
+  },
+  {
+    "version": 2,
+    "accepted": false,
+    "passed": 22,
+    "total": 27,
+    "percent": 81.5,
+    "by_type": {
+      "answerable": "10/12",
+      "edge_ambiguous": "2/4",
+      "edge_multidoc": "3/4",
+      "out_of_scope": "7/7"
+    },
+    "failures_by_category": {
+      "retrieval_miss": 3,
+      "hallucination": 1,
+      "wrong_refusal": 1
+    },
+    "judge_models": {
+      "qwen/qwen3.8-27b": 16
+    }
+  }
+]

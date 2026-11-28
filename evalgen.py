@@ -58,7 +58,7 @@ def gen_multidoc(chunks, cases, seen, total):
                 pairs.append((ov, a, b))
     text_pairs = sorted([p for p in pairs if not is_csv(p[1]) and not is_csv(p[2])], key=lambda x: -x[0])
     csv_pairs = sorted([p for p in pairs if is_csv(p[1]) or is_csv(p[2])], key=lambda x: -x[0])
-    ordered = text_pairs[:total * 8] + csv_pairs[:total * 2]
+    ordered = text_pairs[:total * 3] + csv_pairs[:total * 1]
     dropped = 0
     for _, a, b in ordered:
         if sum(1 for x in cases if x["type"] == "edge_multidoc") >= total:

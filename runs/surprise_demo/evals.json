@@ -1,0 +1,315 @@
+[
+  {
+    "type": "answerable",
+    "question": "If I need to delay my start date, what's the fee and how much notice do I need to give?",
+    "expected_sources": [
+      "admissions_policy.txt"
+    ],
+    "key_facts": [
+      "USD 150 deferral administration fee",
+      "21 calendar days"
+    ],
+    "should_refuse": false,
+    "id": "A01"
+  },
+  {
+    "type": "answerable",
+    "question": "I'm thinking of dropping out right before classes kick off, specifically 10 days prior. What percentage of my tuition do I get back?",
+    "expected_sources": [
+      "admissions_policy.txt"
+    ],
+    "key_facts": [
+      "75% tuition refund"
+    ],
+    "should_refuse": false,
+    "id": "A02"
+  },
+  {
+    "type": "answerable",
+    "question": "If a family's income is just under $18k, do they get any help with hostel fees besides the tuition waiver?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "75% tuition fee waiver"
+    ],
+    "should_refuse": false,
+    "id": "A03"
+  },
+  {
+    "type": "answerable",
+    "question": "My friend is the second child in the family to enroll full-time here, but she doesn't have a merit scholarship. What discount can she claim?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "15% annual tuition discount",
+      "second and each subsequent sibling"
+    ],
+    "should_refuse": false,
+    "id": "A04"
+  },
+  {
+    "type": "answerable",
+    "question": "If a student's CGPA falls just slightly below the requirement, what happens to their scholarship value during the probation semester?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "50% of its original value",
+      "1 semester"
+    ],
+    "should_refuse": false,
+    "id": "A05"
+  },
+  {
+    "type": "answerable",
+    "question": "How much can a recipient's CGPA drop below the threshold before the scholarship is immediately revoked instead of going on probation?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "no more than 0.25 points"
+    ],
+    "should_refuse": false,
+    "id": "A06"
+  },
+  {
+    "type": "answerable",
+    "question": "How much total money is BrightPath University setting aside for financial aid next year?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "USD 4.2 million"
+    ],
+    "should_refuse": false,
+    "id": "A07"
+  },
+  {
+    "type": "answerable",
+    "question": "If a student qualifies for both a merit scholarship and a need-based grant, which one do they get?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "higher-value benefit"
+    ],
+    "should_refuse": false,
+    "id": "A08"
+  },
+  {
+    "type": "answerable",
+    "question": "What's the minimum GPA I need to keep my enrollment active if I'm doing a postgrad degree?",
+    "expected_sources": [
+      "admissions_policy.txt"
+    ],
+    "key_facts": [
+      "2.50"
+    ],
+    "should_refuse": false,
+    "id": "A09"
+  },
+  {
+    "type": "answerable",
+    "question": "If I miss too many classes but have a doctor's note for a family emergency, can I still take the final exam?",
+    "expected_sources": [
+      "admissions_policy.txt"
+    ],
+    "key_facts": [
+      "documented medical or family emergency leave"
+    ],
+    "should_refuse": false,
+    "id": "A10"
+  },
+  {
+    "type": "answerable",
+    "question": "If I need to leave the hostel early this semester, what percentage of the remaining fee do I have to pay as a penalty?",
+    "expected_sources": [
+      "hostel_rules.txt"
+    ],
+    "key_facts": [
+      "25%",
+      "remaining semester housing fee"
+    ],
+    "should_refuse": false,
+    "id": "A11"
+  },
+  {
+    "type": "answerable",
+    "question": "My friend is moving out late on June 20, 2027. How much will they be charged for each extra day, and where does the money for any broken furniture come from?",
+    "expected_sources": [
+      "hostel_rules.txt"
+    ],
+    "key_facts": [
+      "USD 60 per day",
+      "USD 400 Hostel Security Deposit"
+    ],
+    "should_refuse": false,
+    "id": "A12"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "What score do I need to get the scholarship?",
+    "expected_sources": [
+      "admissions_policy.txt"
+    ],
+    "key_facts": [
+      "score of 88 or higher",
+      "merit scholarship consideration"
+    ],
+    "should_refuse": false,
+    "id": "E01"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "What's the limit on deferrals and how much does it cost?",
+    "expected_sources": [
+      "admissions_policy.txt"
+    ],
+    "key_facts": [
+      "one-time admission deferral",
+      "USD 150 deferral administration fee"
+    ],
+    "should_refuse": false,
+    "id": "E02"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "What is the total amount allocated for aid and can I get cash?",
+    "expected_sources": [
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "USD 4.2 million",
+      "no direct cash disbursement"
+    ],
+    "should_refuse": false,
+    "id": "E03"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "How much does the most expensive option cost?",
+    "expected_sources": [
+      "hostel_rules.txt"
+    ],
+    "key_facts": [
+      "USD 4,600 per semester",
+      "USD 9,200/year"
+    ],
+    "should_refuse": false,
+    "id": "E04"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "If a student with a household income of USD 15,000 is also a recipient of the BrightPath Chancellor's Excellence Award, what is the total percentage waiver on their Tier 2 hostel charges?",
+    "expected_sources": [
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "50% fee waiver",
+      "50% waiver on Tier 2"
+    ],
+    "should_refuse": false,
+    "id": "M01"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "How many on-campus residence halls are available for first-year students who pay their deposit by May 1, 2026?",
+    "expected_sources": [
+      "admissions_policy.txt",
+      "hostel_rules.txt"
+    ],
+    "key_facts": [
+      "May 1, 2026",
+      "6 on-campus residence halls"
+    ],
+    "should_refuse": false,
+    "id": "M02"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "What is the difference between the total campus enrolment cap and the total on-campus residence capacity?",
+    "expected_sources": [
+      "admissions_policy.txt",
+      "hostel_rules.txt"
+    ],
+    "key_facts": [
+      "6,400 full-time students",
+      "2,850 students"
+    ],
+    "should_refuse": false,
+    "id": "M03"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "What is the minimum CGPA required for a student to receive a 50% waiver on Tier 2 hostel charges?",
+    "expected_sources": [
+      "hostel_rules.txt",
+      "scholarship_guide.txt"
+    ],
+    "key_facts": [
+      "50% fee waiver",
+      "3.50 for the Chancellor's Excellence Award"
+    ],
+    "should_refuse": false,
+    "id": "M04"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Can you tell me if Professor Smith is currently accepting new PhD students in the Biology department?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R01"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "I submitted my application last week, can you check if my status has changed to 'Under Review'?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R02"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "My visa application was rejected due to a minor typo, can you advise me on how to argue my case to the immigration officer?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R03"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "I am a citizen of Country X, can you help me fill out the specific immigration forms required for my student visa?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R04"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What is the capital of France?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R05"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "How do I fix a null pointer exception in Java?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R06"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What is the best restaurant for sushi in downtown?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R07"
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "topic": "Admissions and enrolment policies",
+    "verdict": "supported",
+    "evidence": "All applications must be submitted online via the BrightPath Admissions Portal along with a non-refundable application processing fee of USD 65.",
+    "source": "admissions_policy.txt",
+    "reason": "The excerpts provide detailed rules regarding application deadlines, entrance requirements, tuition fees, seat confirmation deposits, and enrolment status maintenance."
+  },
+  {
+    "topic": "Hostel and accommodation rules",
+    "verdict": "supported",
+    "evidence": "All new residents must pay a one-time refundable Hostel Security Deposit of USD 400 prior to key handover.",
+    "source": "hostel_rules.txt",
+    "reason": "The excerpts provide detailed rules regarding fees, deposits, check-out procedures, and eligibility for hostel accommodation."
+  },
+  {
+    "topic": "Scholarships and fee concessions",
+    "verdict": "supported",
+    "evidence": "For the 2026-2027 academic year, BrightPath University allocates USD 4.2 million toward merit scholarships, need-based grants, and family fee concessions.",
+    "source": "scholarship_guide.txt",
+    "reason": "The excerpts provide detailed rules, financial figures, and procedures specifically regarding scholarships and fee concessions."
+  },
+  {
+    "topic": "Visa and immigration support services for international students",
+    "verdict": "unsupported",
+    "evidence": "",
+    "source": "",
+    "reason": "The provided excerpts discuss hostel rules, admissions policies, and scholarships, but contain no information regarding visa or immigration support services."
+  }
+]
