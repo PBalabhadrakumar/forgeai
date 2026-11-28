@@ -8,7 +8,6 @@ EXCERPT B (from <<DOC_B>>):
 
 Write ONE question an employee might ask that can only be answered correctly by combining a fact from A with a fact from B. If no sensible question needs both, return an empty list.
 
-Give "key_facts_a" and "key_facts_b": 1-2 short strings each, copied EXACTLY from the respective excerpt.
-Never say "excerpt" or "document".
+Give "key_facts_a" and "key_facts_b": 1-2 strings each, copied EXACTLY from the respective excerpt. Each must be short (at most 8 words: a number, a name or a short phrase), never a whole sentence.
 
 Return ONLY JSON: {"cases": [{"question": "...", "key_facts_a": ["..."], "key_facts_b": ["..."]}]}

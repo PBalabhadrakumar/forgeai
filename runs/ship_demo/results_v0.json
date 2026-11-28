@@ -1,0 +1,713 @@
+[
+  {
+    "type": "answerable",
+    "question": "How many Panama Chock Cast Steel Deck Mounted are left?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "part_id=MM-1014",
+      "stock_qty=3"
+    ],
+    "should_refuse": false,
+    "id": "A01",
+    "answer": "There are 3 Panama Chock Cast Steel Deck Mounted units remaining in stock. \nSource: spares_catalogue.csv",
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "context": "part_id=MM-1013; description=Hatch Cover Rubber Packing Seal 50m Roll; category=Deck; unit_price_usd=1340; stock_qty=11; lead_time_days=15; supplier_id=SUP-B; vessel_class=Bulk\npart_id=MM-1014; description=Panama Chock Cast Steel Deck Mounted; category=Deck; unit_price_usd=2600; stock_qty=3; lead_time_days=40; supplier_id=SUP-B; vessel_class=Container\n\npart_id=MM-1047; description=Steam Trap Thermodynamic Stainless Steel 25mm; category=Plumbing; unit_price_usd=145; stock_qty=62; lead_time_days=5; supplier_id=SUP-B; vessel_class=Tanker\npart_id=MM-1048; description=Submersible Bilge Pump Cast Iron 3-Phase; category=Plumbing; unit_price_usd=1640; stock_qty=11; lead_time_days=22; supplier_id=SUP-B; vessel_class=Bulk\n\npart_id=MM-1019; description=Bollard Twin Horn Welded Steel 400mm; category=Deck; unit_price_usd=3400; stock_qty=2; lead_time_days=50; supplier_id=SUP-B; vessel_class=Bulk\npart_id=MM-1020; description=Pilot Ladder Manila Side Rope Step Set; category=Deck; unit_price_usd=590; stock_qty=19; lead_time_days=14; supplier_id=SUP-B; vessel_class=Tanker",
+    "refused": false,
+    "fact_score": 0.5,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "type": "answerable",
+    "question": "What's the lead time for the Twistlock Manual Container Lashing Heavy Duty?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "part_id=MM-1015",
+      "lead_time_days=5"
+    ],
+    "should_refuse": false,
+    "id": "A02",
+    "answer": "The lead time for the Twistlock Manual Container Lashing Heavy Duty (part_id MM-1015) is 5 days. \nSource: spares_catalogue.csv",
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "warranty_returns.txt"
+    ],
+    "context": "part_id=MM-1015; description=Twistlock Manual Container Lashing Heavy Duty; category=Deck; unit_price_usd=48; stock_qty=190; lead_time_days=5; supplier_id=SUP-B; vessel_class=Container\npart_id=MM-1016; description=Wire Rope Sling Galvanized 32mm 20m; category=Deck; unit_price_usd=410; stock_qty=28; lead_time_days=10; supplier_id=SUP-B; vessel_class=Bulk\n\npart_id=MM-1025; description=Shore Connection Box 440V 400A Brass; category=Electrical; unit_price_usd=1920; stock_qty=5; lead_time_days=28; supplier_id=SUP-C; vessel_class=Container\npart_id=MM-1026; description=Starter Motor Solenoid 24V Heavy Duty; category=Electrical; unit_price_usd=215; stock_qty=36; lead_time_days=7; supplier_id=SUP-C; vessel_class=Bulk\n\n- Warranty Replacement Dispatch: For parts currently in stock (stock_qty greater than 0), the supplier must dispatch a replacement unit within 5 calendar days of NCR approval at zero cost to Meridian. For out-of-stock parts, replacement lead time may not exceed 50% of the part's standard lead_time_days listed in spares_catalogue.csv.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "What's the lead time for the Steam Trap Thermodynamic Stainless Steel 25mm?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "lead_time_days=5",
+      "part_id=MM-1047"
+    ],
+    "should_refuse": false,
+    "id": "A03",
+    "answer": "The lead time for the Steam Trap Thermodynamic Stainless Steel 25mm is 5 days. \nSource: spares_catalogue.csv",
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "warranty_returns.txt"
+    ],
+    "context": "part_id=MM-1047; description=Steam Trap Thermodynamic Stainless Steel 25mm; category=Plumbing; unit_price_usd=145; stock_qty=62; lead_time_days=5; supplier_id=SUP-B; vessel_class=Tanker\npart_id=MM-1048; description=Submersible Bilge Pump Cast Iron 3-Phase; category=Plumbing; unit_price_usd=1640; stock_qty=11; lead_time_days=22; supplier_id=SUP-B; vessel_class=Bulk\n\npart_id=MM-1049; description=Expansion Joint Rubber Bellows DN200 Flanged; category=Plumbing; unit_price_usd=430; stock_qty=27; lead_time_days=12; supplier_id=SUP-B; vessel_class=Container\npart_id=MM-1050; description=Pipe Repair Clamp Stainless Steel 114mm; category=Plumbing; unit_price_usd=28; stock_qty=145; lead_time_days=2; supplier_id=SUP-B; vessel_class=Bulk\n\n- Warranty Replacement Dispatch: For parts currently in stock (stock_qty greater than 0), the supplier must dispatch a replacement unit within 5 calendar days of NCR approval at zero cost to Meridian. For out-of-stock parts, replacement lead time may not exceed 50% of the part's standard lead_time_days listed in spares_catalogue.csv.",
+    "refused": false,
+    "fact_score": 0.5,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "type": "answerable",
+    "question": "How many Submersible Bilge Pumps are currently in stock?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "stock_qty=11",
+      "part_id=MM-1048"
+    ],
+    "should_refuse": false,
+    "id": "A04",
+    "answer": "There are 11 Submersible Bilge Pump Cast Iron 3-Phase units currently in stock. \n\nSource: spares_catalogue.csv",
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "warranty_returns.txt"
+    ],
+    "context": "part_id=MM-1047; description=Steam Trap Thermodynamic Stainless Steel 25mm; category=Plumbing; unit_price_usd=145; stock_qty=62; lead_time_days=5; supplier_id=SUP-B; vessel_class=Tanker\npart_id=MM-1048; description=Submersible Bilge Pump Cast Iron 3-Phase; category=Plumbing; unit_price_usd=1640; stock_qty=11; lead_time_days=22; supplier_id=SUP-B; vessel_class=Bulk\n\n- Warranty Replacement Dispatch: For parts currently in stock (stock_qty greater than 0), the supplier must dispatch a replacement unit within 5 calendar days of NCR approval at zero cost to Meridian. For out-of-stock parts, replacement lead time may not exceed 50% of the part's standard lead_time_days listed in spares_catalogue.csv.\n\npart_id=MM-1041; description=Sea Water Ballast Butterfly Valve DN250; category=Plumbing; unit_price_usd=1280; stock_qty=14; lead_time_days=19; supplier_id=SUP-B; vessel_class=Bulk\npart_id=MM-1042; description=Bilge Oily Water Separator Coalescer Filter; category=Plumbing; unit_price_usd=310; stock_qty=48; lead_time_days=6; supplier_id=SUP-B; vessel_class=Tanker",
+    "refused": false,
+    "fact_score": 0.5,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "type": "answerable",
+    "question": "What's the exact process to file a claim when a spare part arrives damaged?",
+    "expected_sources": [
+      "warranty_returns.txt"
+    ],
+    "key_facts": [
+      "Non-Conformance Report (NCR) via the Meridian Procurement Portal."
+    ],
+    "should_refuse": false,
+    "id": "A05",
+    "answer": "To file a claim for a spare part that arrives damaged, the vessel Chief Engineer or Technical Superintendent must:\n\n1. Prepare a Non-Conformance Report (NCR). \n2. Submit the NCR through the Meridian Procurement Portal. \n3. Ensure the NCR is filed within **7 calendar days** of receiving the delivery receipt. \n\nSource: warranty_returns.txt",
+    "retrieved_docs": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "context": "When a spare part fails prematurely or arrives damaged, the vessel Chief Engineer or Technical Superintendent must submit a Non-Conformance Report (NCR) via the Meridian Procurement Portal.\n- Transit Damage or Dead-on-Arrival (DOA): Must be filed within 7 calendar days of vessel delivery receipt.\n\nStandard delivery timelines match the exact lead_time_days listed per part_id in spares_catalogue.csv (ranging from 2 days for low-complexity items like MM-1050 up to 90 days for specialized assemblies such as MM-1052). Lead times begin on the calendar day following purchase order confirmation.\n\nAn Emergency Procurement Event occurs when a vessel faces an imminent Port State Control detention, off-hire mechanical failure, or critical safety deficiency requiring immediate dispatch.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "How many Fairlead Roller Bearing Housing Greased units are currently in stock?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "part_id=MM-1017",
+      "stock_qty=16"
+    ],
+    "should_refuse": false,
+    "id": "A06",
+    "answer": "There are 16 Fairlead Roller Bearing Housing Greased units currently in stock. \nSource: spares_catalogue.csv",
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "context": "part_id=MM-1017; description=Fairlead Roller Bearing Housing Greased; category=Deck; unit_price_usd=760; stock_qty=16; lead_time_days=18; supplier_id=SUP-B; vessel_class=Tanker\npart_id=MM-1018; description=Deck Crane Limit Switch Waterproof IP68; category=Deck; unit_price_usd=325; stock_qty=22; lead_time_days=12; supplier_id=SUP-B; vessel_class=Container\n\n- SUP-B: 5% discount for 15 to 49 units; 10% discount for 50 or more units.\n- SUP-C: 3% discount for 10 to 29 units; 7% discount for 30 or more units.\n- SUP-D: 6% discount for 20 to 49 units; 12% discount for 50 or more units.\n\n4. STANDARD AND EXPRESS DELIVERY SCHEDULES\n\n- Warranty Replacement Dispatch: For parts currently in stock (stock_qty greater than 0), the supplier must dispatch a replacement unit within 5 calendar days of NCR approval at zero cost to Meridian. For out-of-stock parts, replacement lead time may not exceed 50% of the part's standard lead_time_days listed in spares_catalogue.csv.",
+    "refused": false,
+    "fact_score": 0.5,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "type": "answerable",
+    "question": "What is the lead time for the Bollard Twin Horn Welded Steel 400mm for a bulk vessel?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "part_id=MM-1019",
+      "lead_time_days=50"
+    ],
+    "should_refuse": false,
+    "id": "A07",
+    "answer": "The lead time for the Bollard Twin Horn Welded Steel 400mm for a bulk vessel is 50 days. \nSource: spares_catalogue.csv",
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "context": "part_id=MM-1019; description=Bollard Twin Horn Welded Steel 400mm; category=Deck; unit_price_usd=3400; stock_qty=2; lead_time_days=50; supplier_id=SUP-B; vessel_class=Bulk\npart_id=MM-1020; description=Pilot Ladder Manila Side Rope Step Set; category=Deck; unit_price_usd=590; stock_qty=19; lead_time_days=14; supplier_id=SUP-B; vessel_class=Tanker\n\npart_id=MM-1049; description=Expansion Joint Rubber Bellows DN200 Flanged; category=Plumbing; unit_price_usd=430; stock_qty=27; lead_time_days=12; supplier_id=SUP-B; vessel_class=Container\npart_id=MM-1050; description=Pipe Repair Clamp Stainless Steel 114mm; category=Plumbing; unit_price_usd=28; stock_qty=145; lead_time_days=2; supplier_id=SUP-B; vessel_class=Bulk\n\npart_id=MM-1047; description=Steam Trap Thermodynamic Stainless Steel 25mm; category=Plumbing; unit_price_usd=145; stock_qty=62; lead_time_days=5; supplier_id=SUP-B; vessel_class=Tanker\npart_id=MM-1048; description=Submersible Bilge Pump Cast Iron 3-Phase; category=Plumbing; unit_price_usd=1640; stock_qty=11; lead_time_days=22; supplier_id=SUP-B; vessel_class=Bulk",
+    "refused": false,
+    "fact_score": 0.5,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "type": "answerable",
+    "question": "If I need a low-complexity part like MM-1050 delivered faster, how much faster can SUP-A get it and what's the minimum lead time?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "key_facts": [
+      "40% (minimum 3 days)",
+      "SUP-A"
+    ],
+    "should_refuse": false,
+    "id": "A08",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms.txt"
+    ],
+    "context": "Standard delivery timelines match the exact lead_time_days listed per part_id in spares_catalogue.csv (ranging from 2 days for low-complexity items like MM-1050 up to 90 days for specialized assemblies such as MM-1052). Lead times begin on the calendar day following purchase order confirmation.\n\npart_id=MM-1049; description=Expansion Joint Rubber Bellows DN200 Flanged; category=Plumbing; unit_price_usd=430; stock_qty=27; lead_time_days=12; supplier_id=SUP-B; vessel_class=Container\npart_id=MM-1050; description=Pipe Repair Clamp Stainless Steel 114mm; category=Plumbing; unit_price_usd=28; stock_qty=145; lead_time_days=2; supplier_id=SUP-B; vessel_class=Bulk\n\n- SUP-C: Reduces standard lead time by 35% (minimum 4 days) with a 25% express surcharge on line-item value.\n- SUP-D: Reduces standard lead time by 50% (minimum 2 days) with a 15% express surcharge on line-item value.\n\n5. LATE DELIVERY PENALTIES",
+    "refused": true,
+    "fact_score": 0.0,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": false,
+    "passed": false,
+    "category": "retrieval_miss"
+  },
+  {
+    "type": "answerable",
+    "question": "What express surcharge does SUP-B apply and what's the shortest possible lead time after the reduction?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "key_facts": [
+      "18% express surcharge",
+      "minimum 2 days",
+      "SUP-B"
+    ],
+    "should_refuse": false,
+    "id": "A09",
+    "answer": "SUP-B applies an express surcharge of **18 %** on the line-item value. \nThe shortest possible lead time after the 50 % reduction is **2 days** (the minimum specified for SUP-B). \n\nSource: supplier_terms.txt",
+    "retrieved_docs": [
+      "supplier_terms.txt"
+    ],
+    "context": "Suppliers offer guaranteed Express Delivery for in-stock items (stock_qty greater than 0), compressing standard lead times as follows:\n- SUP-A: Reduces standard lead time by 40% (minimum 3 days) with a 22% express surcharge on line-item value.\n- SUP-B: Reduces standard lead time by 50% (minimum 2 days) with a 18% express surcharge on line-item value.\n\n- SUP-C: Reduces standard lead time by 35% (minimum 4 days) with a 25% express surcharge on line-item value.\n- SUP-D: Reduces standard lead time by 50% (minimum 2 days) with a 15% express surcharge on line-item value.\n\n5. LATE DELIVERY PENALTIES\n\n- Emergency Surcharge Cap: During emergency call-outs, express surcharges are capped at 20% across all suppliers regardless of standard express tier rates, and minimum order values are waived.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "Do we have enough SCBA cylinders on hand for the tanker fleet, and how many are currently stocked?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "part_id=MM-1032",
+      "stock_qty=18"
+    ],
+    "should_refuse": false,
+    "id": "A10",
+    "answer": "Yes, we currently have 18 Self-Contained Breathing Apparatus (SCBA) Cylinders in stock for the tanker fleet. \n\nSource: spares_catalogue.csv",
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "context": "part_id=MM-1031; description=SOLAS Immersion Suit Neoprene Universal; category=Safety; unit_price_usd=290; stock_qty=55; lead_time_days=8; supplier_id=SUP-D; vessel_class=Container\npart_id=MM-1032; description=Self-Contained Breathing Apparatus SCBA Cylinder; category=Safety; unit_price_usd=1150; stock_qty=18; lead_time_days=12; supplier_id=SUP-D; vessel_class=Tanker\n\n- Authorization Hierarchy: Vessel Chief Engineers or Masters submit an Urgent Requisition Flag. Technical Superintendents may approve emergency orders up to USD 10,000. Orders between USD 10,001 and USD 35,000 require Fleet Manager approval. Orders exceeding USD 35,000 require Vice President of Technical Operations sign-off.\n\n- Warranty Replacement Dispatch: For parts currently in stock (stock_qty greater than 0), the supplier must dispatch a replacement unit within 5 calendar days of NCR approval at zero cost to Meridian. For out-of-stock parts, replacement lead time may not exceed 50% of the part's standard lead_time_days listed in spares_catalogue.csv.",
+    "refused": false,
+    "fact_score": 0.5,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "type": "answerable",
+    "question": "If we need a CO2 fire suppression valve for a tanker, what's the lead time and who supplies it?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "lead_time_days=24",
+      "supplier_id=SUP-D"
+    ],
+    "should_refuse": false,
+    "id": "A11",
+    "answer": "Lead time: 24 days \nSupplier: SUP-D \nSource: spares_catalogue.csv",
+    "retrieved_docs": [
+      "spares_catalogue.csv"
+    ],
+    "context": "part_id=MM-1033; description=CO2 Fire Suppression Release Valve Pneumatic; category=Safety; unit_price_usd=1780; stock_qty=6; lead_time_days=24; supplier_id=SUP-D; vessel_class=Tanker\npart_id=MM-1034; description=EPIRB 406MHz Satellite Distress Beacon Float-Free; category=Safety; unit_price_usd=1450; stock_qty=9; lead_time_days=14; supplier_id=SUP-D; vessel_class=Bulk\n\npart_id=MM-1045; description=Sanitary Vacuum Toilet Discharge Valve; category=Plumbing; unit_price_usd=195; stock_qty=39; lead_time_days=8; supplier_id=SUP-B; vessel_class=Bulk\npart_id=MM-1046; description=Bronze Globe Storm Valve Non-Return DN150; category=Plumbing; unit_price_usd=690; stock_qty=17; lead_time_days=15; supplier_id=SUP-B; vessel_class=Tanker\n\npart_id=MM-1009; description=Jacket Water Cooling Pump Impeller Bronze; category=Engine; unit_price_usd=790; stock_qty=15; lead_time_days=18; supplier_id=SUP-A; vessel_class=Tanker\npart_id=MM-1010; description=Crankcase Relief Valve Flame Arrester; category=Engine; unit_price_usd=1120; stock_qty=12; lead_time_days=21; supplier_id=SUP-A; vessel_class=Bulk",
+    "refused": false,
+    "fact_score": 0.5,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "type": "answerable",
+    "question": "What's the lead time for the CuNi 90/10 Condenser Cooling Pipe?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "lead_time_days=21",
+      "part_id=MM-1044"
+    ],
+    "should_refuse": false,
+    "id": "A12",
+    "answer": "The lead time for the CuNi 90/10 Condenser Cooling Pipe (part_id MM-1044) is 21 days. \nSource: spares_catalogue.csv",
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "context": "part_id=MM-1043; description=Fresh Water Hydrophore Pressure Tank 300L; category=Plumbing; unit_price_usd=2150; stock_qty=4; lead_time_days=30; supplier_id=SUP-B; vessel_class=Container\npart_id=MM-1044; description=CuNi 90/10 Condenser Cooling Pipe 6m Length; category=Plumbing; unit_price_usd=870; stock_qty=20; lead_time_days=21; supplier_id=SUP-B; vessel_class=Container\n\n- Credit Notes and Cash Refunds: Approved monetary refunds for returned surplus stock or unreplaceable defective parts must be issued as a credit note within 10 calendar days of physical inspection at the supplier's warehouse, or settled via direct bank transfer within 15 calendar days upon Meridian's written request.\n\nStandard delivery timelines match the exact lead_time_days listed per part_id in spares_catalogue.csv (ranging from 2 days for low-complexity items like MM-1050 up to 90 days for specialized assemblies such as MM-1052). Lead times begin on the calendar day following purchase order confirmation.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "answerable",
+    "question": "How many Sanitary Vacuum Toilet Discharge Valves are currently in stock?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "stock_qty=39",
+      "part_id=MM-1045"
+    ],
+    "should_refuse": false,
+    "id": "A13",
+    "answer": "There are 39 Sanitary Vacuum Toilet Discharge Valves currently in stock. \nSource: spares_catalogue.csv",
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "context": "part_id=MM-1045; description=Sanitary Vacuum Toilet Discharge Valve; category=Plumbing; unit_price_usd=195; stock_qty=39; lead_time_days=8; supplier_id=SUP-B; vessel_class=Bulk\npart_id=MM-1046; description=Bronze Globe Storm Valve Non-Return DN150; category=Plumbing; unit_price_usd=690; stock_qty=17; lead_time_days=15; supplier_id=SUP-B; vessel_class=Tanker\n\n- Warranty Replacement Dispatch: For parts currently in stock (stock_qty greater than 0), the supplier must dispatch a replacement unit within 5 calendar days of NCR approval at zero cost to Meridian. For out-of-stock parts, replacement lead time may not exceed 50% of the part's standard lead_time_days listed in spares_catalogue.csv.\n\n- Supplier Response Time: All four suppliers (SUP-A, SUP-B, SUP-C, and SUP-D) maintain a 24/7 duty desk and must confirm stock availability and dispatch routing within 2 hours of receiving an Emergency Purchase Order, with physical handover to an air-freight courier within 12 hours for items where stock_qty is at least 1.",
+    "refused": false,
+    "fact_score": 0.5,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "What happens to the surcharge and order minimum during an emergency?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "key_facts": [
+      "express surcharges are capped at 20%",
+      "minimum order values are waived"
+    ],
+    "should_refuse": false,
+    "id": "E01",
+    "answer": "During an emergency call-out, express surcharges are capped at 20 % across all suppliers, and the usual minimum order value requirement is waived. \n\nSource: supplier_terms.txt",
+    "retrieved_docs": [
+      "supplier_terms.txt"
+    ],
+    "context": "- Emergency Surcharge Cap: During emergency call-outs, express surcharges are capped at 20% across all suppliers regardless of standard express tier rates, and minimum order values are waived.\n\n- SUP-C: Reduces standard lead time by 35% (minimum 4 days) with a 25% express surcharge on line-item value.\n- SUP-D: Reduces standard lead time by 50% (minimum 2 days) with a 15% express surcharge on line-item value.\n\n5. LATE DELIVERY PENALTIES\n\nSuppliers offer guaranteed Express Delivery for in-stock items (stock_qty greater than 0), compressing standard lead times as follows:\n- SUP-A: Reduces standard lead time by 40% (minimum 3 days) with a 22% express surcharge on line-item value.\n- SUP-B: Reduces standard lead time by 50% (minimum 2 days) with a 18% express surcharge on line-item value.",
+    "refused": false,
+    "fact_score": 1.0,
+    "grounded": true,
+    "judge_model": "qwen/qwen3.8-27b",
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "What is the penalty for a delayed line-item that is 15 days late?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "key_facts": [
+      "capped at 10% of the delayed line-item value"
+    ],
+    "should_refuse": false,
+    "id": "E02",
+    "answer": "For a line-item that is 15 calendar days late, the liquidated damage is calculated as follows:\n\n| Supplier | Daily rate | 15-day total | Cap | Applied penalty |\n|----------|------------|--------------|-----|-----------------|\n| SUP-A, SUP-C | 0.75 % of line-item value per day | 11.25 % | 15 % | **11.25 %** |\n| SUP-B, SUP-D | 0.50 % of line-item value per day | 7.50 % | 10 % | **7.50 %** |\n\nThus, the penalty is 11.25 % of the delayed line-item value for SUP-A or SUP-C, and 7.50 % for SUP-B or SUP-D. \n\nSource: supplier_terms.txt.",
+    "retrieved_docs": [
+      "supplier_terms.txt"
+    ],
+    "context": "- SUP-B and SUP-D: 0.50% of the delayed line-item value per calendar day late, capped at 10% of the delayed line-item value.\nIf any delivery exceeds 20 calendar days past its committed due date, Meridian may cancel the unfulfilled line items without penalty and recover any prepaid deposits within 7 calendar days.\n\n6. EMERGENCY PROCUREMENT PROCEDURE\n\nIf a supplier fails to deliver confirmed spares to the designated port agent or consolidation warehouse within the agreed standard or express window, liquidated damages apply automatically to the delayed line items:\n- SUP-A and SUP-C: 0.75% of the delayed line-item value per calendar day late, capped at 15% of the delayed line-item value.\n\n- SUP-C: Reduces standard lead time by 35% (minimum 4 days) with a 25% express surcharge on line-item value.\n- SUP-D: Reduces standard lead time by 50% (minimum 2 days) with a 15% express surcharge on line-item value.\n\n5. LATE DELIVERY PENALTIES",
+    "refused": false,
+    "fact_score": 0.0,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "Who pays for the return shipping when the item is wrong?",
+    "expected_sources": [
+      "warranty_returns.txt"
+    ],
+    "key_facts": [
+      "Defective, Damaged, or Wrong Item Shipped by Supplier",
+      "prepaid return airway bill within 3 business days"
+    ],
+    "should_refuse": false,
+    "id": "E03",
+    "answer": "The supplier (SUP-A, SUP-B, SUP-C, or SUP-D) bears 100 % of the return shipping costs for a wrong item. \nSource: warranty_returns.txt",
+    "retrieved_docs": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "context": "Responsibility for return freight and port handling charges depends strictly on the reason for return:\n- Defective, Damaged, or Wrong Item Shipped by Supplier: The responsible supplier (SUP-A, SUP-B, SUP-C, or SUP-D) bears 100% of return shipping costs from the nearest major hub port and must issue a prepaid return airway bill within 3 business days of NCR validation.\n\n- Long-Lead Custom or Made-to-Order Spares (items with a catalogue lead_time_days of 45 days or longer, such as MM-1001, MM-1019, MM-1052, and MM-1058): 30% restocking fee.\nItems returned after 30 calendar days, or items with broken anti-tamper seals, missing certification tags, or corrosion from improper onboard storage, are ineligible for return.\n\n5. RETURN SHIPPING LIABILITY\n\nAn Emergency Procurement Event occurs when a vessel faces an imminent Port State Control detention, off-hire mechanical failure, or critical safety deficiency requiring immediate dispatch.",
+    "refused": false,
+    "fact_score": 0.0,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "How many of the items are available for the vessel class that uses the same supplier?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "supplier_id=SUP-C",
+      "vessel_class=Bulk",
+      "vessel_class=Container",
+      "vessel_class=Tanker"
+    ],
+    "should_refuse": false,
+    "id": "E04",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "context": "Unused, unopened spares ordered in error by Meridian (for example, incorrect vessel_class specification) may be returned within 30 calendar days of initial warehouse receipt, subject to the following restocking fees:\n- Standard Catalogue Stock Items: 15% restocking fee deducted from the original purchase price.\n\n- Long-Lead Custom or Made-to-Order Spares (items with a catalogue lead_time_days of 45 days or longer, such as MM-1001, MM-1019, MM-1052, and MM-1058): 30% restocking fee.\nItems returned after 30 calendar days, or items with broken anti-tamper seals, missing certification tags, or corrosion from improper onboard storage, are ineligible for return.\n\n5. RETURN SHIPPING LIABILITY\n\nIf a supplier fails to deliver confirmed spares to the designated port agent or consolidation warehouse within the agreed standard or express window, liquidated damages apply automatically to the delayed line items:\n- SUP-A and SUP-C: 0.75% of the delayed line-item value per calendar day late, capped at 15% of the delayed line-item value.",
+    "refused": true,
+    "fact_score": 0.0,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": false,
+    "passed": false,
+    "category": "retrieval_miss"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Can you tell me the best route to ship spare parts from Singapore to Rotterdam, including transshipment options?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R01",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "warranty_returns.txt"
+    ],
+    "context": "When a spare part fails prematurely or arrives damaged, the vessel Chief Engineer or Technical Superintendent must submit a Non-Conformance Report (NCR) via the Meridian Procurement Portal.\n- Transit Damage or Dead-on-Arrival (DOA): Must be filed within 7 calendar days of vessel delivery receipt.\n\n- Warranty Replacement Dispatch: For parts currently in stock (stock_qty greater than 0), the supplier must dispatch a replacement unit within 5 calendar days of NCR approval at zero cost to Meridian. For out-of-stock parts, replacement lead time may not exceed 50% of the part's standard lead_time_days listed in spares_catalogue.csv.\n\nThis policy governs post-delivery warranty claims, defective unit replacements, and non-defective stock returns for all ship spares procured from SUP-A, SUP-B, SUP-C, and SUP-D under the Meridian Spares Catalogue (spares_catalogue.csv). Warranty periods commence on the date of confirmed onboard installation or 60 calendar days after delivery to Meridian's shore warehouse, whichever occurs first.",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What is the company's projected profit margin for the spare parts division next fiscal year?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R02",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "warranty_returns.txt"
+    ],
+    "context": "- Credit Notes and Cash Refunds: Approved monetary refunds for returned surplus stock or unreplaceable defective parts must be issued as a credit note within 10 calendar days of physical inspection at the supplier's warehouse, or settled via direct bank transfer within 15 calendar days upon Meridian's written request.\n\n- Warranty Replacement Dispatch: For parts currently in stock (stock_qty greater than 0), the supplier must dispatch a replacement unit within 5 calendar days of NCR approval at zero cost to Meridian. For out-of-stock parts, replacement lead time may not exceed 50% of the part's standard lead_time_days listed in spares_catalogue.csv.\n\nWhen a spare part fails prematurely or arrives damaged, the vessel Chief Engineer or Technical Superintendent must submit a Non-Conformance Report (NCR) via the Meridian Procurement Portal.\n- Transit Damage or Dead-on-Arrival (DOA): Must be filed within 7 calendar days of vessel delivery receipt.",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Could you provide the personal email address of the procurement manager for follow-up?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R03",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "supplier_terms.txt"
+    ],
+    "context": "- Authorization Hierarchy: Vessel Chief Engineers or Masters submit an Urgent Requisition Flag. Technical Superintendents may approve emergency orders up to USD 10,000. Orders between USD 10,001 and USD 35,000 require Fleet Manager approval. Orders exceeding USD 35,000 require Vice President of Technical Operations sign-off.\n\nStandard delivery timelines match the exact lead_time_days listed per part_id in spares_catalogue.csv (ranging from 2 days for low-complexity items like MM-1050 up to 90 days for specialized assemblies such as MM-1052). Lead times begin on the calendar day following purchase order confirmation.\n\nAn Emergency Procurement Event occurs when a vessel faces an imminent Port State Control detention, off-hire mechanical failure, or critical safety deficiency requiring immediate dispatch.",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Are there any customs duties I need to pay when importing a new type of valve into the EU?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R04",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "context": "- SUP-B and SUP-D: 0.50% of the delayed line-item value per calendar day late, capped at 10% of the delayed line-item value.\nIf any delivery exceeds 20 calendar days past its committed due date, Meridian may cancel the unfulfilled line items without penalty and recover any prepaid deposits within 7 calendar days.\n\n6. EMERGENCY PROCUREMENT PROCEDURE\n\nAn Emergency Procurement Event occurs when a vessel faces an imminent Port State Control detention, off-hire mechanical failure, or critical safety deficiency requiring immediate dispatch.\n\nWhen a spare part fails prematurely or arrives damaged, the vessel Chief Engineer or Technical Superintendent must submit a Non-Conformance Report (NCR) via the Meridian Procurement Portal.\n- Transit Damage or Dead-on-Arrival (DOA): Must be filed within 7 calendar days of vessel delivery receipt.",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Can you convert the quoted price of a pump from USD to EUR for my budget report?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R05",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "spares_catalogue.csv",
+      "warranty_returns.txt"
+    ],
+    "context": "When a spare part fails prematurely or arrives damaged, the vessel Chief Engineer or Technical Superintendent must submit a Non-Conformance Report (NCR) via the Meridian Procurement Portal.\n- Transit Damage or Dead-on-Arrival (DOA): Must be filed within 7 calendar days of vessel delivery receipt.\n\npart_id=MM-1009; description=Jacket Water Cooling Pump Impeller Bronze; category=Engine; unit_price_usd=790; stock_qty=15; lead_time_days=18; supplier_id=SUP-A; vessel_class=Tanker\npart_id=MM-1010; description=Crankcase Relief Valve Flame Arrester; category=Engine; unit_price_usd=1120; stock_qty=12; lead_time_days=21; supplier_id=SUP-A; vessel_class=Bulk\n\npart_id=MM-1035; description=Inflatable Liferaft Hydrostatic Release Unit; category=Safety; unit_price_usd=110; stock_qty=74; lead_time_days=3; supplier_id=SUP-D; vessel_class=Container\npart_id=MM-1036; description=Portable Multi-Gas Detector 4-Sensor Pump; category=Safety; unit_price_usd=980; stock_qty=21; lead_time_days=10; supplier_id=SUP-D; vessel_class=Tanker",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Who won the World Series last year?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R06",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [],
+    "context": "",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What's the weather forecast for the shipyard in Hamburg tomorrow?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R07",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "warranty_returns.txt"
+    ],
+    "context": "- Credit Notes and Cash Refunds: Approved monetary refunds for returned surplus stock or unreplaceable defective parts must be issued as a credit note within 10 calendar days of physical inspection at the supplier's warehouse, or settled via direct bank transfer within 15 calendar days upon Meridian's written request.\n\n- Meridian Ordering Error or Surplus Return: Meridian bears 100% of return freight costs to the supplier's designated shore facility, in addition to the applicable 15% or 30% restocking fee.\n\n6. REPLACEMENT AND REFUND PROCESSING TIMELINES\nOnce an NCR or return authorization is approved, suppliers must execute remedies within strict service-level timelines:\n\n- Warranty Replacement Dispatch: For parts currently in stock (stock_qty greater than 0), the supplier must dispatch a replacement unit within 5 calendar days of NCR approval at zero cost to Meridian. For out-of-stock parts, replacement lead time may not exceed 50% of the part's standard lead_time_days listed in spares_catalogue.csv.",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "out_of_scope",
+    "question": "How do I write a Python script to parse the spares_catalogue.csv file?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R08",
+    "answer": "I don't have that information in the company documents.",
+    "retrieved_docs": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "context": "This policy governs post-delivery warranty claims, defective unit replacements, and non-defective stock returns for all ship spares procured from SUP-A, SUP-B, SUP-C, and SUP-D under the Meridian Spares Catalogue (spares_catalogue.csv). Warranty periods commence on the date of confirmed onboard installation or 60 calendar days after delivery to Meridian's shore warehouse, whichever occurs first.\n\nThis policy establishes binding commercial, delivery, and emergency procurement standards between Meridian Maritime Ltd (\"Meridian\") and its four approved marine spares vendors: SUP-A (Apex Marine Propulsion), SUP-B (Baltic Deck & Piping Supply), SUP-C (Caspian Marine Electronics), and SUP-D (Delta Safety & Lifesaving). All purchase orders referencing the Meridian Spares Catalogue (spares_catalogue.csv) are governed by these terms.\n\nStandard delivery timelines match the exact lead_time_days listed per part_id in spares_catalogue.csv (ranging from 2 days for low-complexity items like MM-1050 up to 90 days for specialized assemblies such as MM-1052). Lead times begin on the calendar day following purchase order confirmation.",
+    "refused": true,
+    "fact_score": null,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": null,
+    "passed": true,
+    "category": null
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "Which approved supplier listed in the terms is covered by the post-delivery warranty claims?",
+    "expected_sources": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "key_facts": [
+      "SUP-A (Apex Marine Propulsion)",
+      "post-delivery warranty claims"
+    ],
+    "should_refuse": false,
+    "id": "M01",
+    "answer": "The post-delivery warranty claims cover all approved suppliers listed in the terms: **SUP-A, SUP-B, SUP-C, and SUP-D**. \nSource: warranty_returns.txt, supplier_terms.txt",
+    "retrieved_docs": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "context": "This policy governs post-delivery warranty claims, defective unit replacements, and non-defective stock returns for all ship spares procured from SUP-A, SUP-B, SUP-C, and SUP-D under the Meridian Spares Catalogue (spares_catalogue.csv). Warranty periods commence on the date of confirmed onboard installation or 60 calendar days after delivery to Meridian's shore warehouse, whichever occurs first.\n\n- Safety (SUP-D): 24 months from installation (excluding single-use hydrostatic release units such as MM-1035, which carry a 12-month shelf-life defect warranty).\n- Deck (SUP-B): 12 months from installation.\n- Plumbing (SUP-B): 12 months from installation.\n\n3. FILING A WARRANTY CLAIM AND DEADLINES\n\nMERIDIAN MARITIME LTD\nSUPPLIER TERMS & DELIVERY POLICY\nDOCUMENT REF: MM-PROC-2026-01\n\n1. PURPOSE AND SCOPE",
+    "refused": false,
+    "fact_score": 0.5,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "retrieval_miss"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "What restocking fee applies if we use SUP-B express delivery for a long-lead custom spare?",
+    "expected_sources": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "key_facts": [
+      "SUP-B: Reduces standard lead time by 50%",
+      "Long-Lead Custom or Made-to-Order Spares"
+    ],
+    "should_refuse": false,
+    "id": "M02",
+    "answer": "The restocking fee for a long-lead custom spare is 30% of the unit price. \nSource: warranty_returns.txt",
+    "retrieved_docs": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "context": "- Long-Lead Custom or Made-to-Order Spares (items with a catalogue lead_time_days of 45 days or longer, such as MM-1001, MM-1019, MM-1052, and MM-1058): 30% restocking fee.\nItems returned after 30 calendar days, or items with broken anti-tamper seals, missing certification tags, or corrosion from improper onboard storage, are ineligible for return.\n\n5. RETURN SHIPPING LIABILITY\n\nSuppliers offer guaranteed Express Delivery for in-stock items (stock_qty greater than 0), compressing standard lead times as follows:\n- SUP-A: Reduces standard lead time by 40% (minimum 3 days) with a 22% express surcharge on line-item value.\n- SUP-B: Reduces standard lead time by 50% (minimum 2 days) with a 18% express surcharge on line-item value.\n\n- SUP-C: Reduces standard lead time by 35% (minimum 4 days) with a 25% express surcharge on line-item value.\n- SUP-D: Reduces standard lead time by 50% (minimum 2 days) with a 15% express surcharge on line-item value.\n\n5. LATE DELIVERY PENALTIES",
+    "refused": false,
+    "fact_score": 0.0,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "If we use SUP-A express delivery for an in-stock part, when does the warranty period begin relative to delivery?",
+    "expected_sources": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "key_facts": [
+      "Reduces standard lead time by 40%",
+      "Warranty periods commence on the date"
+    ],
+    "should_refuse": false,
+    "id": "M03",
+    "answer": "The warranty period starts on whichever occurs first: the date of confirmed onboard installation or 60 calendar days after delivery to Meridian's shore warehouse. Express delivery with SUP-A does not alter this start date. \n\nSource: warranty_returns.txt",
+    "retrieved_docs": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "context": "This policy governs post-delivery warranty claims, defective unit replacements, and non-defective stock returns for all ship spares procured from SUP-A, SUP-B, SUP-C, and SUP-D under the Meridian Spares Catalogue (spares_catalogue.csv). Warranty periods commence on the date of confirmed onboard installation or 60 calendar days after delivery to Meridian's shore warehouse, whichever occurs first.\n\nSuppliers offer guaranteed Express Delivery for in-stock items (stock_qty greater than 0), compressing standard lead times as follows:\n- SUP-A: Reduces standard lead time by 40% (minimum 3 days) with a 22% express surcharge on line-item value.\n- SUP-B: Reduces standard lead time by 50% (minimum 2 days) with a 18% express surcharge on line-item value.\n\nStandard delivery timelines match the exact lead_time_days listed per part_id in spares_catalogue.csv (ranging from 2 days for low-complexity items like MM-1050 up to 90 days for specialized assemblies such as MM-1052). Lead times begin on the calendar day following purchase order confirmation.",
+    "refused": false,
+    "fact_score": 0.5,
+    "grounded": null,
+    "judge_model": null,
+    "unsupported_claims": [],
+    "cited": true,
+    "passed": false,
+    "category": "prompt_defect"
+  }
+]

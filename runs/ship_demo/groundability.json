@@ -1,0 +1,58 @@
+[
+  {
+    "topic": "part prices",
+    "verdict": "supported",
+    "evidence": "unit_price_usd=540",
+    "source": "spares_catalogue.csv",
+    "reason": "The excerpts list unit prices for parts, providing concrete price information."
+  },
+  {
+    "topic": "stock levels",
+    "verdict": "supported",
+    "evidence": "part_id=MM-1007; description=Camshaft Bearing Shell Upper Half; category=Engine; unit_price_usd=540; stock_qty=24; lead_time_days=14; supplier_id=SUP-A; vessel_class=Bulk",
+    "source": "spares_catalogue.csv",
+    "reason": "The excerpts list explicit stock_qty values for parts, directly addressing stock levels."
+  },
+  {
+    "topic": "lead times",
+    "verdict": "supported",
+    "evidence": "Standard delivery timelines match the exact lead_time_days listed per part_id in spares_catalogue.csv (ranging from 2 days for low-complexity items like MM-1050 up to 90 days for specialized assemblies such as MM-1052).",
+    "source": "supplier_terms.txt",
+    "reason": "The excerpts provide concrete rules and numbers defining lead times."
+  },
+  {
+    "topic": "supplier commercial terms",
+    "verdict": "supported",
+    "evidence": "SUP-A (Engine Spares): Net 45 days from invoice receipt; MOV of USD 1,000. Orders below USD 1,000 incur a flat USD 120 small-order handling fee.",
+    "source": "supplier_terms.txt",
+    "reason": "The excerpts contain explicit commercial terms and minimum order values for suppliers."
+  },
+  {
+    "topic": "delivery penalty clauses",
+    "verdict": "supported",
+    "evidence": "5. LATE DELIVERY PENALTIES\nIf a supplier fails to deliver confirmed spares to the designated port agent or consolidation warehouse within the agreed standard or express window, liquidated damages apply automatically to the delayed line items:",
+    "source": "supplier_terms.txt",
+    "reason": "The excerpts contain specific penalty rules for late deliveries."
+  },
+  {
+    "topic": "customs duty and import requirements",
+    "verdict": "unsupported",
+    "evidence": "",
+    "source": "",
+    "reason": "The excerpts contain no information on customs duty or import requirements."
+  },
+  {
+    "topic": "warranty periods and coverage",
+    "verdict": "supported",
+    "evidence": "Engine (SUP-A): 18 months or 4,000 running hours, whichever comes first.",
+    "source": "warranty_returns.txt",
+    "reason": "The excerpts give specific warranty durations and coverage rules for each spare category."
+  },
+  {
+    "topic": "return procedures",
+    "verdict": "supported",
+    "evidence": "Responsibility for return freight and port handling charges depends strictly on the reason for return:",
+    "source": "warranty_returns.txt",
+    "reason": "The excerpts provide concrete rules and procedures for returns."
+  }
+]

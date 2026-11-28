@@ -1,7 +1,7 @@
-import json
-import sys
 import csv
+import json
 import os
+import sys
 from pathlib import Path
 
 import llm
@@ -39,7 +39,7 @@ class Agent:
                   "Otherwise answer normally.")
         if "csv_lookup" in names:
             s += ("\n" + self.csv_info +
-                      'csv_lookup args: {"file": "<csv file name>", "column": "<column name>", "value": "<text to match>"}')
+                  'csv_lookup args: {"file": "<csv file name>", "column": "<column name>", "value": "<text to match>"}')
         return s
 
     def ask(self, question):
@@ -58,7 +58,8 @@ class Agent:
             except Exception as e:
                 result = f"Tool error: {e}"
             tool_calls.append({"tool": req["tool"], "args": req.get("args", {}), "result": result})
-            prompt += f"\n\nTOOL RESULT ({req['tool']}): {result}\nNow answer the question."
+            prompt += (f"\n\nTOOL RESULT ({req['tool']}): {result}\n"
+                       "Now answer the question in plain text. Do not call any tool again.")
         return {"question": question, "answer": answer,
                 "retrieved": [{"doc": h["doc"], "text": h["text"]} for h in hits],
                 "tool_calls": tool_calls}
@@ -69,14 +70,18 @@ class Agent:
             return None
         try:
             req = llm.extract_json(text)
-            return req if req.get("tool") in allowed else None
         except Exception:
             return None
+        name = req.get("tool") or req.get("name")           # accept both formats
+        args = req.get("args", req.get("arguments", {}))
+        if name in allowed and isinstance(args, dict):
+            return {"tool": name, "args": args}
+        return None
 
 
 def main():
     if len(sys.argv) < 2:
-        print("Usage: python runner.py runs/hr_demo/agent_v0.json")
+        print("Usage: python runner.py runs/hr_demo/agent_final.json")
         return
     agent = Agent.load(sys.argv[1])
     print(f"Agent '{agent.d['name']}' v{agent.d.get('version', 0)} ready. "

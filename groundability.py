@@ -11,13 +11,41 @@ def norm(s):
     return " ".join(re.sub(r"[^a-z0-9]+", " ", s.lower()).split())
 
 
-def check_topic(topic, search, k=4):
-    hits = search.find(topic, k=k)
+def singular(text):
+    """'prices of parts' -> 'price of part' (crude plural removal, used as an extra query)."""
+    return " ".join(w[:-1] if w.lower().endswith("s") and len(w) > 3 else w for w in text.split())
+
+
+def schema_hits(docs):
+    """For every CSV: one line with its column names, so topics like 'prices' can be grounded in the table schema."""
+    out = []
+    for name, text in docs.items():
+        if name.lower().endswith(".csv") and text.strip():
+            lines = text.splitlines()
+            cols = [p.split("=")[0] for p in lines[0].split("; ")]
+            out.append({"doc": name, "text": f"Table {name} has {len(lines)} rows with columns: {', '.join(cols)}."})
+    return out
+
+
+def gather(topic, search, k):
+    seen, out = set(), []
+    for q in (topic, singular(topic)):
+        for h in search.find(q, k=k):
+            key = (h["doc"], h["text"][:80])
+            if key not in seen:
+                seen.add(key)
+                out.append(h)
+    return out[:k + 2]
+
+
+def check_topic(topic, search, schema, k=6):
+    hits = gather(topic, search, k)
     # Deterministic check first: no keyword overlap at all means nothing to ground on.
     if not hits:
         return {"topic": topic, "verdict": "unsupported", "evidence": "", "source": "",
                 "reason": "No document text shares any keyword with this topic."}
 
+    hits = hits + schema
     context = "\n\n".join(f"[{h['doc']}]\n{h['text']}" for h in hits)
     p = (Path("prompts/groundability.txt").read_text(encoding="utf-8")
          .replace("<<TOPIC>>", topic).replace("<<CONTEXT>>", context))
@@ -48,8 +76,10 @@ def main():
     req_path = run_dir / "requirements.json"
     req = json.loads(req_path.read_text(encoding="utf-8"))
 
-    search = Search(make_chunks(load_docs(docs_folder)))
-    results = [check_topic(t, search) for t in req["must_answer"]]
+    docs = load_docs(docs_folder)
+    search = Search(make_chunks(docs, size=600))
+    schema = schema_hits(docs)
+    results = [check_topic(t, search, schema) for t in req["must_answer"]]
 
     icon = {"supported": "OK     ", "partial": "PARTIAL", "unsupported": "MISSING"}
     print("\nGROUNDABILITY REPORT")

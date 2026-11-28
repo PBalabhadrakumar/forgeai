@@ -1,0 +1,1 @@
+I need an assistant for the procurement team of a shipping company that answers questions about ship spare parts: prices, stock levels, lead times, supplier terms, delivery penalties and warranty or returns rules, including customs duty questions.

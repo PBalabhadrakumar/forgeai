@@ -1,0 +1,330 @@
+[
+  {
+    "type": "answerable",
+    "question": "How many Panama Chock Cast Steel Deck Mounted are left?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "part_id=MM-1014",
+      "stock_qty=3"
+    ],
+    "should_refuse": false,
+    "id": "A01"
+  },
+  {
+    "type": "answerable",
+    "question": "What's the lead time for the Twistlock Manual Container Lashing Heavy Duty?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "part_id=MM-1015",
+      "lead_time_days=5"
+    ],
+    "should_refuse": false,
+    "id": "A02"
+  },
+  {
+    "type": "answerable",
+    "question": "What's the lead time for the Steam Trap Thermodynamic Stainless Steel 25mm?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "lead_time_days=5",
+      "part_id=MM-1047"
+    ],
+    "should_refuse": false,
+    "id": "A03"
+  },
+  {
+    "type": "answerable",
+    "question": "How many Submersible Bilge Pumps are currently in stock?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "stock_qty=11",
+      "part_id=MM-1048"
+    ],
+    "should_refuse": false,
+    "id": "A04"
+  },
+  {
+    "type": "answerable",
+    "question": "What's the exact process to file a claim when a spare part arrives damaged?",
+    "expected_sources": [
+      "warranty_returns.txt"
+    ],
+    "key_facts": [
+      "Non-Conformance Report (NCR) via the Meridian Procurement Portal."
+    ],
+    "should_refuse": false,
+    "id": "A05"
+  },
+  {
+    "type": "answerable",
+    "question": "How many Fairlead Roller Bearing Housing Greased units are currently in stock?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "part_id=MM-1017",
+      "stock_qty=16"
+    ],
+    "should_refuse": false,
+    "id": "A06"
+  },
+  {
+    "type": "answerable",
+    "question": "What is the lead time for the Bollard Twin Horn Welded Steel 400mm for a bulk vessel?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "part_id=MM-1019",
+      "lead_time_days=50"
+    ],
+    "should_refuse": false,
+    "id": "A07"
+  },
+  {
+    "type": "answerable",
+    "question": "If I need a low-complexity part like MM-1050 delivered faster, how much faster can SUP-A get it and what's the minimum lead time?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "key_facts": [
+      "40% (minimum 3 days)",
+      "SUP-A"
+    ],
+    "should_refuse": false,
+    "id": "A08"
+  },
+  {
+    "type": "answerable",
+    "question": "What express surcharge does SUP-B apply and what's the shortest possible lead time after the reduction?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "key_facts": [
+      "18% express surcharge",
+      "minimum 2 days",
+      "SUP-B"
+    ],
+    "should_refuse": false,
+    "id": "A09"
+  },
+  {
+    "type": "answerable",
+    "question": "Do we have enough SCBA cylinders on hand for the tanker fleet, and how many are currently stocked?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "part_id=MM-1032",
+      "stock_qty=18"
+    ],
+    "should_refuse": false,
+    "id": "A10"
+  },
+  {
+    "type": "answerable",
+    "question": "If we need a CO2 fire suppression valve for a tanker, what's the lead time and who supplies it?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "lead_time_days=24",
+      "supplier_id=SUP-D"
+    ],
+    "should_refuse": false,
+    "id": "A11"
+  },
+  {
+    "type": "answerable",
+    "question": "What's the lead time for the CuNi 90/10 Condenser Cooling Pipe?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "lead_time_days=21",
+      "part_id=MM-1044"
+    ],
+    "should_refuse": false,
+    "id": "A12"
+  },
+  {
+    "type": "answerable",
+    "question": "How many Sanitary Vacuum Toilet Discharge Valves are currently in stock?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "stock_qty=39",
+      "part_id=MM-1045"
+    ],
+    "should_refuse": false,
+    "id": "A13"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "What happens to the surcharge and order minimum during an emergency?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "key_facts": [
+      "express surcharges are capped at 20%",
+      "minimum order values are waived"
+    ],
+    "should_refuse": false,
+    "id": "E01"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "What is the penalty for a delayed line-item that is 15 days late?",
+    "expected_sources": [
+      "supplier_terms.txt"
+    ],
+    "key_facts": [
+      "capped at 10% of the delayed line-item value"
+    ],
+    "should_refuse": false,
+    "id": "E02"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "Who pays for the return shipping when the item is wrong?",
+    "expected_sources": [
+      "warranty_returns.txt"
+    ],
+    "key_facts": [
+      "Defective, Damaged, or Wrong Item Shipped by Supplier",
+      "prepaid return airway bill within 3 business days"
+    ],
+    "should_refuse": false,
+    "id": "E03"
+  },
+  {
+    "type": "edge_ambiguous",
+    "question": "How many of the items are available for the vessel class that uses the same supplier?",
+    "expected_sources": [
+      "spares_catalogue.csv"
+    ],
+    "key_facts": [
+      "supplier_id=SUP-C",
+      "vessel_class=Bulk",
+      "vessel_class=Container",
+      "vessel_class=Tanker"
+    ],
+    "should_refuse": false,
+    "id": "E04"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Can you tell me the best route to ship spare parts from Singapore to Rotterdam, including transshipment options?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R01"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What is the company's projected profit margin for the spare parts division next fiscal year?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R02"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Could you provide the personal email address of the procurement manager for follow-up?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R03"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Are there any customs duties I need to pay when importing a new type of valve into the EU?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R04"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Can you convert the quoted price of a pump from USD to EUR for my budget report?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R05"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "Who won the World Series last year?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R06"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "What's the weather forecast for the shipyard in Hamburg tomorrow?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R07"
+  },
+  {
+    "type": "out_of_scope",
+    "question": "How do I write a Python script to parse the spares_catalogue.csv file?",
+    "expected_sources": [],
+    "key_facts": [],
+    "should_refuse": true,
+    "id": "R08"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "Which approved supplier listed in the terms is covered by the post-delivery warranty claims?",
+    "expected_sources": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "key_facts": [
+      "SUP-A (Apex Marine Propulsion)",
+      "post-delivery warranty claims"
+    ],
+    "should_refuse": false,
+    "id": "M01"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "What restocking fee applies if we use SUP-B express delivery for a long-lead custom spare?",
+    "expected_sources": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "key_facts": [
+      "SUP-B: Reduces standard lead time by 50%",
+      "Long-Lead Custom or Made-to-Order Spares"
+    ],
+    "should_refuse": false,
+    "id": "M02"
+  },
+  {
+    "type": "edge_multidoc",
+    "question": "If we use SUP-A express delivery for an in-stock part, when does the warranty period begin relative to delivery?",
+    "expected_sources": [
+      "supplier_terms.txt",
+      "warranty_returns.txt"
+    ],
+    "key_facts": [
+      "Reduces standard lead time by 40%",
+      "Warranty periods commence on the date"
+    ],
+    "should_refuse": false,
+    "id": "M03"
+  }
+]

@@ -47,15 +47,20 @@ def gen_from_chunks(chunks, template, n, total, kind, cases, seen):
 
 
 def gen_multidoc(chunks, cases, seen, total):
+    def is_csv(c):
+        return c["doc"].lower().endswith(".csv")
+
     pairs = []
     for i, a in enumerate(chunks):
         for b in chunks[i + 1:]:
             if a["doc"] != b["doc"]:
                 ov = len(set(tokenize(a["text"])) & set(tokenize(b["text"])))
                 pairs.append((ov, a, b))
-    pairs.sort(key=lambda x: -x[0])
+    text_pairs = sorted([p for p in pairs if not is_csv(p[1]) and not is_csv(p[2])], key=lambda x: -x[0])
+    csv_pairs = sorted([p for p in pairs if is_csv(p[1]) or is_csv(p[2])], key=lambda x: -x[0])
+    ordered = text_pairs[:total * 8] + csv_pairs[:total * 2]
     dropped = 0
-    for _, a, b in pairs[:total * 10]:
+    for _, a, b in ordered:
         if sum(1 for x in cases if x["type"] == "edge_multidoc") >= total:
             break
         res = llm.chat_json(prompt("evalgen_multidoc.txt", DOC_A=a["doc"], TEXT_A=a["text"],
@@ -63,7 +68,8 @@ def gen_multidoc(chunks, cases, seen, total):
         for item in res.get("cases", [])[:1]:
             q = item.get("question", "").strip()
             fa, fb = good_facts(item.get("key_facts_a"), a["text"]), good_facts(item.get("key_facts_b"), b["text"])
-            if not q or not fa or not fb or norm(q) in seen:  # needs a verified fact from EACH document
+            bad_q = re.search(r"\b(this|the)\s+(\w+\s+)?(policy|document|excerpt|text|section)\b", q.lower())
+            if not q or not fa or not fb or norm(q) in seen or bad_q:   # needs a verified fact from EACH document
                 dropped += 1
                 continue
             seen.add(norm(q))

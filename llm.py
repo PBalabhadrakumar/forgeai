@@ -88,6 +88,12 @@ def chat(prompt, system=None, model=None, temperature=0.2, json_mode=False):
             print(f"  [rate limited, waiting {wait:.0f}s, try {attempt + 1}/10]", flush=True)
             time.sleep(wait)
             continue
+        if r.status_code == 400 and "tool_use_failed" in r.text:
+            # the model wrote a tool call in its own format: hand the text back so our runner can parse it
+            try:
+                return clean(r.json()["error"]["failed_generation"])
+            except Exception:
+                pass
         if r.status_code >= 400:
             raise RuntimeError(f"Model call failed ({r.status_code}): {r.text[:300]}")
         data = r.json()
