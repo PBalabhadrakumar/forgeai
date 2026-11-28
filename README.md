@@ -61,6 +61,7 @@ A new rule is rejected if it contains any key fact from the tests, so the optimi
 |---|---|---|---|---|
 | HR policy assistant | 3 HR policy documents | none | 24/29 (82.8%) -> 26/29 (89.7%) | payroll tax |
 | Ship-spares procurement | catalogue CSV + 2 supplier documents | csv_lookup | 13/28 (46.4%) -> 17/28 (60.7%) | customs duty, currency conversion |
+| Student services (unseen-brief test) | 3 university documents | none | 23/27 (85.2%) -> 23/27 (85.2%); both fixes reverted | visa and immigration |
 
 Each folder under `runs/` holds: `requirements.json`, `groundability.json`, `agent_v0..vN.json`, `agent_final.json`, `evals.json`, `results_v*.json`, `iterations.jsonl`, `scorecard.json`, `report.md`.
 
@@ -74,6 +75,8 @@ Documents were synthesised with an LLM. The synthesis prompts are in `prompts/do
 - The HR run completed 2 of the 3 allowed iterations (v1 kept, v2 reverted): the free-tier daily token limit stopped the third.
 - Of the 3 cases that still fail, a manual review (`runs/hr_demo/manual_review.md`) found only 1 real agent failure (E02, a vocabulary mismatch that keyword search cannot bridge); the other 2 come from weak generated tests.
 - Ship demo: of the 11 remaining failures, a manual review (`runs/ship_demo/manual_review.md`) found only 2 real agent failures; the other 9 come from weak tests or a strict judge. The optimizer also never tried the retrieval fix there, because it picks the largest failure category first.
+- Keyword search without stemming or synonyms causes most of the real failures across the three runs; see the manual_review.md file in each run folder.
+- For the surprise run, the builder model was qwen/qwen3.8-27b instead of gpt-oss-120b, because the daily token limit of the 120b model was used up.
 - Hosted demo: [[link, if any]] | Demo video: [[link]]
 
 ## Repo layout
