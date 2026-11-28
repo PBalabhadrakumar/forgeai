@@ -77,7 +77,7 @@ Documents were synthesised with an LLM. The synthesis prompts are in `prompts/do
 - Ship demo: of the 11 remaining failures, a manual review (`runs/ship_demo/manual_review.md`) found only 2 real agent failures; the other 9 come from weak tests or a strict judge. The optimizer also never tried the retrieval fix there, because it picks the largest failure category first.
 - Keyword search without stemming or synonyms causes most of the real failures across the three runs; see the manual_review.md file in each run folder.
 - For the surprise run, the builder model was qwen/qwen3.8-27b instead of gpt-oss-120b, because the daily token limit of the 120b model was used up.
-- Hosted demo: [[link, if any]] | Demo video: [[link]]
+- Hosted demo: [[link, if any]] | Demo video: https://drive.google.com/file/d/17nWgP50CXVwUR62EIV7fQ90xLT_j2gkj/view?usp=sharing
 
 ## Repo layout
 
